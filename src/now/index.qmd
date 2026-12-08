@@ -3,9 +3,10 @@ title: Now
 description: "What I'm currently working on / thinking about / up to."
 ---
 
-**Last updated: 2026-07-12**
+**Last updated: 2026-12-08**
 
-- **Work:** adapting BO-type algorithms for drug discovery
-- **Learning:** keeping up with ML progress, using agentic coding tools better, reading a textbook on medicinal chemistry, Vecchia GP approximation.
-- **Near term plans:** learn about prior-fitted networks
+- **Work:** wrapping up some smaller projects and deciding what my next steps should be
+- **Learning:** LLMs, general AI safety situation
+- **Near term plans:** think through how I could contribute positively to AI safety
 - **Location:** 🇬🇧
+
