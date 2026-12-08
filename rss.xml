@@ -10,7 +10,51 @@
 <atom:link href="https://austintripp.ca/blog/all/index.xml" rel="self" type="application/rss+xml"/>
 <description>Austin Tripp&#39;s personal website</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Wed, 25 Nov 2026 14:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 12:00:00 GMT</lastBuildDate>
+<item>
+  <title>Reading papers with LLMs: this is the way</title>
+  <dc:creator>Austin Tripp</dc:creator>
+  <link>https://austintripp.ca/blog/2026-12-08-reading-papers-llms/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="post-badges">
+<p><span class="post-badge badge-confidence-high" title="My own personal experience">☀️ High confidence</span> <span class="post-badge badge-ai-human" title="Writing is all me (wrote with no internet access)">✍️ Entirely human</span> <span class="post-badge badge-effort-low" title="Wrote quickly in ~30min">✏️ Quick post</span> <span class="post-badge badge-originality-low" title="My experience probably matches that of many others. I’m just writing it down.">🪞 Low originality</span> <span class="post-badge badge-fresh" title="Published within the last 60 days.">🌱 New</span></p>
+</div>
+<p>I’ve always had a difficult time keeping up with the literature in ML: there are so many cool papers coming out that always get added to my very long reading list, plus many topics I’d like to read up on given the time. Since ~2024 I’ve struggled to cap my reading list at 60 papers, and never managed to get it below 50.</p>
+<p>However, in the past couple of weeks I’ve made a concerted effort to use LLMs to get the gist of papers more quickly.<sup>1</sup> It’s shockingly effective! Two weeks ago I got my reading list down to 25 papers, and I think I could plausibly get it to below 10 by the end of the year.<sup>2</sup></p>
+<p>My technique for this is nothing too sophisticated: I made a Claude project for my papers with a bit of context on my research background + interests, then ask “what are the key takeaways from this paper” (or something similar). Claude usually responds with:</p>
+<ul>
+<li>A concise statement of what the proposed ML method actually is (often explained better than the authors do, or at least it is explained at an appropriate level of detail).</li>
+<li>How it compares with other papers (often better than the paper’s own related work section, since papers don’t usually describe themselves as “a minor variation of method X” even if that’s basically what they are).</li>
+<li>The main experimental results (or just a short description of them).</li>
+</ul>
+<p>All of this takes &lt;5m of time for Claude to produce and 5-10 minutes for me to read. I can ask follow-up questions, read the actual paper if I’m so inclined, or just file the paper away after reading the summary. In most cases I think this is actually <em>better</em> than reading the original paper, for the simple sad reasons that:</p>
+<ol type="1">
+<li>Most papers are not well-written.</li>
+<li>Even papers that are well-written are not necessarily well-written for <em>me</em> (e.g.&nbsp;they may be written for too high or too low of a math background)</li>
+<li>LLMs are much more efficient than any human at finding answers to specific questions in a paper (e.g.&nbsp;is parameter <img src="https://latex.codecogs.com/png.latex?%5Ctheta"> assumed to be <img src="https://latex.codecogs.com/png.latex?%5Cgeq"> or simply <img src="https://latex.codecogs.com/png.latex?%3E0">).</li>
+</ol>
+<p>It’s especially useful for papers outside my core expertise, which are <em>much</em> harder to read (eg lots of unfamiliar jargon).</p>
+<p>If you are still reading papers “the old-fashioned way”, I highly encourage you to try this out!</p>
+
+
+
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
+
+<ol>
+<li id="fn1"><p>This is a great way to use up remaining quota on Claude subscriptions!↩︎</p></li>
+<li id="fn2"><p>This isn’t just reading 15 papers, it’s a <em>net</em> reduction of 15 papers, meaning reading 15 papers + the number of papers I choose to add to my reading list. Maybe this will look more like 30 papers, avg 1 per day.↩︎</p></li>
+</ol>
+</section></div> ]]></description>
+  <category>research papers</category>
+  <category>using large language models</category>
+  <guid>https://austintripp.ca/blog/2026-12-08-reading-papers-llms/</guid>
+  <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Coherent updates and non-myopic Bayesian optimization</title>
   <dc:creator>Austin Tripp</dc:creator>
@@ -103,7 +147,7 @@ Reason, Jamie, Vik Shirvaikar, Mark van der Wilk, and Chris Holmes. 2026. <em>Me
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-confidence-medium" title="I’ve thought about this a fair bit, but it’s essentially just speculation.">⛅ Medium confidence</span> <span class="post-badge badge-ai-assisted" title="Claude proofread the post and lightly edited parts for clarity.">🤖 AI-assisted</span> <span class="post-badge badge-effort-medium" title="I spent more time making slides, I typed this up in ≈ 30 minutes.">🔧 Moderate effort</span> <span class="post-badge badge-originality-medium" title="Summary of my own talk/opinion, although this opinion is not very original.">🧩 Medium originality</span> <span class="post-badge badge-fresh" title="Published within the last 60 days.">🌱 New</span></p>
+<p><span class="post-badge badge-confidence-medium" title="I’ve thought about this a fair bit, but it’s essentially just speculation.">⛅ Medium confidence</span> <span class="post-badge badge-ai-assisted" title="Claude proofread the post and lightly edited parts for clarity.">🤖 AI-assisted</span> <span class="post-badge badge-effort-medium" title="I spent more time making slides, I typed this up in ≈ 30 minutes.">🔧 Moderate effort</span> <span class="post-badge badge-originality-medium" title="Summary of my own talk/opinion, although this opinion is not very original.">🧩 Medium originality</span></p>
 </div>
 <div class="callout callout-style-simple callout-none no-icon">
 <div class="callout-body d-flex">
@@ -200,7 +244,7 @@ Study.”</span> October 4. <a href="https://austintripp.ca/blog/2026-10-04-high
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-ai-assisted" title="Claude proofread the post and lightly edited parts for clarity.">🤖 AI-assisted</span> <span class="post-badge badge-effort-low" title="A short ~15 minute write-up">✏️ Quick post</span> <span class="post-badge badge-originality-low" title="My notes from other people’s talks">🪞 Low originality</span> <span class="post-badge badge-fresh" title="Published within the last 60 days.">🌱 New</span></p>
+<p><span class="post-badge badge-ai-assisted" title="Claude proofread the post and lightly edited parts for clarity.">🤖 AI-assisted</span> <span class="post-badge badge-effort-low" title="A short ~15 minute write-up">✏️ Quick post</span> <span class="post-badge badge-originality-low" title="My notes from other people’s talks">🪞 Low originality</span></p>
 </div>
 <p>Last week (2026-09-29) I had the pleasure of attending a mini-conference in Oxford on Bayesian optimization (BO), focusing mostly on high dimensional BO and the recent paper proposing linear kernels on transformed inputs <span class="citation" data-cites="doumont2026highdimbo">(Doumont et al. 2026)</span>. I gave a talk on how I thought high-dimensional BO is the wrong problem to study (post <a href="../../blog/2026-10-04-high-dim-bo-wrong-problem/">here</a>).</p>
 <p>Here are my main takeaways:</p>
@@ -235,7 +279,7 @@ Doumont, Colin, Donney Fan, Natalie Maus, Jacob R. Gardner, Henry Moss, and Geof
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-effort-low" title="Written in ~30 min after reading the paper">✏️ Quick post</span> <span class="post-badge badge-originality-low" title="Basically a summary of a paper">🪞 Low originality</span> <span class="post-badge badge-fresh" title="Published within the last 60 days.">🌱 New</span></p>
+<p><span class="post-badge badge-effort-low" title="Written in ~30 min after reading the paper">✏️ Quick post</span> <span class="post-badge badge-originality-low" title="Basically a summary of a paper">🪞 Low originality</span></p>
 </div>
 <p><a href="https://arxiv.org/abs/2605.21041">Conditioning Gaussian Processes on Almost Anything</a> by <a href="https://henrymoss.github.io/">Henry Moss</a> et al is probably my favourite GP paper of the year so far. GP models are still useful for small data molecular property prediction tasks, so improvements in speed, accuracy, or generality are always welcome.</p>
 <section id="the-method-flowgp" class="level2">
@@ -10121,83 +10165,6 @@ February 16. <a href="https://austintripp.ca/blog/2026-02-16-bo-rebrand/">https:
   <category>_recent-highlight</category>
   <guid>https://austintripp.ca/blog/2026-02-16-bo-rebrand/</guid>
   <pubDate>Mon, 16 Feb 2026 15:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Clarifying noise vs model misspecification in Gaussian Process models (and its importance in BO)</title>
-  <dc:creator>Austin Tripp</dc:creator>
-  <link>https://austintripp.ca/blog/2026-02-14-noise-in-gp-models/</link>
-  <description><![CDATA[ 
-
-
-
-
-<div class="post-badges">
-<p><span class="post-badge badge-confidence-high" title="Highly confident in the claims.">☀️ High confidence</span> <span class="post-badge badge-effort-medium" title="A normal amount of drafting and revision.">🔧 Moderate effort</span> <span class="post-badge badge-originality-low" title="">🪞 Low originality</span></p>
-</div>
-<p>The most common kind of Gaussian process (GP) model is:</p>
-<p><img src="https://latex.codecogs.com/png.latex?f%20%5Csim%20GP%5Cleft(%5Cmu(%5Ccdot),%20k(%5Ccdot,%20%5Ccdot)%5Cright)%20"></p>
-<p><img src="https://latex.codecogs.com/png.latex?%20y%20%5Csim%20%5Cmathcal%20N(f(x),%20%5Csigma%5E2)%20"></p>
-<p>Essentially, the function of interest is sampled from a Gaussian process, and observations are noisy versions of the function values with Gaussian noise of standard deviation <img src="https://latex.codecogs.com/png.latex?%5Csigma">. Model fitting is done either by maximum likelihood or MAP (maximum a posteriori), with the parameters fitted being:</p>
-<ol type="1">
-<li>Parameters of the mean function <img src="https://latex.codecogs.com/png.latex?%5Cmu"> and kernel function <img src="https://latex.codecogs.com/png.latex?k"> (for example: constant mean value, kernel lengthscale, etc).</li>
-<li>The noise value <img src="https://latex.codecogs.com/png.latex?%5Csigma">.</li>
-</ol>
-<p>Seems like a reasonable model, right?</p>
-<section id="noise-is-really-noise-plus-misspecification" class="level2">
-<h2 class="anchored" data-anchor-id="noise-is-really-noise-plus-misspecification">Noise is really “noise plus misspecification”</h2>
-<p>Unfortunately, one problem with this model is that the noise term <img src="https://latex.codecogs.com/png.latex?%5Csigma"> plays a <em>dual role</em>: it represents not just random fluctuations from the mean, but also <em>unresolvable model misspecification issues</em>. If the true function <img src="https://latex.codecogs.com/png.latex?f"> violates the GP’s modelling assumptions, the GP fit will collapse to the “closest” GP function <img src="https://latex.codecogs.com/png.latex?f%5E%5C*"> with inflated noise to explain deviations between the observations and <img src="https://latex.codecogs.com/png.latex?f%5E%5C*">.</p>
-<p>An example is shown below. <img src="https://latex.codecogs.com/png.latex?f"> is a sinusoid with a sawtooth perturbation, introducing discontinuities which cannot be modelled by an RBF GP. The true observation noise is <img src="https://latex.codecogs.com/png.latex?%5Csigma%5E2=10%5E%7B-4%7D">. We fix the kernel amplitude to be 1.0 and fit the noise and lengthscale terms. The maximum likelihood solution inflates the noise to <img src="https://latex.codecogs.com/png.latex?0.012"> (a 120x increase over the true value), but finds a reasonable lengthscale. The overall GP fit (total error bars) looks decent (visually, most of the points are within 1 standard deviation).</p>
-<p><img src="https://austintripp.ca/blog-images/2026-02-14-noise-in-gp-models/gp_misspecification_comparison.png" class="img-fluid"></p>
-<p>Normally, fixing model parameters to “true” values makes things better. Unfortunately, not here. If we fix <img src="https://latex.codecogs.com/png.latex?%5Csigma=10%5E%7B-4%7D"> and only optimize the lengthscale, it finds a very tiny value which produces a very poor fit (rightmost plot). This is because the model which is best able to predict sharp changes in function value is a GP with a very small lengthscale. Such a model predicts way more jumps than we actually see, and therefore has crazy looking error bars. Overall, this result is quite counterintuitive: even if you know the noise, you actually get a better fit <em>if you pretend you don’t know it and fit it as a free parameter</em>.</p>
-</section>
-<section id="problem-wrong-balance-of-epistemic-and-aleatoric-uncertainty" class="level2">
-<h2 class="anchored" data-anchor-id="problem-wrong-balance-of-epistemic-and-aleatoric-uncertainty">Problem: wrong balance of epistemic and aleatoric uncertainty</h2>
-<p>Unfortunately, accepting this solution also has the unintended consequence of mixing up epistemic uncertainty (uncertainty due to not knowing the true function value) and aleatoric uncertainty (uncertainty due to random noise). Although the error bars for <img src="https://latex.codecogs.com/png.latex?y"> (the observed outputs) generally contain the true function values, the error bars for <img src="https://latex.codecogs.com/png.latex?f"> (the true underlying function) are much narrower and often generally <em>do not</em> contain the underlying function.</p>
-<p>This can make a big practical difference if the GP is being used for something like Bayesian optimization. For example, Thompson sampling<sup>1</sup> or predictive entropy search methods would likely behave as if the function maximizer is close to 0.25 (red line) instead of its actual location of 0.2 (black line). This could potentially cause optimization to avoid sampling the actual maximum for quite a long time, or falsely suggest terminating optimization because the algorithm is confident that the maximizer has already been found.</p>
-</section>
-<section id="a-simple-workaround" class="level2">
-<h2 class="anchored" data-anchor-id="a-simple-workaround">A simple workaround</h2>
-<p>The simple way to avoid this is to add a third <em>misspecification</em> parameter to the kernel with its own amplitude <img src="https://latex.codecogs.com/png.latex?%5Csigma%5E2_m">. The new kernel becomes:</p>
-<p><img src="https://latex.codecogs.com/png.latex?k_%7B%5Cmathrm%7Bnew%7D%7D(x,x')%20=%20k_%7B%5Cmathrm%7Borig%7D%7D(x,x')%20+%20%5Csigma%5E2_m%20%5Cdelta(x,x')%20"></p>
-<p>where <img src="https://latex.codecogs.com/png.latex?%5Cdelta"> is the Dirac delta function (1 if <img src="https://latex.codecogs.com/png.latex?x=x'"> otherwise 0).</p>
-<p>This model will essentially behave identically to the original model with noise variance <img src="https://latex.codecogs.com/png.latex?%5Csigma%5E2_m%20+%20%5Csigma%5E2">, and when fitting with maximum likelihood there will be a continuum of solutions with equal likelihood where <img src="https://latex.codecogs.com/png.latex?%5Csigma%5E2_m%0A+%20%5Csigma%5E2%20=%20%5Cmathrm%7Bconst%7D"> (meaning the parameters <img src="https://latex.codecogs.com/png.latex?%5Csigma%5E2_m"> and <img src="https://latex.codecogs.com/png.latex?%5Csigma%5E2"> are not identifiable from data alone). However, if you know the value for <img src="https://latex.codecogs.com/png.latex?%5Csigma%5E2"> (or have a prior belief for its value), fitting via MAP or constrained maximum likelihood will allow the model to increase <img src="https://latex.codecogs.com/png.latex?%5Csigma%5E2_m"> to account for model misspecification while allowing noise to remain low. This is illustrated in the figure below.</p>
-<p><img src="https://austintripp.ca/blog-images/2026-02-14-noise-in-gp-models/gp_delta_solution.png" class="img-fluid"></p>
-<p>Notice the strong similarities to the figure above. The value of <img src="https://latex.codecogs.com/png.latex?%5Csigma%5E2_m"> basically exactly matches the maximum likelihood value for <img src="https://latex.codecogs.com/png.latex?%5Csigma%5E2"> in the original plot, and the predictive distribution of <img src="https://latex.codecogs.com/png.latex?y"> is basically identical, but this is modelled almost entirely as <em>epistemic</em> uncertainty (uncertainty about <img src="https://latex.codecogs.com/png.latex?f">) instead of noise. Bayesian optimization techniques like Thompson sampling and predictive entropy search would behave more sensibly (notice the whole region of 0.2-0.3 plausibly containing the optimum of <img src="https://latex.codecogs.com/png.latex?f">).</p>
-</section>
-<section id="conclusion" class="level2">
-<h2 class="anchored" data-anchor-id="conclusion">Conclusion</h2>
-<p>In this post I explained a subtle point of GPs: that the noise term plays a second role of capturing model misspecification, allowing the predictive distribution of <img src="https://latex.codecogs.com/png.latex?y"> to be reasonable but with the cost of underestimating epistemic uncertainty. I showed a quick fix: adding a delta “misspecification” term which can grow to handle model misspecification, keeping the predictive distribution reasonable and maintaining high epistemic uncertainty.</p>
-<p>There is basically no downside to including this term in a kernel if one is already using Gaussian noise, so I highly recommend that it is included by default in Bayesian optimization.</p>
-<hr>
-<p><strong>Code</strong>: code for these figures can be found <a href="https://github.com/AustinT/misc-blog-code/tree/main/2026-02-14-noise-in-gp-models">on my GitHub</a>.</p>
-
-
-</section>
-
-
-<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
-
-<ol>
-<li id="fn1"><p>If done on <img src="https://latex.codecogs.com/png.latex?f">. There is another version of Thompson sampling done on <img src="https://latex.codecogs.com/png.latex?y"> which would behave differently.↩︎</p></li>
-</ol>
-</section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{tripp2026,
-  author = {Tripp, Austin},
-  title = {Clarifying Noise Vs Model Misspecification in {Gaussian}
-    {Process} Models (and Its Importance in {BO)}},
-  date = {2026-02-14},
-  url = {https://austintripp.ca/blog/2026-02-14-noise-in-gp-models/},
-  langid = {en}
-}
-</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-tripp2026" class="csl-entry quarto-appendix-citeas">
-Tripp, Austin. 2026. <span>“Clarifying Noise Vs Model Misspecification
-in Gaussian Process Models (and Its Importance in BO).”</span> February
-14. <a href="https://austintripp.ca/blog/2026-02-14-noise-in-gp-models/">https://austintripp.ca/blog/2026-02-14-noise-in-gp-models/</a>.
-</div></div></section></div> ]]></description>
-  <category>machine learning</category>
-  <category>bayesian optimization</category>
-  <category>_recent-highlight</category>
-  <guid>https://austintripp.ca/blog/2026-02-14-noise-in-gp-models/</guid>
-  <pubDate>Sat, 14 Feb 2026 23:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
