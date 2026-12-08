@@ -9,9 +9,9 @@ This website hosts my
 [research summary](/research),
 and repository of miscellaneous [resources](/resources).
 
-I am a researcher in science and machine learning.
-I currently work at [Valence Labs](https://www.valencelabs.com/),
-a research unit within [Recursion](https://www.recursion.com/).
+I am a researcher in science and machine learning,
+with expertise in Bayesian optimization and small molecule drug discovery.
+I want to make the world a better place and am currently exploring options for this.
 
 Feel free to reach out to me! I like hearing from interesting people
 or getting any kind of feedback about the website (positive, negative, technical[^links], etc).
