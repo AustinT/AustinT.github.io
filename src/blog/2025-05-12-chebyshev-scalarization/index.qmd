@@ -204,7 +204,7 @@ Then, we write
 $$-\left\| \mathbf{w}\odot \left(\mathbf{f} - \mathbf{z} \right) \right\|_1  = -\sum_i w_i \left|f_i - z_i \right| =\sum_i w_i f_i - \sum_i w_i z_i$$
 
 (Step-by-step explanations in footnote[^stepbystep])
-The first time is linear scalarization. The second term is _constant_ with respect to the input vector $\mathbf{f}$,
+The first term is linear scalarization. The second term is _constant_ with respect to the input vector $\mathbf{f}$,
 and therefore will not change which inputs _maximize_ the scalarization.
 This allows the reference point to be _excluded_ from the scalarization without consequence,
 but also allows us to _include_ a reference point in linear scalarization without consequence.
