@@ -5,7 +5,8 @@ categories:
 - machine learning
 - bayesian optimization
 - research papers
-- _recent-highlight
+# - _recent-highlight
+# removed 2026-12-17 (too old)
 description: ""
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: "Reading papers with LLMs: this is the way"
 date: 2026-12-08T12:00Z
+description: "Feeding papers into LLMs and asking questions is usually better than reading papers."
 
 # Citations/scholar: off
 citation: false
@@ -9,6 +10,7 @@ google-scholar: false
 categories:
 - research papers
 - using large language models
+- _recent-highlight
 
 # Badges
 originality: low
