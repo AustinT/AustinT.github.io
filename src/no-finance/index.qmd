@@ -50,13 +50,7 @@ sending me a message. Here's some text you could copy/paste into your prompt:
 ```{.text .code-overflow-wrap}
 
 We are trying to decide whether this finance opportunity qualifies as
-"exceptional" under the definitions of this page. If we think there is a >80%
-chance Austin will agree this is exceptional we will forward it to him,
-otherwise we won't. Let's aim to be well-calibrated: for every
-5 recommendations we make, Austin should agree that 4 of them are indeed
-exceptional finance opportunities that Austin would be interested in applying
-for or learning more about.
-
+"exceptional" under the definitions of this page. 
 The criterion here is exceptional positive societal impact compared to what
 Austin could otherwise be doing. Being "exceptional" in other ways isn't
 relevant. For example:
@@ -70,6 +64,17 @@ relevant. For example:
 
 The main burden of proof is whether the *impact* of the work in this
 opportunity is meaningfully different than other finance positions.
+
+We should only recommend an opportunity as exceptional if we think there is
+a >80% chance Austin will agree that the opportunity is exceptional. Let's aim
+to be well-calibrated: for every 5 recommendations we make, Austin should agree
+that 4 of them are indeed exceptional finance opportunities that Austin would
+be interested in applying for or learning more about. For reference, the base
+rate of exceptional opportunities in finance is quite low: under 1%, maybe even
+under 0.1%. Among only opportunities that pay recruiters to do cold outreach,
+the base rate is probably lower. Weigh this heavily. Your default answer should
+be "no" unless the opportunity meets a high evidence bar.
+
 
 ```
 
