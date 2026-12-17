@@ -10,7 +10,56 @@
 <atom:link href="https://austintripp.ca/blog/all/index.xml" rel="self" type="application/rss+xml"/>
 <description>Austin Tripp&#39;s personal website</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Tue, 15 Dec 2026 10:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 10:00:00 GMT</lastBuildDate>
+<item>
+  <title>Time to work on AI safety?</title>
+  <dc:creator>Austin Tripp</dc:creator>
+  <link>https://austintripp.ca/blog/2026-12-17-ai-safety/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="post-badges">
+<p><span class="post-badge badge-ai-human" title="Certified organic™: no AI assistance was used.">✍️ Entirely human</span></p>
+</div>
+<p>I’ve been sympathetic to effective altruist thinking for almost 10 years now, and as part of that I’ve believed that AI safety was an important problem to work on. A misaligned powerful AI is one of the few things that could actually cause human extinction, and to the extent that we believe such an AI is likely to arise we should work on countermeasures.</p>
+<p>Why then have I been working in biotech / AI for science for the past ~7 years? Aside from some personal bias of finding drug discovery interesting, I thought both that powerful misaligned AI was a distant future threat and that I had very little particular advantage when working on this problem, while I had a promising research agenda in drug discovery that I thought would pay off. Essentially, I thought my impact in drug discovery would be <em>higher</em>, and that I would enjoy it more.</p>
+<p>Unfortunately I think the calculus has changed. We already see misaligned AIs that are growing increasingly powerful, creating an urgent need for safety research. On the other side, AI coding / R&amp;D is getting frightening close to executing my drug discovery research agenda for me, lessening the impact I have from actually doing the work. I think this means I should start to work on AI safety.</p>
+<p>What will I do exactly? I’m not sure: I want to spend significant time in the next month or so figuring this out. It seems like the rough options are:</p>
+<ol type="1">
+<li>Try to join a frontier lab and work on making AI safe.</li>
+<li>Work with government/NGOs to try to regulate and/or slow AI development.</li>
+<li>Work on longer-term, fundamental work on alignment or human disempowerment.</li>
+<li>Work on third party AI evaluations.</li>
+</ol>
+<p>Expect to see more posts on this soon. I’ve created a new <a href="../../blog/all/#category=AI safety">AI safety categoy</a> for these posts in case anybody is following.</p>
+<hr>
+<p>It looks like I’m not the only one thinking this way. I’ve also come across:</p>
+<ul>
+<li><p>Been Kim, whose <a href="https://beenkim.github.io/">website hompage</a> says:</p>
+<blockquote class="blockquote">
+<p>I work on safety and that alone now. I think you should too</p>
+</blockquote>
+<p>(at least as of 2026-12-17)</p>
+<p>I also watched her talk at NeurIPS Paris this year.</p></li>
+<li><p>Scott Aaronson’s blog post <a href="https://scottaaronson.blog/?p=10062">The Age of Wonders and Terrors</a>. Memorable quote:</p>
+<blockquote class="blockquote">
+<p>Accepting the reality of the coming machine god <em>after</em> it’s solved Navier-Stokes and dozens of other longstanding open math problems (while dramatically ramping up in capability every month), is sort of like accepting Jesus <em>after</em> he’s returned to earth on the gleaming cloud. It’s the epistemic bare minimum.</p>
+</blockquote></li>
+</ul>
+<p>This is in addition to many Twitter posts I’ve come across.</p>
+
+
+
+ ]]></description>
+  <category>announcement</category>
+  <category>AI safety</category>
+  <category>machine learning</category>
+  <category>_recent-highlight</category>
+  <guid>https://austintripp.ca/blog/2026-12-17-ai-safety/</guid>
+  <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Review of NeurIPS 2026</title>
   <dc:creator>Austin Tripp</dc:creator>
@@ -21,7 +70,7 @@
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-ai-human" title="Writing is all me">✍️ Entirely human</span> <span class="post-badge badge-effort-low" title="Wrote in <1h">✏️ Quick post</span></p>
+<p><span class="post-badge badge-ai-human" title="Writing is all me">✍️ Entirely human</span> <span class="post-badge badge-effort-low" title="Wrote in <1h">✏️ Quick post</span> <span class="post-badge badge-fresh" title="Published within the last 60 days.">🌱 New</span></p>
 </div>
 <p>This year I attended the NeurIPS 2026 Paris satellite event, <em>workshops only</em> (like <a href="../../blog//2025-12-18-neurips25/">last year</a>). This conference had a totally different feeling than previous conferences. Previously it was exciting, energizing, and motivating. This year felt more like “AGI is coming, let’s write a few papers while we still can.” And fair enough: AI progress has been crazy in 2026, you’d need to be insane or not paying attention to not feel this way even a little bit.</p>
 <p>Otherwise, here are some takeaways:</p>
@@ -83,6 +132,7 @@
 </section></div> ]]></description>
   <category>research papers</category>
   <category>using large language models</category>
+  <category>_recent-highlight</category>
   <guid>https://austintripp.ca/blog/2026-12-08-reading-papers-llms/</guid>
   <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
 </item>
@@ -9996,107 +10046,6 @@ Tripp, Austin. 2026. <span>“Book Review: The Drug Hunters.”</span> March
   <category>drug discovery</category>
   <guid>https://austintripp.ca/blog/2026-03-11-drug-hunters/</guid>
   <pubDate>Wed, 11 Mar 2026 12:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Behaviour-based evaluations in Bayesian optimization</title>
-  <dc:creator>Austin Tripp</dc:creator>
-  <link>https://austintripp.ca/blog/2026-02-21-behaviour-based-BO-evals/</link>
-  <description><![CDATA[ 
-
-
-
-
-<div class="post-badges">
-<p><span class="post-badge badge-confidence-medium" title="Reasonably confident.">⛅ Medium confidence</span> <span class="post-badge badge-effort-medium" title="A normal amount of drafting and revision.">🔧 Moderate effort</span> <span class="post-badge badge-originality-medium" title="">🧩 Medium originality</span></p>
-</div>
-<p>I think the Bayesian optimization (BO) research community needs to change its evaluation practices. In a <a href="../../blog/2026-01-25-model-centric-bo/">previous post</a> I explained how I think users should generally bring their own model to BO and try to calibrate it to their beliefs/expectations. In <em>this</em> post, I explain why existing evaluation practices are not well-suited to this stance on BO, and outline a different approach to BO evaluation based on algorithm behaviour.</p>
-<p><strong>Disclaimer</strong>: this post is written under the assumption that the reader broadly agrees with the arguments in my <a href="../../blog/2026-01-25-model-centric-bo/">model-centric BO</a>, <a href="../../blog/2026-02-08-bo-benchmarks/">not caring about toy BO benchmarks</a>, and <a href="../../blog/2026-02-16-bo-rebrand/">BO rebrand</a> posts. If you don’t agree with the arguments from these posts, you might still find these evaluation ideas interesting, but maybe less compelling.</p>
-<section id="what-are-current-bo-evaluation-practices-and-why-are-they-problematic" class="level2">
-<h2 class="anchored" data-anchor-id="what-are-current-bo-evaluation-practices-and-why-are-they-problematic">What are current BO evaluation practices and why are they problematic?</h2>
-<p>Broadly speaking, most BO papers use a <em>regret</em>-based evaluation. For theoretical works this is basically the only kind of evaluation practiced, and for empirical works the common practice is to plot either the best y value over time (linearly related to simple regret) or the cumulative sum y values over time (linearly related to cumulative regret). Especially in empirical works, the core claim for a method’s efficacy is typically comparing regret values of their method and other methods.</p>
-<p>Of course, users probably don’t care about the exact benchmark problems studied in the paper, they care about their <em>particular</em> problem, and therefore the benchmark results are useful only insofar as their conclusions transfer to the user’s particular problem. There are many reasons to believe this might not hold, even in the “ideal” case where users run the exact algorithm from the paper on their own problem (see my <a href="../../blog/2026-02-08-bo-benchmarks/">post about toy BO benchmarks</a> for more on this). However, if we expect that the user won’t use the same model as the paper, I am <em>especially</em> doubtful that performance claims from benchmarks will apply in this setting.</p>
-<p>A lot of this is because the mainstream regret-based evaluation framework makes does not provide insight for <em>why</em> certain methods achieve better regret than others, especially in the non-asymptotic setting where few theoretical results apply. A lot of different qualitative behaviours could potentially yield similar regret values. For example:</p>
-<ol type="1">
-<li>The method “intentionally” exploits the region around the training data and finds a local optimum.</li>
-<li>The method “intentionally” explores regions far from the training data and “gets lucky” by finding a good point.</li>
-<li>The method “intends” to explore OOD, but is underconfident and has huge uncertainty values very close to the training data. Therefore, in practice it basically exploits the region around the training data and gets similar results for scenario 1.</li>
-<li>The method “intends” to exploit locally, but is extremely overconfident in its predictions and ends up selecting points very far from the training data. It gets lucky and finds a similar point as in scenario 2.</li>
-</ol>
-<p>(<strong>NOTE:</strong> when I use the word “intention” here I mean “an algorithm design decision made with a particular behaviour in mind”, for example trust-region BO limiting queries to a small region or UCB exploring points which <em>might</em> have a high objective value. I acknowledge this is a subjective area)</p>
-<p>It is intuitive to me that in each of these scenarios, changing the model would likely have a very different effect on regret performance. Therefore, I believe that studying the regret only will be insufficient to predict algorithm behaviour with new models. Therefore, to the extent that one does machine learning experiments in order to give guidance to <em>users</em> of algorithms, I believe something more than regret is needed.</p>
-</section>
-<section id="from-regret-to-behaviour" class="level2">
-<h2 class="anchored" data-anchor-id="from-regret-to-behaviour">From regret to behaviour</h2>
-<p>I think the sensible alternative to regret is <em>behaviour</em>: studying the algorithm in x space instead of y space. Seeing which points x it selects (and why it queries those points) is likely much more informative than looking at regret plots. It’s like seeing the full solution to a math problem instead of just the final answer. Unfortunately, outside of 1D benchmarks where the entire function and data can be nicely plotted, this is usually not easy to visualize, and even harder to distill into a single number or metric. It’s not an easy thing to turn into a “benchmark”.</p>
-<p>I think that’s ok. Benchmarks are much more suited to <em>confirmatory</em> studies that aim to answer a specific question. <em>Exploratory</em> questions like “how does this algorithm behave” are also valid targets for scientific study, even if there is no statistical test at the end or firm conclusion!</p>
-</section>
-<section id="ideas-for-how-to-evaluate-behaviour" class="level2">
-<h2 class="anchored" data-anchor-id="ideas-for-how-to-evaluate-behaviour">Ideas for how to evaluate behaviour</h2>
-<p>I haven’t settled on a single recipe or answer for evaluating behaviour of BO algorithms, but here are some approaches I find informative and interesting.</p>
-<section id="different-decisions-at-a-single-iteration" class="level3">
-<h3 class="anchored" data-anchor-id="different-decisions-at-a-single-iteration">Different decisions at a single iteration</h3>
-<p>Most BO algorithms are <em>stateless</em>: the only thing carried forward between iterations is the surrogate model itself, which could in principle just be refit from scratch on the data available. Therefore it is possible to initialize BO at an arbitrary starting point in the optimization and see what decision it makes.</p>
-<p>This is a powerful tool to compare algorithms (and models) side by side. One can fit a single surrogate model to some starting data, then apply 2 different acquisition function + optimizer pairs (the remaining 2 parts of any BO algorithm) and see which different points they choose. If they choose different points, you can look at the model predictions to understand why. Usually it will be because the acquisition function values are different, and from this you can understand preferences of each acquisition function (eg UCB often preferring higher uncertainty than EI). Occasionally you will find an error with acquisition function optimization (eg the same point x maximizes both acquisition functions, but one of the acquisition function optimizers failed to find x).</p>
-<p>Alternatively, you can compare 2 different models using the same acquisition function + optimizer and see how the decisions differ. In this case, differences in behaviour should come purely from the models’ different predictions, and you can understand how modelling decisions lead to behaviour decisions.</p>
-<p>It may seem unintuitive to look at a single decision in BO, because it is an algorithm usually run over many iterations. But, differences in long-run behaviour ultimately stem from different decisions being made at individual steps, and examining when algorithms make different decisions can form the basis for understanding differences in long-run behaviour.</p>
-</section>
-<section id="counterfactuals-at-a-single-iteration" class="level3">
-<h3 class="anchored" data-anchor-id="counterfactuals-at-a-single-iteration">Counterfactuals at a single iteration</h3>
-<p>When evaluating single decisions you can also ask questions like “what would the predictions need to be for a specific point x to be chosen”? For example, in toy problems where the global optimum is known, you can ask “what predictions would need to be made at the optimum for it to be chosen right now?” This might provide helpful modelling information, at least for those particular problems. You can also ask questions like “what would predictions need to be for the model to choose a point far away from the training data” or “how would the decision change if one of the surrogate model parameters was perturbed by a small amount?” This can be incredibly useful for deriving failure modes of optimization.</p>
-</section>
-<section id="restricted-decision-set-multiple-iterations" class="level3">
-<h3 class="anchored" data-anchor-id="restricted-decision-set-multiple-iterations">Restricted decision set, multiple iterations</h3>
-<p>Instead of optimizing over a large space X, you can restrict the algorithm to a finite set of options x1, x2, etc and maximize the acquisition function by brute force over the set. This technique obviously can’t be used to evaluate acquisition function optimizers (since it is replaced by brute force), but can be used to compare models and acquisition functions. This kind of study helps you understand how algorithms will behave on a smaller set of “representative” options.</p>
-<p>For example, you could have:</p>
-<ul>
-<li>2 “sensible” points far from the training data</li>
-<li>2 “nonsensical” points (eg a non-physical molecule or all-noise image)</li>
-<li>2 “good” points close to training data</li>
-<li>2 “bad” points close to training data</li>
-</ul>
-<p>You can run BO for ~4 iterations and track for each algorithm which 4 choices it makes. If an algorithm chooses “nonsense, nonsense, bad, bad” probably something is wrong. If an algorithm makes sensible choices you can see what the acquisition function difference was between good and bad choices (ideally it is large).</p>
-<p>If the decision set is slightly larger you can look at statistics like “what fraction of inputs were chosen in common” and “what are the statistics of points chosen by BO algorithm A but not by algorithm B?”</p>
-</section>
-<section id="algorithm-switches" class="level3">
-<h3 class="anchored" data-anchor-id="algorithm-switches">Algorithm “switches”</h3>
-<p>Run BO algorithm A for N iterations, then use its evaluation trajectory to initialize algorithm B and run for M iterations. Compare with running algorithm A and B for (N+M) iterations. Significant differences in performance can build understanding for what’s happening in the algorithm without needing to examine the entire long trajectory in a lot of detail. Some examples:</p>
-<ul>
-<li>If A &gt; A/B hybrid &gt; B, probably algorithm A is just better than B on this problem.</li>
-<li>If A/B hybrid &gt; A &gt; B, this is interesting. One possible explanation: A is exploratory, B is exploitative. A explores a lot, finds better solutions, but doesn’t exploit enough. B doesn’t explore enough (and this is a losing strategy if the initial training data is in a bad region of x space). A/B hybrid will explore then exploit.</li>
-<li>If A &gt; B &gt; A/B hybrid, this is also interesting. One possible explanation is that the algorithms explore in different ways (eg in different subspaces). Individually they perform ok because they explore/exploit within their subspace, but combined together they just explore too much (and never exploit the areas they’ve explored).</li>
-</ul>
-</section>
-</section>
-<section id="summary" class="level2">
-<h2 class="anchored" data-anchor-id="summary">Summary</h2>
-<p>In this post I argued that if we assume users will generally use a custom model in BO, then trends / findings from regret-based analysis are unlikely to remain true because similar regrets can be achieved by hugely different behaviours. I suggested studying algorithm <em>behaviours</em> instead, even though this is harder to quantify. I gave some ideas for how “behaviour” could be turned into simpler questions with clearer answers (although not ones that could easily become a “benchmark”).</p>
-<p>This is one of the things I’d like to see most in academic BO papers. I find it disappointing to read papers’ experiment sections and walk away with little to no understanding for what kind of decisions the model is actually making (it feels like reading LLM papers without ever seeing examples of its output text). If you are doing academic BO research, I’d love to hear from you about these ideas. Please feel free to reach out!</p>
-<hr>
-</section>
-<section id="bonus-could-these-evaluation-settings-be-turned-into-a-benchmark" class="level2">
-<h2 class="anchored" data-anchor-id="bonus-could-these-evaluation-settings-be-turned-into-a-benchmark">(Bonus) Could these evaluation settings be turned into a benchmark?</h2>
-<p>Maybe. I could imagine something like a set of challenging “decision scenarios” (aka BO initializations) with a desired decision in each one. BO algorithms could be run for a single iteration in each case, and the fraction of scenarios where the “right” decision is made could be reported as a metric. However, I imagine that defining a “right” decision in each scenario is difficult because it is inherently subjective. Furthermore, it would be hard to capture long-term explore/exploit trade-offs here (a BO algorithm’s exploratory decisions early on will put it in a fundamentally different scenario than an exploitative algorithm).</p>
-
-
-</section>
-
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{tripp2026,
-  author = {Tripp, Austin},
-  title = {Behaviour-Based Evaluations in {Bayesian} Optimization},
-  date = {2026-02-21},
-  url = {https://austintripp.ca/blog/2026-02-21-behaviour-based-BO-evals/},
-  langid = {en}
-}
-</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-tripp2026" class="csl-entry quarto-appendix-citeas">
-Tripp, Austin. 2026. <span>“Behaviour-Based Evaluations in Bayesian
-Optimization.”</span> February 21. <a href="https://austintripp.ca/blog/2026-02-21-behaviour-based-BO-evals/">https://austintripp.ca/blog/2026-02-21-behaviour-based-BO-evals/</a>.
-</div></div></section></div> ]]></description>
-  <category>machine learning</category>
-  <category>bayesian optimization</category>
-  <category>opinion</category>
-  <category>_recent-highlight</category>
-  <guid>https://austintripp.ca/blog/2026-02-21-behaviour-based-BO-evals/</guid>
-  <pubDate>Sat, 21 Feb 2026 22:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
