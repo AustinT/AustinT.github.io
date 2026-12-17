@@ -23,7 +23,7 @@ local dimensions = {
     labels = {
       assisted = { emoji = "🤖", text = "AI-assisted", note = "AI helped with research, editing, or drafting parts of this." },
       ["co-written"] = { emoji = "🤖", text = "AI co-written", note = "Substantial portions were AI-generated or AI-co-authored." },
-      human = { emoji = "✍️", text = "Entirely human", note = "Certified organic: no AI assistance was used." },
+      human = { emoji = "✍️", text = "Entirely human", note = "Certified organic™: no AI assistance was used." },
     },
   },
   {
