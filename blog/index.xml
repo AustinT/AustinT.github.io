@@ -21,7 +21,7 @@
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-ai-human" title="Certified organic™: no AI assistance was used.">✍️ Entirely human</span> <span class="post-badge badge-fresh" title="Published within the last 60 days.">🌱 New</span></p>
+<span class="post-badge badge-ai-human" title="Certified organic™: no AI assistance was used.">✍️ Entirely human</span> <span class="post-badge badge-fresh" title="Published within the last 60 days.">🌱 New</span>
 </div>
 <p>I’ve been sympathetic to effective altruist thinking for almost 10 years now, and as part of that I’ve believed that AI safety was an important problem to work on. A misaligned powerful AI is one of the few things that could actually cause human extinction, and to the extent that we believe such an AI is likely to arise we should work on countermeasures.</p>
 <p>Why then have I been working in biotech / AI for science for the past ~7 years? Aside from some personal bias of finding drug discovery interesting, I thought both that powerful misaligned AI was a distant future threat and that I had very little particular advantage when working on this problem, while I had a promising research agenda in drug discovery that I thought would pay off. Essentially, I thought my impact in drug discovery would be <em>higher</em>, and that I would enjoy it more.</p>
@@ -69,7 +69,7 @@
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-ai-human" title="Writing is all me">✍️ Entirely human</span> <span class="post-badge badge-effort-low" title="Wrote in <1h">✏️ Quick post</span> <span class="post-badge badge-fresh" title="Published within the last 60 days.">🌱 New</span></p>
+<span class="post-badge badge-ai-human" title="Writing is all me">✍️ Entirely human</span> <span class="post-badge badge-effort-low" title="Wrote in <1h">✏️ Quick post</span> <span class="post-badge badge-fresh" title="Published within the last 60 days.">🌱 New</span>
 </div>
 <p>This year I attended the NeurIPS 2026 Paris satellite event, <em>workshops only</em> (like <a href="../../blog//2025-12-18-neurips25/">last year</a>). This conference had a totally different feeling than previous conferences. Previously it was exciting, energizing, and motivating. This year felt more like “AGI is coming, let’s write a few papers while we still can.” And fair enough: AI progress has been crazy in 2026, you’d need to be insane or not paying attention to not feel this way even a little bit.</p>
 <p>Otherwise, here are some takeaways:</p>
@@ -99,7 +99,7 @@
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-confidence-high" title="My own personal experience">☀️ High confidence</span> <span class="post-badge badge-ai-human" title="Writing is all me (wrote with no internet access)">✍️ Entirely human</span> <span class="post-badge badge-effort-low" title="Wrote quickly in ~30min">✏️ Quick post</span> <span class="post-badge badge-originality-low" title="My experience probably matches that of many others. I’m just writing it down.">🪞 Low originality</span> <span class="post-badge badge-fresh" title="Published within the last 60 days.">🌱 New</span></p>
+<span class="post-badge badge-confidence-high" title="My own personal experience">☀️ High confidence</span> <span class="post-badge badge-ai-human" title="Writing is all me (wrote with no internet access)">✍️ Entirely human</span> <span class="post-badge badge-effort-low" title="Wrote quickly in ~30min">✏️ Quick post</span> <span class="post-badge badge-originality-low" title="My experience probably matches that of many others. I’m just writing it down.">🪞 Low originality</span> <span class="post-badge badge-fresh" title="Published within the last 60 days.">🌱 New</span>
 </div>
 <p>I’ve always had a difficult time keeping up with the literature in ML: there are so many cool papers coming out that always get added to my very long reading list, plus many topics I’d like to read up on given the time. Since ~2024 I’ve struggled to cap my reading list at 60 papers, and never managed to get it below 50.</p>
 <p>However, in the past couple of weeks I’ve made a concerted effort to use LLMs to get the gist of papers more quickly.<sup>1</sup> It’s shockingly effective! Two weeks ago I got my reading list down to 25 papers, and I think I could plausibly get it to below 10 by the end of the year.<sup>2</sup></p>
@@ -143,7 +143,7 @@
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-confidence-high" title="Highly confident in the claims.">☀️ High confidence</span> <span class="post-badge badge-ai-human" title="Writing is all me, except for light proofreading and 2 footnotes fact-checked by Claude.">✍️ Entirely human</span> <span class="post-badge badge-effort-medium" title="~1h reading + writing up">🔧 Moderate effort</span> <span class="post-badge badge-originality-medium" title="Inspired by a paper, but with some original insights from me">🧩 Medium originality</span> <span class="post-badge badge-fresh" title="Published within the last 60 days.">🌱 New</span></p>
+<span class="post-badge badge-confidence-high" title="Highly confident in the claims.">☀️ High confidence</span> <span class="post-badge badge-ai-human" title="Writing is all me, except for light proofreading and 2 footnotes fact-checked by Claude.">✍️ Entirely human</span> <span class="post-badge badge-effort-medium" title="~1h reading + writing up">🔧 Moderate effort</span> <span class="post-badge badge-originality-medium" title="Inspired by a paper, but with some original insights from me">🧩 Medium originality</span> <span class="post-badge badge-fresh" title="Published within the last 60 days.">🌱 New</span>
 </div>
 <p>Reading <span class="citation" data-cites="reason2026measuringcoherencepredictivemodels">Reason et al. (2026)</span> today made me realize something surprising (but obvious in hindsight): Bayesian optimization (BO) algorithms usually assume a predictive model which performs Bayesian updating, even though approximate inference methods don’t actually guarantee this. Let’s use a simple example with 2 variables, <img src="https://latex.codecogs.com/png.latex?y_1"> and <img src="https://latex.codecogs.com/png.latex?y_2">. A Bayesian model will specify:</p>
 <ul>
@@ -225,7 +225,7 @@ Reason, Jamie, Vik Shirvaikar, Mark van der Wilk, and Chris Holmes. 2026. <em>Me
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-confidence-medium" title="I’ve thought about this a fair bit, but it’s essentially just speculation.">⛅ Medium confidence</span> <span class="post-badge badge-ai-assisted" title="Claude proofread the post and lightly edited parts for clarity.">🤖 AI-assisted</span> <span class="post-badge badge-effort-medium" title="I spent more time making slides, I typed this up in ≈ 30 minutes.">🔧 Moderate effort</span> <span class="post-badge badge-originality-medium" title="Summary of my own talk/opinion, although this opinion is not very original.">🧩 Medium originality</span></p>
+<span class="post-badge badge-confidence-medium" title="I’ve thought about this a fair bit, but it’s essentially just speculation.">⛅ Medium confidence</span> <span class="post-badge badge-ai-assisted" title="Claude proofread the post and lightly edited parts for clarity.">🤖 AI-assisted</span> <span class="post-badge badge-effort-medium" title="I spent more time making slides, I typed this up in ≈ 30 minutes.">🔧 Moderate effort</span> <span class="post-badge badge-originality-medium" title="Summary of my own talk/opinion, although this opinion is not very original.">🧩 Medium originality</span>
 </div>
 <div class="callout callout-style-simple callout-none no-icon">
 <div class="callout-body d-flex">
@@ -321,7 +321,7 @@ Study.”</span> October 4. <a href="https://austintripp.ca/blog/2026-10-04-high
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-ai-assisted" title="Claude proofread the post and lightly edited parts for clarity.">🤖 AI-assisted</span> <span class="post-badge badge-effort-low" title="A short ~15 minute write-up">✏️ Quick post</span> <span class="post-badge badge-originality-low" title="My notes from other people’s talks">🪞 Low originality</span></p>
+<span class="post-badge badge-ai-assisted" title="Claude proofread the post and lightly edited parts for clarity.">🤖 AI-assisted</span> <span class="post-badge badge-effort-low" title="A short ~15 minute write-up">✏️ Quick post</span> <span class="post-badge badge-originality-low" title="My notes from other people’s talks">🪞 Low originality</span>
 </div>
 <p>Last week (2026-09-29) I had the pleasure of attending a mini-conference in Oxford on Bayesian optimization (BO), focusing mostly on high dimensional BO and the recent paper proposing linear kernels on transformed inputs <span class="citation" data-cites="doumont2026highdimbo">(Doumont et al. 2026)</span>. I gave a talk on how I thought high-dimensional BO is the wrong problem to study (post <a href="../../blog/2026-10-04-high-dim-bo-wrong-problem/">here</a>).</p>
 <p>Here are my main takeaways:</p>
@@ -356,7 +356,7 @@ Doumont, Colin, Donney Fan, Natalie Maus, Jacob R. Gardner, Henry Moss, and Geof
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-effort-low" title="Written in ~30 min after reading the paper">✏️ Quick post</span> <span class="post-badge badge-originality-low" title="Basically a summary of a paper">🪞 Low originality</span></p>
+<span class="post-badge badge-effort-low" title="Written in ~30 min after reading the paper">✏️ Quick post</span> <span class="post-badge badge-originality-low" title="Basically a summary of a paper">🪞 Low originality</span>
 </div>
 <p><a href="https://arxiv.org/abs/2605.21041">Conditioning Gaussian Processes on Almost Anything</a> by <a href="https://henrymoss.github.io/">Henry Moss</a> et al is probably my favourite GP paper of the year so far. GP models are still useful for small data molecular property prediction tasks, so improvements in speed, accuracy, or generality are always welcome.</p>
 <section id="the-method-flowgp" class="level2">
@@ -414,7 +414,7 @@ Doumont, Colin, Donney Fan, Natalie Maus, Jacob R. Gardner, Henry Moss, and Geof
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-confidence-medium" title="I checked the theory myself. I reviewed the experiments like a paper review, but did not audit the code.">⛅ Medium confidence</span> <span class="post-badge badge-ai-co-written" title="Everything after the callout is written by Claude Fable.">🤖 AI co-written</span> <span class="post-badge badge-effort-medium" title="Mostly done by Claude">🔧 Moderate effort</span> <span class="post-badge badge-originality-medium" title="Square-root scaling itself is folklore. I have not seen the one-sided bound, the impossibility proof, or the ceiling measurement elsewhere.">🧩 Medium originality</span></p>
+<span class="post-badge badge-confidence-medium" title="I checked the theory myself. I reviewed the experiments like a paper review, but did not audit the code.">⛅ Medium confidence</span> <span class="post-badge badge-ai-co-written" title="Everything after the callout is written by Claude Fable.">🤖 AI co-written</span> <span class="post-badge badge-effort-medium" title="Mostly done by Claude">🔧 Moderate effort</span> <span class="post-badge badge-originality-medium" title="Square-root scaling itself is folklore. I have not seen the one-sided bound, the impossibility proof, or the ceiling measurement elsewhere.">🧩 Medium originality</span>
 </div>
 <div class="callout callout-style-default callout-caution callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -1456,7 +1456,7 @@ Exact.”</span> September 18. <a href="https://austintripp.ca/blog/2026-09-18-s
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-confidence-high" title="I went through the idea myself in detail">☀️ High confidence</span> <span class="post-badge badge-ai-assisted" title="I wrote some initial messy code, then Claude polished it. Text is my own with light AI help for editing.">🤖 AI-assisted</span> <span class="post-badge badge-effort-high" title="This was a weekend project (excluding thinking time).">💎 High effort</span> <span class="post-badge badge-originality-high" title="Seems like nobody has applied CountSketch to fingerprints before!">💡 High originality</span></p>
+<span class="post-badge badge-confidence-high" title="I went through the idea myself in detail">☀️ High confidence</span> <span class="post-badge badge-ai-assisted" title="I wrote some initial messy code, then Claude polished it. Text is my own with light AI help for editing.">🤖 AI-assisted</span> <span class="post-badge badge-effort-high" title="This was a weekend project (excluding thinking time).">💎 High effort</span> <span class="post-badge badge-originality-high" title="Seems like nobody has applied CountSketch to fingerprints before!">💡 High originality</span>
 </div>
 <p>During a discussion<sup>1</sup> with Claude, it raised the idea of using <em>sketching</em> (random linear projections) to compress molecular fingerprints. After thinking this over a bit, I think it’s actually an amazing idea. This weekend I prototyped the idea in a new Python package <code>fpsketch</code>, and it seems very effective! I think this might be a strict improvement over the default of “folding” fingerprints. I’m excited to try it out and would love for others to try too.</p>
 <p><code>fpsketch</code> <a href="https://pypi.org/project/fpsketch/">is on PyPI</a>: if you work in cheminformatics, please try it out!</p>
@@ -2430,7 +2430,7 @@ background-color: null;
 font-style: inherit;">False</span>)</span>
 <span id="cb13-40">plt.show()</span></code></pre></div></div>
 </details>
-<div id="cell-fig-tanimoto-results" class="cell quarto-layout-panel" data-layout-ncol="1" data-execution_count="8">
+<div id="cell-fig-tanimoto-results" class="cell quarto-layout-panel" data-execution_count="8" data-layout-ncol="1">
 <div class="quarto-layout-row">
 <div class="cell-output cell-output-display quarto-layout-cell" style="flex-basis: 100.0%;justify-content: flex-start;">
 <div id="fig-tanimoto-results" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -2975,7 +2975,7 @@ background-color: null;
 font-style: inherit;">False</span>)</span>
 <span id="cb17-53">plt.show()</span></code></pre></div></div>
 </details>
-<div id="cell-fig-giant-results" class="cell quarto-layout-panel" data-layout-ncol="1" data-execution_count="11">
+<div id="cell-fig-giant-results" class="cell quarto-layout-panel" data-execution_count="11" data-layout-ncol="1">
 <div class="quarto-layout-row">
 <div class="cell-output cell-output-display quarto-layout-cell" style="flex-basis: 100.0%;justify-content: flex-start;">
 <div id="fig-giant-results" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -3136,7 +3136,7 @@ font-style: inherit;">None</span>)</span>
 <span id="cb18-27">cax.set_position([cax_pos.x0, img_pos.y0, cax_pos.width, img_pos.height])</span>
 <span id="cb18-28">plt.show()</span></code></pre></div></div>
 </details>
-<div id="cell-fig-giant-heatmap" class="cell quarto-layout-panel" data-layout-ncol="1" data-execution_count="12">
+<div id="cell-fig-giant-heatmap" class="cell quarto-layout-panel" data-execution_count="12" data-layout-ncol="1">
 <div class="quarto-layout-row">
 <div class="cell-output cell-output-display quarto-layout-cell" style="flex-basis: 100.0%;justify-content: flex-start;">
 <div id="fig-giant-heatmap" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -3223,7 +3223,7 @@ Algorithm.”</span> August 31. <a href="https://austintripp.ca/blog/2026-08-31-
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-confidence-high" title="Highly confident in the claims.">☀️ High confidence</span> <span class="post-badge badge-effort-high" title="Thought a lot about what I wanted to convey with my blog.">💎 High effort</span></p>
+<span class="post-badge badge-confidence-high" title="Highly confident in the claims.">☀️ High confidence</span> <span class="post-badge badge-effort-high" title="Thought a lot about what I wanted to convey with my blog.">💎 High effort</span>
 </div>
 <p>My content standards for this blog have changed over time. Originally I aimed for all the content to be unique and (possibly?) valuable: questions or observations that I thought were original (or at least not easy to find). This included <a href="../../blog/2018/07/02/adam-to-sgd/">the relationship between Adam and SGD</a>, <a href="../../blog/2018/09/12/sparse-matrices-tips1/">tips and tricks for using sparse matrices in scipy</a>, and even <a href="../../blog/2018/10/08/communal-fridge/">some theories about how to manage a communal fridge in a decentralized way</a>. These were not groundbreaking discoveries or anything, maybe just the result of a day of reading, but I thought there was genuine value in distilling my reading into a 10 minute read. I have benefited many times from people explaining clearly in ~15 minutes what would otherwise take hours or days to understand and wanted to contribute.</p>
 <p>Of course, LLMs have changed this a lot. There is now very little value to working out the solutions to small mathematical problems like relating Adam to SGD: LLMs can do that pretty easily. There is also much less value in distilling key insights from documentation or research papers: LLMs can do that too. And I’m also less willing to put half-baked opinion posts online now, at least without asking an LLM “is there an obviously reason why this is dumb”.</p>
@@ -3273,7 +3273,7 @@ Blog.”</span> August 24. <a href="https://austintripp.ca/blog/2026-08-24-blog-
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-confidence-medium" title="Checked conclusions reasonably well but not the code">⛅ Medium confidence</span> <span class="post-badge badge-ai-co-written" title="As explained below, most of the post is directly written by Fable.">🤖 AI co-written</span> <span class="post-badge badge-effort-medium" title="A normal amount of drafting and revision.">🔧 Moderate effort</span> <span class="post-badge badge-originality-high" title="This is commenting on a paper from last year; I have not seen this comment made anywhere else.">💡 High originality</span></p>
+<span class="post-badge badge-confidence-medium" title="Checked conclusions reasonably well but not the code">⛅ Medium confidence</span> <span class="post-badge badge-ai-co-written" title="As explained below, most of the post is directly written by Fable.">🤖 AI co-written</span> <span class="post-badge badge-effort-medium" title="A normal amount of drafting and revision.">🔧 Moderate effort</span> <span class="post-badge badge-originality-high" title="This is commenting on a paper from last year; I have not seen this comment made anywhere else.">💡 High originality</span>
 </div>
 <section id="preamble" class="level2">
 <h2 class="anchored" data-anchor-id="preamble">Preamble</h2>
@@ -3898,7 +3898,7 @@ July 12. <a href="https://austintripp.ca/blog/2026-07-12-grand-challenges-small-
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-confidence-high" title="Highly confident in the claims.">☀️ High confidence</span> <span class="post-badge badge-ai-assisted" title="AI helped with research, editing, or drafting parts of this.">🤖 AI-assisted</span> <span class="post-badge badge-effort-high" title="Carefully researched, drafted, and revised.">💎 High effort</span> <span class="post-badge badge-originality-medium" title="Vecchia is not original but I didn’t come across a comparable tutorial despite intentionally searching for it.">🧩 Medium originality</span></p>
+<span class="post-badge badge-confidence-high" title="Highly confident in the claims.">☀️ High confidence</span> <span class="post-badge badge-ai-assisted" title="AI helped with research, editing, or drafting parts of this.">🤖 AI-assisted</span> <span class="post-badge badge-effort-high" title="Carefully researched, drafted, and revised.">💎 High effort</span> <span class="post-badge badge-originality-medium" title="Vecchia is not original but I didn’t come across a comparable tutorial despite intentionally searching for it.">🧩 Medium originality</span>
 </div>
 <p>I recently found myself wanting to use the Vecchia GP approximation for a problem at work where low-rank approximation methods were a poor fit. I had vaguely heard about this approximation from a conversation with <a href="https://scholar.google.com/citations?user=RHRJtmgAAAAJ">Marcus Noack</a>, and I understood that it was a <em>sparse</em> approximation to the GP covariance. I always assumed this meant rounding near-zero entries in a GP covariance matrix to be exactly zero, thereby creating a sparse matrix.</p>
 <p>The Vecchia approximation is not well-supported in most GP packages, so I needed to implement it myself.<sup>1</sup> In doing so, I realize I had completely misunderstood it: it’s not a sparse approximation of the <em>covariance</em> matrix, but a sparse approximation of the <em>factorization</em> of the <em>precision</em> matrix (the name for the inverse of the covariance matrix).</p>
@@ -9535,7 +9535,7 @@ Explained.”</span> July 3. <a href="https://austintripp.ca/blog/2026-07-03-vec
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-confidence-medium" title="Reasonably confident.">⛅ Medium confidence</span> <span class="post-badge badge-effort-high" title="Carefully researched, drafted, and revised.">💎 High effort</span> <span class="post-badge badge-originality-high" title="While there are many guides on how to collaborate, I didn’t come across this specific advice articulated this way.">💡 High originality</span></p>
+<span class="post-badge badge-confidence-medium" title="Reasonably confident.">⛅ Medium confidence</span> <span class="post-badge badge-effort-high" title="Carefully researched, drafted, and revised.">💎 High effort</span> <span class="post-badge badge-originality-high" title="While there are many guides on how to collaborate, I didn’t come across this specific advice articulated this way.">💡 High originality</span>
 </div>
 <p>I just wrote an article <a href="https://valencelabs.substack.com/p/how-ai-experts-can-drive-better-collaboration">How AI Experts Can Drive Better Collaboration in Drug Discovery</a> on Valence’s substack, reflecting on some experiences I’ve had at Valence/Recursion. Please read it on substack!</p>
 <p>Essentially I argue that, on the margin, AI experts should be more assertive when formulating the problem, since domain experts don’t always get it right. Even though they know the <em>problem</em> well, formalization itself is a skill, and AI experts are probably better on average.</p>
@@ -9558,7 +9558,7 @@ Explained.”</span> July 3. <a href="https://austintripp.ca/blog/2026-07-03-vec
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-originality-low" title="">🪞 Low originality</span></p>
+<span class="post-badge badge-originality-low" title="">🪞 Low originality</span>
 </div>
 <p>A colleague recently introduced me to Quarto and I can’t believe I didn’t know about it sooner! Quarto is a document compiler- you write plain text files in <code>.qmd</code> and compile them to many output formats- pdf, html, slides, etc. For the kinds of writing I do, it feels like a <em>strict upgrade</em> from a set of tools I’ve already been using:</p>
 <ul>
@@ -9781,7 +9781,7 @@ Quarto.”</span> May 10. <a href="https://austintripp.ca/blog/2026-05-10-quarto
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-effort-low" title="Written quickly, without much editing or fact-checking.">✏️ Quick post</span></p>
+<span class="post-badge badge-effort-low" title="Written quickly, without much editing or fact-checking.">✏️ Quick post</span>
 </div>
 <p>Don’t write your paper for somebody to <em>read</em> it, write for somebody to <em>skim</em> it.</p>
 <p>This is my version of a rule I’ve heard many times before in different forms.</p>

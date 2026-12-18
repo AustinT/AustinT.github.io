@@ -154,6 +154,10 @@ window.Quarto = {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="../../blog/index.html"> 
+<span class="menu-text">Blog</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="../../cv/index.html"> 
 <span class="menu-text">CV</span></a>
   </li>  
@@ -164,10 +168,6 @@ window.Quarto = {
   <li class="nav-item">
     <a class="nav-link" href="../../resources/index.html"> 
 <span class="menu-text">Resources</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../blog/index.html"> 
-<span class="menu-text">Blog</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../../now/index.html"> 
@@ -244,7 +244,7 @@ window.Quarto = {
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-confidence-high" title="Highly confident in the claims.">☀️ High confidence</span> <span class="post-badge badge-effort-high" title="Carefully researched, drafted, and revised.">💎 High effort</span> <span class="post-badge badge-originality-high" title="Adding a utility function is of course not my original idea, but in the ML community I don’t think the consequences of excluding it are appreciated at all.">💡 High originality</span></p>
+<span class="post-badge badge-confidence-high" title="Highly confident in the claims.">☀️ High confidence</span> <span class="post-badge badge-effort-high" title="Carefully researched, drafted, and revised.">💎 High effort</span> <span class="post-badge badge-originality-high" title="Adding a utility function is of course not my original idea, but in the ML community I don’t think the consequences of excluding it are appreciated at all.">💡 High originality</span>
 </div>
 <p>Bayesian decision theory is one of the best justifications for BO- particularly for myopic acquisition functions like expected improvement. However, these acquisition functions are only “optimal” if one’s utility function is <span class="math inline">u(y) =
 y</span> (the identity function). Have BO researchers (and BO users) basically <em>forgotten</em> to swap this out for “real” utility functions in practice? In this post I argue that we have basically overlooked this detail (to our own detriment). It’s not <em>too</em> hard to fix, but unfortunately the <span class="math inline">u(y) = y</span> assumption is actually quite deeply embedded, and completely removing it will make things more complicated. Ultimately, despite the difficulty, I think we should do it anyway.</p>

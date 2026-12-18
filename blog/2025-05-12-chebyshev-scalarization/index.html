@@ -154,6 +154,10 @@ window.Quarto = {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="../../blog/index.html"> 
+<span class="menu-text">Blog</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="../../cv/index.html"> 
 <span class="menu-text">CV</span></a>
   </li>  
@@ -164,10 +168,6 @@ window.Quarto = {
   <li class="nav-item">
     <a class="nav-link" href="../../resources/index.html"> 
 <span class="menu-text">Resources</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../../blog/index.html"> 
-<span class="menu-text">Blog</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../../now/index.html"> 
@@ -263,7 +263,7 @@ window.Quarto = {
 
 
 <div class="post-badges">
-<p><span class="post-badge badge-confidence-high" title="Highly confident in the claims.">☀️ High confidence</span> <span class="post-badge badge-effort-high" title="I took a lot of time to understand this and write a proof.">💎 High effort</span> <span class="post-badge badge-originality-medium" title="Of course Chebyshev scalarization isn’t my original idea and I’m sure a comparable proof exists somewhere, but I didn’t find it (with conditions clearly stated), and definitely not alongside interactive examples.">🧩 Medium originality</span></p>
+<span class="post-badge badge-confidence-high" title="Highly confident in the claims.">☀️ High confidence</span> <span class="post-badge badge-effort-high" title="I took a lot of time to understand this and write a proof.">💎 High effort</span> <span class="post-badge badge-originality-medium" title="Of course Chebyshev scalarization isn’t my original idea and I’m sure a comparable proof exists somewhere, but I didn’t find it (with conditions clearly stated), and definitely not alongside interactive examples.">🧩 Medium originality</span>
 </div>
 <p>I’ve been reading about multi-objective optimization recently.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> Many papers state limitations of “linear scalarization” approaches, mainly that it might not be able to represent all Pareto-optimal solutions (if this sentence does not make sense to you, see <a href="#background-to-multi-objective-optimization">background</a>). Chebyshev scalarization is sometimes mentioned as an alternative which <em>can</em> represent all solutions. However, these papers mention it in passing without a proper explanation, and I did not find a good explanation of it online.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
 <p>After doing a bit of my own research,<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> I found that Chebyshev scalarization is actually not too complicated, so I thought <em>I</em> would explain it online. In this post, I:</p>

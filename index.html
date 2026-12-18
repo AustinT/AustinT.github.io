@@ -36,6 +36,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -74,7 +76,73 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
 
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-home-highlights .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-date',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-home-highlights'] = new List('listing-home-highlights', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  </script>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="assets/badges.css">
 </head>
@@ -100,6 +168,10 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./blog/index.html"> 
+<span class="menu-text">Blog</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./cv/index.html"> 
 <span class="menu-text">CV</span></a>
   </li>  
@@ -110,10 +182,6 @@ ul.task-list li input[type="checkbox"] {
   <li class="nav-item">
     <a class="nav-link" href="./resources/index.html"> 
 <span class="menu-text">Resources</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./blog/index.html"> 
-<span class="menu-text">Blog</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./now/index.html"> 
@@ -137,15 +205,7 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#highlighted-blog-posts" id="toc-highlighted-blog-posts" class="nav-link active" data-scroll-target="#highlighted-blog-posts">Highlighted blog posts</a></li>
-  <li><a href="#quick-answers-to-common-questions" id="toc-quick-answers-to-common-questions" class="nav-link" data-scroll-target="#quick-answers-to-common-questions">Quick answers to common questions</a>
-  <ul class="collapse">
-  <li><a href="#contacting-me" id="toc-contacting-me" class="nav-link" data-scroll-target="#contacting-me">Contacting me</a></li>
-  <li><a href="#collaborating-with-me" id="toc-collaborating-with-me" class="nav-link" data-scroll-target="#collaborating-with-me">Collaborating with me</a></li>
-  <li><a href="#hiring-me-for-consulting-or-employment" id="toc-hiring-me-for-consulting-or-employment" class="nav-link" data-scroll-target="#hiring-me-for-consulting-or-employment">Hiring me (for consulting or employment)</a></li>
-  <li><a href="#learning-more-about-me" id="toc-learning-more-about-me" class="nav-link" data-scroll-target="#learning-more-about-me">Learning more about me</a></li>
-  <li><a href="#inspiration-for-your-own-website" id="toc-inspiration-for-your-own-website" class="nav-link" data-scroll-target="#inspiration-for-your-own-website">Inspiration for your own website</a></li>
-  <li><a href="#asking-me-to-put-a-link-to-your-website-on-my-website" id="toc-asking-me-to-put-a-link-to-your-website-on-my-website" class="nav-link" data-scroll-target="#asking-me-to-put-a-link-to-your-website-on-my-website">Asking me to put a link to your website on my website</a></li>
-  </ul></li>
+  <li><a href="#quick-answers-to-common-questions" id="toc-quick-answers-to-common-questions" class="nav-link" data-scroll-target="#quick-answers-to-common-questions">Quick answers to common questions</a></li>
   </ul>
 </nav>
     </div>
@@ -177,40 +237,208 @@ ul.task-list li input[type="checkbox"] {
 <hr>
 <section id="highlighted-blog-posts" class="level2">
 <h2 class="anchored" data-anchor-id="highlighted-blog-posts">Highlighted blog posts</h2>
-<p>See my <a href="./blog">blog page</a> for highlighted and featured posts.</p>
+<div id="listing-home-highlights" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-categories="YW5ub3VuY2VtZW50JTJDQUklMjBzYWZldHklMkNtYWNoaW5lJTIwbGVhcm5pbmc=" data-listing-date-sort="1797501600000" data-listing-file-modified-sort="1797612699781" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="417">
+<a href="./blog/2026-12-17-ai-safety/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Time to work on AI safety?
+</h5>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+Dec 17, 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="bWFjaGluZSUyMGxlYXJuaW5n" data-listing-date-sort="1797328800000" data-listing-file-modified-sort="1797612699781" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="236">
+<a href="./blog/2026-12-15-neurips26/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Review of NeurIPS 2026
+</h5>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+Dec 15, 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="2" data-categories="cmVzZWFyY2glMjBwYXBlcnMlMkN1c2luZyUyMGxhcmdlJTIwbGFuZ3VhZ2UlMjBtb2RlbHM=" data-listing-date-sort="1796731200000" data-listing-file-modified-sort="1797612699781" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="445">
+<a href="./blog/2026-12-08-reading-papers-llms/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Reading papers with LLMs: this is the way
+</h5>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+Dec 8, 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="3" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDYmF5ZXNpYW4lMjBvcHRpbWl6YXRpb24lMkNvcGluaW9u" data-listing-date-sort="1791072000000" data-listing-file-modified-sort="1797612699781" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1007">
+<a href="./blog/2026-10-04-high-dim-bo-wrong-problem/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+High-dimensional BO is the wrong problem to study
+</h5>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+Oct 4, 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="4" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDZHJ1ZyUyMGRpc2NvdmVyeSUyQ2NoZW1pc3RyeQ==" data-listing-date-sort="1788134400000" data-listing-file-modified-sort="1797612699780" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="18" data-listing-word-count-sort="3574">
+<a href="./blog/2026-08-31-fpsketch/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+fpsketch: a better fingerprint compression algorithm
+</h5>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+Aug 31, 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="5" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDcmVzZWFyY2glMjBwYXBlcnMlMkNiYXllc2lhbiUyMG9wdGltaXphdGlvbg==" data-listing-date-sort="1784937600000" data-listing-file-modified-sort="1797612699779" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="22" data-listing-word-count-sort="4342">
+<a href="./blog/2026-07-25-spherical-linear-high-dim-bo/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Why does spherical-linear Bayesian optimization work?
+</h5>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+Jul 25, 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+<p>More on my <a href="./blog">blog page</a>.</p>
 <hr>
 </section>
 <section id="quick-answers-to-common-questions" class="level2">
 <h2 class="anchored" data-anchor-id="quick-answers-to-common-questions">Quick answers to common questions</h2>
-<section id="contacting-me" class="level3">
-<h3 class="anchored" data-anchor-id="contacting-me">Contacting me</h3>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Contacting me
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
 <p>The best way to reach me is by email. My email can be found at the bottom of this page.</p>
-</section>
-<section id="collaborating-with-me" class="level3">
-<h3 class="anchored" data-anchor-id="collaborating-with-me">Collaborating with me</h3>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Collaborating with me
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
 <p>I am happy to work together on academic collaborations (at least ones which are relevant to my work and research interests). Feel free to contact me.</p>
-</section>
-<section id="hiring-me-for-consulting-or-employment" class="level3">
-<h3 class="anchored" data-anchor-id="hiring-me-for-consulting-or-employment">Hiring me (for consulting or employment)</h3>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Hiring me (for consulting or employment)
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
 <p><strong>Full-time</strong>: with rapid advances in AI I’m starting to think about new opportunities, particularly in AI safety or other ways to help AI have a positive impact on humanity. I’m happy to hear about teams doing interesting work! <a href="./no-finance/">Note that I’m not looking for finance roles.</a></p>
 <p><strong>Consulting</strong>: In principle I am also open to contract/consulting work. If you are interested, please reach out by email.</p>
-</section>
-<section id="learning-more-about-me" class="level3">
-<h3 class="anchored" data-anchor-id="learning-more-about-me">Learning more about me</h3>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Learning more about me
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
 <p>You can look at my <a href="./cv">CV</a> to understand my accomplishments, my GitHub profile to look at my code (link below), my Google scholar to view my academic publications (link below), or my <a href="./blog">blog</a> to learn about how I think.</p>
-</section>
-<section id="inspiration-for-your-own-website" class="level3">
-<h3 class="anchored" data-anchor-id="inspiration-for-your-own-website">Inspiration for your own website</h3>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Inspiration for your own website
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
 <p>If you like my website, please adapt it as needed for your own website. All code and content is available under an MIT license. You are free to fork the <a href="https://github.com/AustinT/AustinT.github.io">repository on GitHub</a> or otherwise copy the source code.</p>
 <p>Some blog posts about the design of this website can be found on my <a href="./blog">blog</a>. Perhaps they will be helpful.</p>
 <p>If you do use material from my website, I would appreciate attribution, for example by including a list of websites you copied.</p>
-</section>
-<section id="asking-me-to-put-a-link-to-your-website-on-my-website" class="level3">
-<h3 class="anchored" data-anchor-id="asking-me-to-put-a-link-to-your-website-on-my-website">Asking me to put a link to your website on my website</h3>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Asking me to put a link to your website on my website
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
 <p>I am happy to link to things which I think are high-quality, <em>if</em> I can reasonably assess the page’s quality. Please email me if you think this is the case. Note that if you email me about something completely irrelevant to my expertise and interests then I will <em>not</em> link to it because I <em>cannot</em> determine whether it is high-quality (see <a href="./blog/2026-01-04-odd-link-requests/">this blog post</a> for examples of some irrelevant requests).</p>
+</div>
+</div>
+</div>
 
 
-</section>
+
 </section>
 
 
