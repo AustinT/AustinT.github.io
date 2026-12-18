@@ -80,7 +80,7 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-curated .list');
+    const listingTargetEl = window.document.querySelector('#listing-recent-highlights .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
@@ -93,7 +93,29 @@ ul.task-list li input[type="checkbox"] {
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-curated'] = new List('listing-curated', options);
+    window['quarto-listings']['listing-recent-highlights'] = new List('listing-recent-highlights', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-overall-highlights .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-date','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-overall-highlights'] = new List('listing-overall-highlights', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -206,7 +228,8 @@ window.Quarto = {
    
   <ul>
   <li><a href="#top-topics" id="toc-top-topics" class="nav-link active" data-scroll-target="#top-topics">Top topics</a></li>
-  <li><a href="#featured-posts" id="toc-featured-posts" class="nav-link" data-scroll-target="#featured-posts">Featured Posts</a></li>
+  <li><a href="#recent-highlights" id="toc-recent-highlights" class="nav-link" data-scroll-target="#recent-highlights">Recent highlights</a></li>
+  <li><a href="#overall-highlights" id="toc-overall-highlights" class="nav-link" data-scroll-target="#overall-highlights">Overall highlights</a></li>
   <li><a href="#why-is-my-blog-here-and-not-somewhere-else" id="toc-why-is-my-blog-here-and-not-somewhere-else" class="nav-link" data-scroll-target="#why-is-my-blog-here-and-not-somewhere-else">Why is my blog <em>here</em> (and not somewhere else)</a></li>
   </ul>
 </nav>
@@ -252,11 +275,11 @@ window.Quarto = {
 <li><a href="../blog/all/#category=website">Websites</a> (since I created and continue to maintain this website)</li>
 </ul>
 </section>
-<section id="featured-posts" class="level2">
-<h2 class="anchored" data-anchor-id="featured-posts">Featured Posts</h2>
-<div id="listing-curated" class="quarto-listing quarto-listing-container-default">
+<section id="recent-highlights" class="level2">
+<h2 class="anchored" data-anchor-id="recent-highlights">Recent highlights</h2>
+<div id="listing-recent-highlights" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="YW5ub3VuY2VtZW50JTJDQUklMjBzYWZldHklMkNtYWNoaW5lJTIwbGVhcm5pbmclMkNfcmVjZW50LWhpZ2hsaWdodA==" data-listing-date-sort="1797501600000" data-listing-file-modified-sort="1797505934405" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="417">
+<div class="quarto-post image-right" data-index="0" data-categories="YW5ub3VuY2VtZW50JTJDQUklMjBzYWZldHklMkNtYWNoaW5lJTIwbGVhcm5pbmc=" data-listing-date-sort="1797501600000" data-listing-file-modified-sort="1797597641997" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="417">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2026-12-17-ai-safety/index.html" class="no-external-icon">Time to work on AI safety?</a>
@@ -275,7 +298,7 @@ Dec 17, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDX3JlY2VudC1oaWdobGlnaHQ=" data-listing-date-sort="1797328800000" data-listing-file-modified-sort="1797505934405" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="236">
+<div class="quarto-post image-right" data-index="1" data-categories="bWFjaGluZSUyMGxlYXJuaW5n" data-listing-date-sort="1797328800000" data-listing-file-modified-sort="1797597641997" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="236">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2026-12-15-neurips26/index.html" class="no-external-icon">Review of NeurIPS 2026</a>
@@ -294,7 +317,7 @@ Dec 15, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-categories="cmVzZWFyY2glMjBwYXBlcnMlMkN1c2luZyUyMGxhcmdlJTIwbGFuZ3VhZ2UlMjBtb2RlbHMlMkNfcmVjZW50LWhpZ2hsaWdodA==" data-listing-date-sort="1796731200000" data-listing-file-modified-sort="1797505934405" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="445">
+<div class="quarto-post image-right" data-index="2" data-categories="cmVzZWFyY2glMjBwYXBlcnMlMkN1c2luZyUyMGxhcmdlJTIwbGFuZ3VhZ2UlMjBtb2RlbHM=" data-listing-date-sort="1796731200000" data-listing-file-modified-sort="1797597641997" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="445">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2026-12-08-reading-papers-llms/index.html" class="no-external-icon">Reading papers with LLMs: this is the way</a>
@@ -313,7 +336,7 @@ Dec 8, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="3" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDYmF5ZXNpYW4lMjBvcHRpbWl6YXRpb24lMkNvcGluaW9uJTJDX3JlY2VudC1oaWdobGlnaHQ=" data-listing-date-sort="1791072000000" data-listing-file-modified-sort="1797505934404" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1007">
+<div class="quarto-post image-right" data-index="3" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDYmF5ZXNpYW4lMjBvcHRpbWl6YXRpb24lMkNvcGluaW9u" data-listing-date-sort="1791072000000" data-listing-file-modified-sort="1797597641996" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1007">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2026-10-04-high-dim-bo-wrong-problem/index.html" class="no-external-icon">High-dimensional BO is the wrong problem to study</a>
@@ -332,7 +355,7 @@ Oct 4, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="4" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDZHJ1ZyUyMGRpc2NvdmVyeSUyQ2NoZW1pc3RyeSUyQ19yZWNlbnQtaGlnaGxpZ2h0" data-listing-date-sort="1788134400000" data-listing-file-modified-sort="1797505934403" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="18" data-listing-word-count-sort="3574">
+<div class="quarto-post image-right" data-index="4" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDZHJ1ZyUyMGRpc2NvdmVyeSUyQ2NoZW1pc3RyeQ==" data-listing-date-sort="1788134400000" data-listing-file-modified-sort="1797597641995" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="18" data-listing-word-count-sort="3574">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2026-08-31-fpsketch/index.html" class="no-external-icon">fpsketch: a better fingerprint compression algorithm</a>
@@ -351,7 +374,7 @@ Aug 31, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="5" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDcmVzZWFyY2glMjBwYXBlcnMlMkNiYXllc2lhbiUyMG9wdGltaXphdGlvbiUyQ19yZWNlbnQtaGlnaGxpZ2h0" data-listing-date-sort="1784937600000" data-listing-file-modified-sort="1797505934402" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="22" data-listing-word-count-sort="4342">
+<div class="quarto-post image-right" data-index="5" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDcmVzZWFyY2glMjBwYXBlcnMlMkNiYXllc2lhbiUyMG9wdGltaXphdGlvbg==" data-listing-date-sort="1784937600000" data-listing-file-modified-sort="1797597641995" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="22" data-listing-word-count-sort="4342">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2026-07-25-spherical-linear-high-dim-bo/index.html" class="no-external-icon">Why does spherical-linear Bayesian optimization work?</a>
@@ -370,26 +393,7 @@ Jul 25, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="6" data-categories="X3JlY2VudC1oaWdobGlnaHQlMkNtYWNoaW5lJTIwbGVhcm5pbmclMkNzdGF0aXN0aWNz" data-listing-date-sort="1783036800000" data-listing-file-modified-sort="1797505934395" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="60" data-listing-word-count-sort="11940">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../blog/2026-07-03-vecchia/index.html" class="no-external-icon">The Vecchia Gaussian Process Approximation Explained</a>
-</h3>
-<div class="listing-description">
-<a href="../blog/2026-07-03-vecchia/index.html" class="no-external-icon">
-<p>Explanation of the Vecchia GP approximation (with code).</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="../blog/2026-07-03-vecchia/index.html" class="no-external-icon">
-<div class="listing-date">
-Jul 3, 2026
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="7" data-categories="ZHJ1ZyUyMGRpc2NvdmVyeSUyQ29waW5pb24lMkNfcmVjZW50LWhpZ2hsaWdodA==" data-listing-date-sort="1781136000000" data-listing-file-modified-sort="1797505934394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="69">
+<div class="quarto-post image-right" data-index="6" data-categories="ZHJ1ZyUyMGRpc2NvdmVyeSUyQ29waW5pb24=" data-listing-date-sort="1781136000000" data-listing-file-modified-sort="1797597641990" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="69">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2026-06-11-ai-experts-better-collab/index.html" class="no-external-icon">How AI Experts Can Drive Better Collaboration in Drug Discovery</a>
@@ -408,7 +412,7 @@ Jun 11, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="8" data-categories="b3BpbmlvbiUyQ19yZWNlbnQtaGlnaGxpZ2h0" data-listing-date-sort="1778371200000" data-listing-file-modified-sort="1797505934394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="577">
+<div class="quarto-post image-right" data-index="7" data-categories="b3Bpbmlvbg==" data-listing-date-sort="1778371200000" data-listing-file-modified-sort="1797597641990" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="577">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2026-05-10-quarto-is-great/index.html" class="no-external-icon">Quarto is great!</a>
@@ -427,7 +431,7 @@ May 10, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="9" data-categories="d3JpdGluZyUyQ3Jlc2VhcmNoJTIwcGFwZXJzJTJDb3BpbmlvbiUyQ19yZWNlbnQtaGlnaGxpZ2h0" data-listing-date-sort="1777852800000" data-listing-file-modified-sort="1797505934394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="655">
+<div class="quarto-post image-right" data-index="8" data-categories="d3JpdGluZyUyQ3Jlc2VhcmNoJTIwcGFwZXJzJTJDb3Bpbmlvbg==" data-listing-date-sort="1777852800000" data-listing-file-modified-sort="1797597641990" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="655">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2026-05-04-skimmable-papers/index.html" class="no-external-icon">Write research papers to be <em>skimmed</em></a>
@@ -446,7 +450,7 @@ May 4, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="10" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDYmF5ZXNpYW4lMjBvcHRpbWl6YXRpb24lMkNvcGluaW9uJTJDX3JlY2VudC1oaWdobGlnaHQ=" data-listing-date-sort="1771711200000" data-listing-file-modified-sort="1797505934394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1725">
+<div class="quarto-post image-right" data-index="9" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDYmF5ZXNpYW4lMjBvcHRpbWl6YXRpb24lMkNvcGluaW9u" data-listing-date-sort="1771711200000" data-listing-file-modified-sort="1797597641989" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1725">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2026-02-21-behaviour-based-BO-evals/index.html" class="no-external-icon">Behaviour-based evaluations in Bayesian optimization</a>
@@ -465,7 +469,7 @@ Feb 21, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="11" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDYmF5ZXNpYW4lMjBvcHRpbWl6YXRpb24lMkNvcGluaW9uJTJDX3JlY2VudC1oaWdobGlnaHQ=" data-listing-date-sort="1771254000000" data-listing-file-modified-sort="1797505934394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1424">
+<div class="quarto-post image-right" data-index="10" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDYmF5ZXNpYW4lMjBvcHRpbWl6YXRpb24lMkNvcGluaW9u" data-listing-date-sort="1771254000000" data-listing-file-modified-sort="1797597641989" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1424">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2026-02-16-bo-rebrand/index.html" class="no-external-icon">Rebranding BO away from “black-box” and towards “model-based”</a>
@@ -484,7 +488,7 @@ Feb 16, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="12" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDYmF5ZXNpYW4lMjBvcHRpbWl6YXRpb24lMkNfcmVjZW50LWhpZ2hsaWdodA==" data-listing-date-sort="1771110000000" data-listing-file-modified-sort="1797505934393" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="787">
+<div class="quarto-post image-right" data-index="11" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDYmF5ZXNpYW4lMjBvcHRpbWl6YXRpb24=" data-listing-date-sort="1771110000000" data-listing-file-modified-sort="1797597641989" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="787">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2026-02-14-noise-in-gp-models/index.html" class="no-external-icon">Clarifying noise vs model misspecification in Gaussian Process models (and its importance in BO)</a>
@@ -503,7 +507,7 @@ Feb 14, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="13" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDYmF5ZXNpYW4lMjBvcHRpbWl6YXRpb24lMkNvcGluaW9uJTJDX3JlY2VudC1oaWdobGlnaHQ=" data-listing-date-sort="1770595200000" data-listing-file-modified-sort="1797505934393" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1715">
+<div class="quarto-post image-right" data-index="12" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDYmF5ZXNpYW4lMjBvcHRpbWl6YXRpb24lMkNvcGluaW9u" data-listing-date-sort="1770595200000" data-listing-file-modified-sort="1797597641989" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1715">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2026-02-09-bo-modularity/index.html" class="no-external-icon">We are underselling the modularity of Bayesian optimization</a>
@@ -522,7 +526,7 @@ Feb 9, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="14" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDYmF5ZXNpYW4lMjBvcHRpbWl6YXRpb24lMkNvcGluaW9uJTJDX3JlY2VudC1oaWdobGlnaHQ=" data-listing-date-sort="1770588000000" data-listing-file-modified-sort="1797505934393" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2072">
+<div class="quarto-post image-right" data-index="13" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDYmF5ZXNpYW4lMjBvcHRpbWl6YXRpb24lMkNvcGluaW9u" data-listing-date-sort="1770588000000" data-listing-file-modified-sort="1797597641989" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2072">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2026-02-08-bo-benchmarks/index.html" class="no-external-icon">Why I don’t care about toy benchmarks in BO</a>
@@ -541,45 +545,7 @@ Feb 8, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="15" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDYmF5ZXNpYW4lMjBvcHRpbWl6YXRpb24lMkNvcGluaW9uJTJDX3JlY2VudC1oaWdobGlnaHQ=" data-listing-date-sort="1769472000000" data-listing-file-modified-sort="1797505934393" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1782">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../blog/2026-01-27-forgotten-utility-bo/index.html" class="no-external-icon">We have forgotten about utility functions in BO (whoops!)</a>
-</h3>
-<div class="listing-description">
-<a href="../blog/2026-01-27-forgotten-utility-bo/index.html" class="no-external-icon">
-<p>The Bayesian optimization community has neglected utility functions by defaulting to u(y) = y, which encodes a specific risk/reward preference that rarely matches real users’ needs.</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="../blog/2026-01-27-forgotten-utility-bo/index.html" class="no-external-icon">
-<div class="listing-date">
-Jan 27, 2026
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="16" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDYmF5ZXNpYW4lMjBvcHRpbWl6YXRpb24lMkNvcGluaW9uJTJDX3JlY2VudC1oaWdobGlnaHQ=" data-listing-date-sort="1769378400000" data-listing-file-modified-sort="1797505934393" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="20" data-listing-word-count-sort="3981">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../blog/2026-01-25-model-centric-bo/index.html" class="no-external-icon">My model-centric view of Bayesian optimization</a>
-</h3>
-<div class="listing-description">
-<a href="../blog/2026-01-25-model-centric-bo/index.html" class="no-external-icon">
-<p>This post articulates a “model-centric” view of Bayesian optimization (BO) in which the surrogate model is treated as a user-provided input rather than an internal algorithmic component.</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="../blog/2026-01-25-model-centric-bo/index.html" class="no-external-icon">
-<div class="listing-date">
-Jan 25, 2026
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="17" data-categories="cGVyc29uYWwlMjBkZXZlbG9wbWVudCUyQ19yZWNlbnQtaGlnaGxpZ2h0" data-listing-date-sort="1767571200000" data-listing-file-modified-sort="1797505934393" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="500">
+<div class="quarto-post image-right" data-index="14" data-categories="cGVyc29uYWwlMjBkZXZlbG9wbWVudA==" data-listing-date-sort="1767571200000" data-listing-file-modified-sort="1797597641989" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="500">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2026-01-05-resolutions26/index.html" class="no-external-icon">New Year’s Resolutions for 2026 (and scoring 2025 resolutions)</a>
@@ -598,26 +564,7 @@ Jan 5, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="18" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDc3RhdGlzdGljcyUyQ29waW5pb24lMkNfcmVjZW50LWhpZ2hsaWdodA==" data-listing-date-sort="1762041600000" data-listing-file-modified-sort="1797505934392" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1485">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../blog/2025-11-02-expected-utility/index.html" class="no-external-icon">Justifying expected utility maximization from first principles (Von Neumann–Morgenstern).</a>
-</h3>
-<div class="listing-description">
-<a href="../blog/2025-11-02-expected-utility/index.html" class="no-external-icon">
-<p>An accessible argument for expected utility maximization as a principled approach to decision-making under uncertainty, grounded in the Von Neumann–Morgenstern utility theorem.</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="../blog/2025-11-02-expected-utility/index.html" class="no-external-icon">
-<div class="listing-date">
-Nov 2, 2025
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="19" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDc3RhdGlzdGljcyUyQ19yZWNlbnQtaGlnaGxpZ2h0" data-listing-date-sort="1754784000000" data-listing-file-modified-sort="1797505934392" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2044">
+<div class="quarto-post image-right" data-index="15" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDc3RhdGlzdGljcw==" data-listing-date-sort="1754784000000" data-listing-file-modified-sort="1797597641988" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2044">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2025-08-10-mutual-information-introduction/index.html" class="no-external-icon">An accessible introduction to mutual information using a d20</a>
@@ -636,7 +583,91 @@ Aug 10, 2025
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="20" data-categories="YmxvZyUyQ3NwZWN1bGF0aW9uJTJDX2FsbC10aW1lLWhpZ2hsaWdodA==" data-listing-date-sort="1750636800000" data-listing-file-modified-sort="1797505934391" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="771">
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="overall-highlights" class="level2">
+<h2 class="anchored" data-anchor-id="overall-highlights">Overall highlights</h2>
+<div id="listing-overall-highlights" class="quarto-listing quarto-listing-container-default">
+<div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDc3RhdGlzdGljcw==" data-listing-date-sort="1783036800000" data-listing-file-modified-sort="1797597641990" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="60" data-listing-word-count-sort="11940">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../blog/2026-07-03-vecchia/index.html" class="no-external-icon">The Vecchia Gaussian Process Approximation Explained</a>
+</h3>
+<div class="listing-description">
+<a href="../blog/2026-07-03-vecchia/index.html" class="no-external-icon">
+<p>Explanation of the Vecchia GP approximation (with code).</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../blog/2026-07-03-vecchia/index.html" class="no-external-icon">
+<div class="listing-date">
+Jul 3, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDYmF5ZXNpYW4lMjBvcHRpbWl6YXRpb24lMkNvcGluaW9u" data-listing-date-sort="1769472000000" data-listing-file-modified-sort="1797597641989" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1782">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../blog/2026-01-27-forgotten-utility-bo/index.html" class="no-external-icon">We have forgotten about utility functions in BO (whoops!)</a>
+</h3>
+<div class="listing-description">
+<a href="../blog/2026-01-27-forgotten-utility-bo/index.html" class="no-external-icon">
+<p>The Bayesian optimization community has neglected utility functions by defaulting to u(y) = y, which encodes a specific risk/reward preference that rarely matches real users’ needs.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../blog/2026-01-27-forgotten-utility-bo/index.html" class="no-external-icon">
+<div class="listing-date">
+Jan 27, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="2" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDYmF5ZXNpYW4lMjBvcHRpbWl6YXRpb24lMkNvcGluaW9u" data-listing-date-sort="1769378400000" data-listing-file-modified-sort="1797597641989" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="20" data-listing-word-count-sort="3981">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../blog/2026-01-25-model-centric-bo/index.html" class="no-external-icon">My model-centric view of Bayesian optimization</a>
+</h3>
+<div class="listing-description">
+<a href="../blog/2026-01-25-model-centric-bo/index.html" class="no-external-icon">
+<p>This post articulates a “model-centric” view of Bayesian optimization (BO) in which the surrogate model is treated as a user-provided input rather than an internal algorithmic component.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../blog/2026-01-25-model-centric-bo/index.html" class="no-external-icon">
+<div class="listing-date">
+Jan 25, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="3" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDc3RhdGlzdGljcyUyQ29waW5pb24=" data-listing-date-sort="1762041600000" data-listing-file-modified-sort="1797597641988" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1485">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../blog/2025-11-02-expected-utility/index.html" class="no-external-icon">Justifying expected utility maximization from first principles (Von Neumann–Morgenstern).</a>
+</h3>
+<div class="listing-description">
+<a href="../blog/2025-11-02-expected-utility/index.html" class="no-external-icon">
+<p>An accessible argument for expected utility maximization as a principled approach to decision-making under uncertainty, grounded in the Von Neumann–Morgenstern utility theorem.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../blog/2025-11-02-expected-utility/index.html" class="no-external-icon">
+<div class="listing-date">
+Nov 2, 2025
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="4" data-categories="YmxvZyUyQ3NwZWN1bGF0aW9u" data-listing-date-sort="1750636800000" data-listing-file-modified-sort="1797597641987" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="771">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2025-06-23-blog-in-llm-age/index.html" class="no-external-icon">Blogging in the LLM age: a second golden age for blogs?</a>
@@ -655,7 +686,7 @@ Jun 23, 2025
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="21" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDcGVlciUyMHJldmlldyUyQ19hbGwtdGltZS1iZXN0" data-listing-date-sort="1750550400000" data-listing-file-modified-sort="1797505934391" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1308">
+<div class="quarto-post image-right" data-index="5" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDcGVlciUyMHJldmlldw==" data-listing-date-sort="1750550400000" data-listing-file-modified-sort="1797597641987" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1308">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2025-06-22-ml-conference-review-guide/index.html" class="no-external-icon">My review guide for machine learning conference papers</a>
@@ -674,7 +705,7 @@ Jun 22, 2025
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="22" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDYmF5ZXNpYW4lMjBvcHRpbWl6YXRpb24lMkNfYWxsLXRpbWUtYmVzdA==" data-listing-date-sort="1747008000000" data-listing-file-modified-sort="1797505934391" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="14" data-listing-word-count-sort="2742">
+<div class="quarto-post image-right" data-index="6" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDYmF5ZXNpYW4lMjBvcHRpbWl6YXRpb24=" data-listing-date-sort="1747008000000" data-listing-file-modified-sort="1797597641987" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="14" data-listing-word-count-sort="2742">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2025-05-12-chebyshev-scalarization/index.html" class="no-external-icon">Chebyshev Scalarization Explained</a>
@@ -693,7 +724,7 @@ May 12, 2025
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="23" data-categories="cmVzZWFyY2glMjBwYXBlcnMlMkNfYWxsLXRpbWUtaGlnaGxpZ2h0" data-listing-date-sort="1730678400000" data-listing-file-modified-sort="1797505934388" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="909">
+<div class="quarto-post image-right" data-index="7" data-categories="cmVzZWFyY2glMjBwYXBlcnM=" data-listing-date-sort="1730678400000" data-listing-file-modified-sort="1797597641985" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="909">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2024-11-04-nsga-ii/index.html" class="no-external-icon">Overview of the NSGA-II algorithm for multi-objective optimization</a>
@@ -712,7 +743,7 @@ Nov 4, 2024
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="24" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDc3RhdGlzdGljcyUyQ19hbGwtdGltZS1iZXN0" data-listing-date-sort="1728259200000" data-listing-file-modified-sort="1797505934388" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="900">
+<div class="quarto-post image-right" data-index="8" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDc3RhdGlzdGljcw==" data-listing-date-sort="1728259200000" data-listing-file-modified-sort="1797597641985" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="900">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2024-10-07-problems-with-topk-diversity/index.html" class="no-external-icon">Problems with the top-k diversity metric for diverse optimization</a>
@@ -731,7 +762,7 @@ Oct 7, 2024
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="25" data-categories="c3RhdGlzdGljcyUyQ19hbGwtdGltZS1iZXN0" data-listing-date-sort="1581292800000" data-listing-file-modified-sort="1797505934388" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1711">
+<div class="quarto-post image-right" data-index="9" data-categories="c3RhdGlzdGljcw==" data-listing-date-sort="1581292800000" data-listing-file-modified-sort="1797597641985" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1711">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2020/02/10/monty-hall/index.html" class="no-external-icon">The Monty Hall Problem is Really About Policy Assumptions</a>
@@ -750,7 +781,7 @@ Feb 10, 2020
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="26" data-categories="bWFjaGluZSUyMGxlYXJuaW5nJTJDX2FsbC10aW1lLWJlc3Q=" data-listing-date-sort="1536710400000" data-listing-file-modified-sort="1797505934388" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="599">
+<div class="quarto-post image-right" data-index="10" data-categories="bWFjaGluZSUyMGxlYXJuaW5n" data-listing-date-sort="1536710400000" data-listing-file-modified-sort="1797597641984" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="599">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2018/09/12/sparse-matrices-tips1/index.html" class="no-external-icon">Sparse Matrices: 5 Tips and Tricks</a>
@@ -769,7 +800,7 @@ Sep 12, 2018
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="27" data-categories="c3RhdGlzdGljcyUyQ2RlY2lzaW9uJTIwbWFraW5nJTJDX2FsbC10aW1lLWhpZ2hsaWdodA==" data-listing-date-sort="1534809600000" data-listing-file-modified-sort="1797505934388" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="977">
+<div class="quarto-post image-right" data-index="11" data-categories="c3RhdGlzdGljcyUyQ2RlY2lzaW9uJTIwbWFraW5n" data-listing-date-sort="1534809600000" data-listing-file-modified-sort="1797597641984" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="977">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../blog/2018/08/21/bayes-no-certain-priors/index.html" class="no-external-icon">Why you should never be certain of your beliefs: a Bayesian perspective</a>
