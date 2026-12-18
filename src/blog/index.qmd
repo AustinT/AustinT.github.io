@@ -31,8 +31,8 @@ listing:
     sort: "date desc"
     include:
       highlight: [years, all-time]
-    type: table
-    fields: [date, title, categories]
+    type: grid
+    fields: [title, date]
   # Every post. Also the RSS feed source: blog/index.xml, copied to /rss.xml
   # by scripts/generate_redirects.py.
   - id: all-posts
