@@ -1,5 +1,22 @@
 ---
 title: Austin Tripp
+listing:
+  # The 6 newest posts with any `highlight:` value (see DEVELOPMENT.md).
+  id: home-highlights
+  contents:
+    - "blog/**/index.qmd"
+    - "blog/**/index.ipynb"
+  include:
+    highlight: [months, years, all-time]
+  sort: "date desc"
+  max-items: 6
+  # Quarto bug: with more matching posts than `page-size`, it sets up pagination
+  # JS but (because of `max-items`) renders no pagination bar, and List.js throws.
+  # A page size above the total number of posts avoids that.
+  page-size: 1000
+  type: grid
+  grid-columns: 3
+  fields: [title, date]
 ---
 
 Welcome to [my personal website](/), thanks for visiting!
@@ -23,7 +40,10 @@ or getting any kind of feedback about the website (positive, negative, technical
 
 ## Highlighted blog posts
 
-See my [blog page](/blog) for highlighted and featured posts.
+::: {#home-highlights}
+:::
+
+More on my [blog page](/blog).
 
 ---
 

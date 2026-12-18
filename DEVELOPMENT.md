@@ -117,6 +117,9 @@ longer, promote it by editing the value (`months` → `years` → `all-time`).
 
 For (legacy) Jupyter-notebook posts, put the field in the YAML of the raw frontmatter cell.
 
+The site homepage (`src/index.qmd`) also shows the newest few highlighted posts,
+whatever their value.
+
 ## Redirects
 
 Legacy URLs `/links/`, `/about/` and `/blog/all/` are handled by
