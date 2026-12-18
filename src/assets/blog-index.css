@@ -1,0 +1,7 @@
+/* Styles for the blog landing page (src/blog/index.qmd). */
+
+/* Keep ISO dates (2026-12-17) on one line in the archive table. */
+#listing-all-posts td:first-child,
+#listing-all-posts th:first-child {
+  white-space: nowrap;
+}

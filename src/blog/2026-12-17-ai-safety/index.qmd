@@ -47,7 +47,7 @@ next month or so figuring this out. It seems like the rough options are:
 4. Work on third party AI evaluations.
 
 Expect to see more posts on this soon. I've created a new [AI safety
-categoy](/blog/all/#category=AI%20safety) for these posts in case anybody is
+categoy](/blog/#category=AI%20safety) for these posts in case anybody is
 following.
 
 ---

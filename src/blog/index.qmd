@@ -1,5 +1,9 @@
 ---
 title: "Austin's Blog"
+# Page-only CSS/JS for the category sidebar and the archive table (see files).
+css: ../assets/blog-index.css
+include-after-body:
+  text: <script src="../assets/js/blog-index.js"></script>
 listing:
   # Curated via the `highlight:` frontmatter field (months | years | all-time).
   # "Recent" (`months`) is capped: only the newest `max-items` flagged posts
@@ -15,7 +19,7 @@ listing:
     include:
       highlight: months
     max-items: 16
-    type: default
+    type: grid
     fields: [title, date, description]
   - id: overall-highlights
     contents:
@@ -24,8 +28,25 @@ listing:
     sort: "date desc"
     include:
       highlight: [years, all-time]
-    type: default
-    fields: [title, date, description]
+    type: table
+    fields: [title, date]
+  # Every post. Also the RSS feed source: blog/index.xml, copied to /rss.xml
+  # by scripts/generate_redirects.py.
+  - id: all-posts
+    contents:
+      - "**/index.qmd"
+      - "**/index.ipynb"
+    sort: "date desc"
+    type: table
+    fields: [date, title, categories]
+    date-format: iso
+    sort-ui: [date, title]
+    filter-ui: [title, categories]
+    page-size: 100
+    # Quarto counts categories across *all* listings on the page (highlighted
+    # posts twice); scripts/fix_blog_category_counts.py corrects the counts.
+    categories: true
+    feed: true
 ---
 
 This blog mostly exists to help me clarify my own thoughts on various topics and practice writing.
@@ -33,17 +54,17 @@ As such, the quality of posts is very mixed.
 Even when I do write about things which I have expertise in,
 please don't expect publication-quality writing or fact-checking 😅
 
-[Browse all posts →](/blog/all/)
+[Browse all posts ↓](#all-posts)
 
 ## Top topics
 
 Sometimes I write about topics which I know more about. You may find posts with the following tags useful:
 
-- [Bayesian optimization](/blog/all/#category=bayesian%20optimization) (was essentially my PhD topic)
-- [Machine learning](/blog/all/#category=machine%20learning)
-- [Retrosynthesis](/blog/all/#category=retrosynthesis) (also worked on during my PhD)
-- [PhD](/blog/all/#category=PhD) (since I completed a PhD)
-- [Websites](/blog/all/#category=website) (since I created and continue to maintain this website)
+- [Bayesian optimization](#category=bayesian%20optimization) (was essentially my PhD topic)
+- [Machine learning](#category=machine%20learning)
+- [Retrosynthesis](#category=retrosynthesis) (also worked on during my PhD)
+- [PhD](#category=PhD) (since I completed a PhD)
+- [Websites](#category=website) (since I created and continue to maintain this website)
 
 ## Recent highlights
 
@@ -53,6 +74,11 @@ Sometimes I write about topics which I know more about. You may find posts with 
 ## Overall highlights
 
 ::: {#overall-highlights}
+:::
+
+## All posts
+
+::: {#all-posts}
 :::
 
 ## Why is my blog _here_ (and not somewhere else)

@@ -8,12 +8,17 @@ import shutil
 REDIRECTS = {
     "links": "/resources/",
     "about": "/",
+    # The all-posts archive used to be a separate page. Old links carry a
+    # #category=... filter, which the redirect keeps (see TEMPLATE).
+    "blog/all": "/blog/",
 }
 
 # Files to copy within the output dir (dest: source).
-# Used for legacy feed URLs — feed readers don't follow meta-refresh redirects.
-FILE_MOVES = {
-    "rss.xml": "blog/all/index.xml",
+# Used for legacy feed URLs: feed readers don't follow meta-refresh redirects.
+# Copied, not moved, because the /blog/ page advertises its feed at the
+# original path (<link rel="alternate">), so it must keep existing too.
+FILE_COPIES = {
+    "rss.xml": "blog/index.xml",
 }
 
 TEMPLATE = """\
@@ -21,6 +26,7 @@ TEMPLATE = """\
 <html>
 <head>
   <meta charset="utf-8">
+  <script>location.replace("{target}" + location.hash);</script>
   <meta http-equiv="refresh" content="0; url={target}">
   <link rel="canonical" href="{target}">
   <title>Redirecting...</title>
@@ -49,14 +55,14 @@ def main():
             f.write(TEMPLATE.format(target=target))
         print(f"Created redirect: /{slug}/ -> {target}")
 
-    for dest, src in FILE_MOVES.items():
+    for dest, src in FILE_COPIES.items():
         src_path = os.path.join(args.output_dir, src)
         dest_path = os.path.join(args.output_dir, dest)
         if not os.path.exists(src_path):
-            print(f"Warning: /{src} not found, skipping move to /{dest}")
+            print(f"Warning: /{src} not found, skipping copy to /{dest}")
             continue
-        shutil.move(src_path, dest_path)
-        print(f"Moved: /{src} -> /{dest}")
+        shutil.copyfile(src_path, dest_path)
+        print(f"Copied: /{src} -> /{dest}")
 
 
 if __name__ == "__main__":

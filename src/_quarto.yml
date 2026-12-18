@@ -1,7 +1,9 @@
 project:
   type: website
   output-dir: _site
-  post-render: ../scripts/generate_redirects.py
+  post-render:
+    - ../scripts/generate_redirects.py
+    - ../scripts/fix_blog_category_counts.py
   resources:
     - "CNAME"
     - "blog-images/**"

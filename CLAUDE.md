@@ -16,6 +16,7 @@ Quarto, mostly using Quarto Markdown (`.qmd`) as the source.
   - `src/_site/` — **generated output, do not edit directly** (gitignored)
 - `scripts/` — Build utilities
   - `scripts/generate_redirects.py` — Post-build: writes legacy redirect HTML files
+  - `scripts/fix_blog_category_counts.py` — Post-build: corrects category counts on `/blog/`
 
 ## Post frontmatter format
 

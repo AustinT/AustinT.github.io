@@ -79,7 +79,7 @@ quarto render src/
 quarto publish gh-pages src/ --no-browser
 ```
 
-This renders the site, runs the post-render redirect script automatically, and pushes
+This renders the site, runs the post-render scripts automatically, and pushes
 to the `gh-pages` branch. Alternatively, push to the `src` branch to trigger the
 GitHub Actions workflow automatically.
 
@@ -119,8 +119,10 @@ For (legacy) Jupyter-notebook posts, put the field in the YAML of the raw frontm
 
 ## Redirects
 
-Legacy URLs `/links/` and `/about/` are handled by `scripts/generate_redirects.py`,
-which writes meta-refresh HTML into the render output directory after `quarto render`.
+Legacy URLs `/links/`, `/about/` and `/blog/all/` are handled by
+`scripts/generate_redirects.py`, which writes redirect HTML into the render output
+directory after `quarto render`. The same script copies the blog feed
+(`/blog/index.xml`) to the legacy feed URL `/rss.xml`.
 
 ## Per-post Python environments
 
