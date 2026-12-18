@@ -8,7 +8,7 @@ google-scholar: false
 
 categories:
 - machine learning
-- _recent-highlight
+highlight: months
 
 # Badges
 effort: low

@@ -5,7 +5,7 @@ categories:
 - machine learning
 - statistics
 - opinion
-- _recent-highlight
+highlight: years
 description: "An accessible argument for expected utility maximization as a principled approach to decision-making under uncertainty, grounded in the Von Neumann–Morgenstern utility theorem."
 google-scholar: true
 

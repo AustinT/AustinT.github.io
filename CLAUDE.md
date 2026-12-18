@@ -31,6 +31,9 @@ categories:
 ---
 ```
 
+`highlight: months | years | all-time` is optional and puts the post on
+the `/blog/` front page (see DEVELOPMENT.md). It is not a category.
+
 `description:` is optional. If omitted, Quarto shows the start of the post body as a teaser in listings.
 
 KaTeX math is enabled globally — no `has_math` field needed.

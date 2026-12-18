@@ -112,9 +112,9 @@ but it is not required.
 posts with a category filter sidebar and RSS feed.
 
 **Why:** With 70+ posts, a single listing page serving as both the entry point and
-the full archive is noisy. The landing page at `/blog/` filters to posts tagged
-`_all-time-best`, `_all-time-highlight`, or `_recent-highlight` — a curated
-introduction for new visitors. The full archive at `/blog/all/` serves regular
+the full archive is noisy. The landing page at `/blog/` shows only posts
+with a `highlight:` field (see "Curation via a `highlight:` frontmatter field"
+below) — a curated introduction for new visitors. The full archive at `/blog/all/` serves regular
 readers who want to browse or filter by category.
 
 RSS subscribers and feed readers are directed to `/blog/all/index.xml` (the feed
@@ -153,19 +153,35 @@ other non-post pages.
 
 ---
 
-## Curation tags kept as regular categories
+## Curation via a `highlight:` frontmatter field (not categories)
 
-**Decision:** `_all-time-best`, `_all-time-highlight`, `_recent-highlight` are
-stored as regular Quarto `categories:` values, not hidden.
+**Decision:** Posts are curated onto the `/blog/` landing page with a custom
+frontmatter field `highlight: months | years | all-time` (the intended highlight
+horizon), not with `_`-prefixed categories. Which values appear in which listing,
+and any caps, are configured in `src/blog/index.qmd`, which is the source of truth.
+In short: the short-horizon tier is capped so it rolls off on its own; the
+longer-horizon tiers are shown together and uncapped.
 
-**Why:** Quarto has no concept of hidden tags. The Nikola version hid these
-"meta-tags" from the public tag cloud. In Quarto they will appear in the category
-filter sidebar on `/blog/all/`. This is an accepted trade-off: the tags are visually
-odd but harmless, and hiding them would require either a custom plugin or post-build
-HTML surgery.
+**Why:** The original migration kept the Nikola meta-tags (`_recent-highlight`,
+`_all-time-best`, `_all-time-highlight`) as regular categories because Quarto has
+no hidden tags. That had two problems: the markers showed up in the public
+category sidebar, and the recent marker went stale unless it was removed by hand.
+A custom metadata field is invisible to the category machinery, and capping the
+short-horizon listing makes old highlights expire on their own.
 
-The featured listing on the blog landing page uses these categories as a filter
-(`include: categories: [...]`), so they remain useful.
+**Trade-offs / alternatives considered:**
+
+- The cap is count-based, not time-based: after a long quiet period an old post
+  can still sit under the recent listing. A `highlight-until:` date would fix
+  that but needs a pre-render script, since Quarto listings cannot compare a field
+  to today's date. Revisit if this becomes annoying.
+- A cap applies to a whole listing and drops the *oldest* posts first, so tiers for
+  old posts (e.g. `all-time`) should not share a capped listing.
+- A numeric quality rating was considered; Quarto can sort on a field but cannot
+  combine or threshold fields, so it does not help here.
+- Other designs considered: an ordered path list in `blog/index.qmd` for the
+  permanent tier; a `stars:` rating mapped to expiry windows by a pre-render
+  script; a single flat "featured" list; per-post `highlight-until:` dates.
 
 ---
 

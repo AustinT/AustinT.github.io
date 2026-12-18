@@ -5,7 +5,6 @@ categories:
 - speculation
 - language
 - writing
-# - _recent-highlight
 description: ""
 ---
 

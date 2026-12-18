@@ -4,7 +4,7 @@ date: '2026-06-11'
 categories:
 - drug discovery
 - opinion
-- _recent-highlight
+highlight: months
 description: "Substack post Arguing that AI experts should own the problem formulation."
 citation: false
 

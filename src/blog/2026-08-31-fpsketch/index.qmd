@@ -17,7 +17,7 @@ categories:
 - machine learning
 - drug discovery
 - chemistry
-- _recent-highlight
+highlight: months
 
 # Badges
 confidence: high

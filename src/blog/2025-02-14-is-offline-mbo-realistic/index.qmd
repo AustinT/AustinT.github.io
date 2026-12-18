@@ -4,7 +4,6 @@ date: 2025-02-14
 categories:
 - machine learning
 - speculation
-# - _recent-highlight
 description: "A critical examination of offline model-based optimization (OMBO) as a problem setting."
 google-scholar: true
 ---

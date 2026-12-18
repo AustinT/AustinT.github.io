@@ -103,6 +103,20 @@ description: "One-sentence summary shown in listings."
 
 Use KaTeX math anywhere — it's enabled globally.
 
+### Highlighting a post on the blog front page
+
+Add an optional `highlight:` field to the frontmatter (it is a regular metadata
+field, not a category, so it never appears in the public tag list):
+
+```yaml
+highlight: months        # or: years, all-time
+```
+
+The value is how long you expect the post to stay highlighted. To keep a post visible
+longer, promote it by editing the value (`months` → `years` → `all-time`).
+
+For (legacy) Jupyter-notebook posts, put the field in the YAML of the raw frontmatter cell.
+
 ## Redirects
 
 Legacy URLs `/links/` and `/about/` are handled by `scripts/generate_redirects.py`,

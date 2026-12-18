@@ -3,7 +3,7 @@ title: Quarto is great!
 date: '2026-05-10'
 categories:
 - opinion
-- _recent-highlight
+highlight: months
 description: "Just discovered Quarto; here's what I like about it."
 
 originality: low

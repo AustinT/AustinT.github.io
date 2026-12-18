@@ -11,7 +11,7 @@ categories:
 - machine learning
 - bayesian optimization
 - opinion
-- _recent-highlight
+highlight: months
 
 # Badges
 originality: medium

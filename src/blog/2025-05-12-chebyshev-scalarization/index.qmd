@@ -4,7 +4,7 @@ date: 2025-05-12
 categories:
 - machine learning
 - bayesian optimization
-- _all-time-best
+highlight: all-time
 description: "A self-contained explanation of Chebyshev scalarization for multi-objective optimization."
 google-scholar: true
 

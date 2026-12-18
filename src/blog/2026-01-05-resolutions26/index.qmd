@@ -3,7 +3,7 @@ title: New Year's Resolutions for 2026 (and scoring 2025 resolutions)
 date: 2026-01-05T00:00Z
 categories:
 - personal development
-- _recent-highlight
+highlight: months
 description: ""
 ---
 

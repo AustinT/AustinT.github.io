@@ -5,7 +5,7 @@ categories:
 - machine learning
 - bayesian optimization
 - opinion
-- _recent-highlight
+highlight: months
 description: "A critique of toy benchmark functions (Ackley, Branin, Hartmann, etc.) as evaluation tools for Bayesian optimization."
 google-scholar: true
 

@@ -10,7 +10,7 @@ google-scholar: false
 categories:
 - research papers
 - using large language models
-- _recent-highlight
+highlight: months
 
 # Badges
 originality: low

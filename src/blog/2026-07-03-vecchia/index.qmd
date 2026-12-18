@@ -2,9 +2,9 @@
 title: "The Vecchia Gaussian Process Approximation Explained"
 date: '2026-07-03'
 categories:
-- _recent-highlight
 - machine learning
 - statistics
+highlight: years
 description: "Explanation of the Vecchia GP approximation (with code)."
 
 # Custom badges

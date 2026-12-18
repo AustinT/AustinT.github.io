@@ -13,7 +13,7 @@ categories:
 - machine learning
 - research papers
 - bayesian optimization
-- _recent-highlight
+highlight: months
 
 # Badges
 confidence: medium
