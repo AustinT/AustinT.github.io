@@ -99,29 +99,29 @@ Aside form these, I have also found the following programs highly useful:
 
 Since podcasts change all the time, I have noted the year beside these recommendations.
 
-- (2024) 80,000 hours podcast ([link](https://80000hours.org/podcast/)).
+- \(2024) 80,000 hours podcast ([link](https://80000hours.org/podcast/)).
   They have good guests about solving neglected problems.
-- (2024) Conversations with Tyler
+- \(2024) Conversations with Tyler
   ([link](https://conversationswithtyler.com/)).
   He asks very niche questions to a wide range of guests.
   I listen to this podcast mostly for "breadth"
   and for the feeling of accessing an interesting conversation
   about an unfamiliar topic.
-- (2024) Dwarkesh ([link](https://www.dwarkeshpatel.com/about)) does a
+- \(2024) Dwarkesh ([link](https://www.dwarkeshpatel.com/about)) does a
   lot of really good interviews.
-- (2024) Conflicted
+- \(2024) Conflicted
   ([link](https://messageheard.com/podcasts/conflicted)).
   Introductions to various conflicts int the Middle East.
   It is entertaining, yet informative.
-- (2024) Clearer Thinking
+- \(2024) Clearer Thinking
   ([link](https://podcast.clearerthinking.org/)).
   Good range of guests and the host does a good job at unpacking
   the guests' arguments and pushing back.
-- (2024) EconTalk
+- \(2024) EconTalk
   ([link](https://www.econtalk.org/)).
   Good range of guests. Mostly economics,
   but also guests from other areas.
-- (2024) Acquired
+- \(2024) Acquired
   ([link](https://www.acquired.fm/)).
   Entertaining "biographies" of famous companies.
 
