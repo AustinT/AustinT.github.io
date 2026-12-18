@@ -14,6 +14,12 @@ __pycache__/
 # Quarto output
 src/_site/
 src/.quarto/
+# Quarto snapshots site_libs here and copies it back over fresh libraries when
+# it restores a frozen post, so a committed copy pins old Quarto JS (e.g. the
+# listing script) across upgrades. None of our frozen posts need it. If a post's
+# executed output ever needs its own JS libraries (e.g. htmlwidgets), revisit
+# this: see decisions/quarto-migration.md.
+src/_freeze/site_libs/
 
 # Mac files
 .DS_store

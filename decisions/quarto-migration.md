@@ -209,6 +209,36 @@ outputs. Freezing preserves those outputs without re-running the cells.
 
 ---
 
+## `src/_freeze/site_libs/` is not committed
+
+**Decision:** The rest of `src/_freeze/` is committed, but its `site_libs/`
+subfolder is gitignored.
+
+**Why:** After a full render Quarto copies the project's `site_libs` into
+`_freeze/site_libs`, minus the libraries it knows it can regenerate. Whenever it
+restores a frozen post it copies that folder back over the freshly generated
+libraries. The folder ends up holding Quarto's own listing and clipboard scripts,
+and a committed copy keeps serving whichever Quarto version first wrote it, even
+after upgrades (locally and on CI). Nothing errors and git shows no change. This
+was found because the deployed `quarto-listing.js` was older than the installed
+Quarto's.
+
+The folder exists for libraries that only a post's *executed* output brings
+(e.g. htmlwidgets), which a restored post can't recreate. No current post needs
+it: the frozen results declare no such dependencies, and the one post with
+interactive output loads its JS from a CDN via tags stored in its own results.
+
+**Trade-offs:**
+
+- If a future post's output needs its own JS libraries, CI won't have them
+  (they would only exist in the untracked folder). Then either commit that post's
+  libraries or go back to committing the folder and refreshing it after Quarto
+  upgrades.
+- A local copy of the folder still goes stale after upgrading Quarto locally,
+  which only affects local renders. Delete it to refresh.
+
+---
+
 ## Footer: social links, no dynamic build date
 
 **Decision:** The page footer contains social links and a static copyright line.
