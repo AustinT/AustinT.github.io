@@ -4,6 +4,11 @@ title: "Austin's Blog"
 css: ../assets/blog-index.css
 include-after-body:
   text: <script src="../assets/js/blog-index.js"></script>
+
+# Most blog entries have a citation, but my blog homepage doesn't need one
+citation: false
+
+# Listings to group posts
 listing:
   # Curated via the `highlight:` frontmatter field (months | years | all-time).
   # "Recent" (`months`) is capped: only the newest `max-items` flagged posts
