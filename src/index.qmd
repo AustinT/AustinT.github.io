@@ -49,19 +49,18 @@ More on my [blog page](/blog).
 
 ## Quick answers to common questions
 
-### Contacting me
-
+::: {.callout-note collapse="true" appearance="simple" icon="false" title="Contacting me"}
 The best way to reach me is by email.
 My email can be found at the bottom of this page.
+:::
 
-### Collaborating with me
-
+::: {.callout-note collapse="true" appearance="simple" icon="false" title="Collaborating with me"}
 I am happy to work together on academic collaborations
 (at least ones which are relevant to my work and research interests).
 Feel free to contact me.
+:::
 
-### Hiring me (for consulting or employment)
-
+::: {.callout-note collapse="true" appearance="simple" icon="false" title="Hiring me (for consulting or employment)"}
 **Full-time**: with rapid advances in AI I'm starting to think about new opportunities,
 particularly in AI safety or other ways to help AI have a positive impact on humanity.
 I'm happy to hear about teams doing interesting work!
@@ -69,16 +68,16 @@ I'm happy to hear about teams doing interesting work!
 
 **Consulting**: In principle I am also open to contract/consulting work.
 If you are interested, please reach out by email.
+:::
 
-### Learning more about me
-
+::: {.callout-note collapse="true" appearance="simple" icon="false" title="Learning more about me"}
 You can look at my [CV](/cv) to understand my accomplishments,
 my GitHub profile to look at my code (link below),
 my Google scholar to view my academic publications (link below),
 or my [blog](/blog) to learn about how I think.
+:::
 
-### Inspiration for your own website
-
+::: {.callout-note collapse="true" appearance="simple" icon="false" title="Inspiration for your own website"}
 If you like my website, please adapt it as needed for your own website. All
 code and content is available under an MIT license. You are free to fork the
 [repository on GitHub](https://github.com/AustinT/AustinT.github.io)
@@ -89,9 +88,9 @@ Perhaps they will be helpful.
 
 If you do use material from my website, I would appreciate attribution, for
 example by including a list of websites you copied.
+:::
 
-### Asking me to put a link to your website on my website
-
+::: {.callout-note collapse="true" appearance="simple" icon="false" title="Asking me to put a link to your website on my website"}
 I am happy to link to things which I think are high-quality,
 _if_ I can reasonably assess the page's quality.
 Please email me if you think this is the case.
@@ -100,3 +99,4 @@ to my expertise and interests then I will _not_ link to it
 because I _cannot_ determine whether it is high-quality
 (see [this blog post](/blog/2026-01-04-odd-link-requests/)
 for examples of some irrelevant requests).
+:::
