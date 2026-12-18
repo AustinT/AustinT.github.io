@@ -21,6 +21,9 @@ listing:
     max-items: 16
     type: grid
     fields: [title, date, description]
+    # Characters (Quarto default 175). Applies to written descriptions and to
+    # the auto-teaser taken from a post's first paragraph.
+    max-description-length: 120
   - id: overall-highlights
     contents:
       - "**/index.qmd"
@@ -29,7 +32,7 @@ listing:
     include:
       highlight: [years, all-time]
     type: table
-    fields: [title, date]
+    fields: [date, title, categories]
   # Every post. Also the RSS feed source: blog/index.xml, copied to /rss.xml
   # by scripts/generate_redirects.py.
   - id: all-posts

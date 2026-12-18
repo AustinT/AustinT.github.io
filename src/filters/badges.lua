@@ -144,7 +144,10 @@ function Pandoc(doc)
     table.insert(inlines, b)
   end
 
-  local badge_div = pandoc.Div({ pandoc.Para(inlines) }, pandoc.Attr("", { "post-badges" }))
+  -- Plain, not Para: no <p> wrapper. Quarto builds listing teasers for posts
+  -- without a description from the first <p> in the post, which would
+  -- otherwise be this badge row.
+  local badge_div = pandoc.Div({ pandoc.Plain(inlines) }, pandoc.Attr("", { "post-badges" }))
   table.insert(doc.blocks, 1, badge_div)
   return doc
 end
