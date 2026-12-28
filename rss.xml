@@ -9,8 +9,201 @@
 <link>https://austintripp.ca/blog/</link>
 <atom:link href="https://austintripp.ca/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description>Austin Tripp&#39;s personal website</description>
-<generator>quarto-1.11.9</generator>
-<lastBuildDate>Thu, 17 Dec 2026 10:00:00 GMT</lastBuildDate>
+<generator>quarto-1.11.10</generator>
+<lastBuildDate>Mon, 28 Dec 2026 12:00:00 GMT</lastBuildDate>
+<item>
+  <title>What might a high-quality paper look like in a world of LLMs?</title>
+  <dc:creator>Austin Tripp</dc:creator>
+  <link>https://austintripp.ca/blog/2026-12-28-writing-papers-llms/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="post-badges">
+<span class="post-badge badge-confidence-medium" title="I like all these ideas but am not completely convinced on any of them. I’m essentially just throwing out ideas into the broader conversation.">⛅ Medium confidence</span> <span class="post-badge badge-ai-human" title="Certified organic™: no AI assistance was used.">✍️ Entirely human</span> <span class="post-badge badge-effort-medium" title="Spent about a half day writing this. Ideally I’d polish this more but I needed to move on to other things.">🔧 Moderate effort</span> <span class="post-badge badge-originality-medium" title="">🧩 Medium originality</span> <span class="post-badge badge-fresh" title="Published within the last 60 days.">🌱 New</span>
+</div>
+<p>I <a href="../../blog/2026-12-08-reading-papers-llms/">wrote recently</a> that feeding a paper into an LLM and asking for a summary or answers to specific questions is usually better than skimming it. If you accept this view I think it massively changes what a high-quality paper will look like. This post is my attempt to explain what this might look like.</p>
+<p>Section&nbsp;1 explains some assumptions behind this post; feel free to jump to Section&nbsp;2 for the ideas themselves.</p>
+<section id="sec-setup" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="sec-setup"><span class="header-section-number">1</span> Thought experiment setup</h2>
+<p>For this thought experiment, I first set aside the possibility of superintelligence and assumed that the research world looks normal in the future, except that we have LLMs that look like today’s LLMs.<sup>1</sup> Then, I made the following assumptions:</p>
+<ol type="1">
+<li>Scientists write papers to clearly communicate their ideas and results.</li>
+<li>Scientists all have access to LLMs and use them to help read/understand papers, and think that it often makes sense to use them as a supplement or complement to reading the paper end to end.</li>
+<li>Scientists know and openly acknowledge that everybody thinks this way.</li>
+</ol>
+<p>Running with these assumptions and trying to imagine an equilibrium that scientists are generally happy with, I conclude that a well-written paper will <em>help</em> the reader to choose what to read themselves and what to read with LLM assistance, <em>and</em> be legible to the LLM should the reader choose to read with LLM assistance.</p>
+<p>The proposals below are about how to effectively do this.</p>
+<div class="callout callout-style-simple callout-none no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">None</span>Do these assumptions made sense?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>There are definitely problems. Scientists unfortunately <em>do not</em> always try to write articles to clearly communicate ideas and results,<sup>2</sup> although I expect no scientist would publicly oppose this ideal. There are also some disciplines in academia which seem to be flirting with the idea of “AI supports lazy thinking and we shouldn’t use it”, and if this becomes the norm it might push scientists to pretend that their colleagues are not all using AI (breaking assumption 3). But I suspect that <em>most</em> scientists will try to write clear papers, <em>most</em> scientists will use LLMs, and <em>most</em> scientists will assume their colleagues are also doing this.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-none no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">None</span>Why do I call this an equilibrium?
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>By “equilibrium”, I am imagining a quasi game-theoretic setup with many players (the scientists) that have reading strategies and writing strategies, they pay costs to read papers and get rewards for learning interesting things from papers.</p>
+<p>With paper writing as it is now, I think the strategy “sometimes read the paper but more often get an LLM summary” is far better than no LLM use at all.<sup>3</sup> Readers following this strategy will appreciate papers that make this process easy (lowering the cost they pay to read), incentivizing the writing of such papers. The more that papers are written to make this process easy, the more that readers will be incentivized to read papers in this mixed way. No author or reader is rewarded for deviating from this strategy, so it forms a kind of equilibrium.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="sec-ideas" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="sec-ideas"><span class="header-section-number">2</span> Paper writing ideas</h2>
+<p>Here are my ideas. Note they are not mutually exclusive, and are roughly in order from least controversial to most controversial.</p>
+<section id="make-a-plain-text-version-of-the-paper-easily-accessible" class="level3" data-number="2.1">
+<h3 data-number="2.1" class="anchored" data-anchor-id="make-a-plain-text-version-of-the-paper-easily-accessible"><span class="header-section-number">2.1</span> Make a plain-text version of the paper easily accessible</h3>
+<p>LLMs have a bunch of machinery to read PDFs, but PDF to text conversion is fundamentally hard (e.g.&nbsp;tables / figures often get scrambled or misinterpreted). This hassle can be entirely avoided by making a plain text version of the paper easily accessible.</p>
+<p>Currently I’ve only seen arXiv do this (where the raw <code>.tex</code> source is available for download). Most journals just offer a PDF for download or an interactive HTML reading page. A “download plain text version” button for every publisher would remove a lot of friction for readers, and allow cheaper LLMs without advanced PDF parsing features to be used.</p>
+</section>
+<section id="write-shorter-papers-with-a-longer-appendices" class="level3" data-number="2.2">
+<h3 data-number="2.2" class="anchored" data-anchor-id="write-shorter-papers-with-a-longer-appendices"><span class="header-section-number">2.2</span> Write shorter papers with a longer appendices</h3>
+<p>A common use of LLMs for paper reading is to get a condensed version of the paper (eg the main takeaways, the key results, or an explanation of the question the paper is answering). The more that readers want this, the more it makes sense for the main text of the paper to <em>be this condensed version</em>, with the “full paper” becoming something like an appendix.</p>
+<p>Appendices are normally difficult to read because they don’t have a linear narrative structure, which is what I think prevents appendices from growing too long as things currently are. However, LLMs make retrieving content from long appendices substantially easier, thereby making them more accessible to readers.</p>
+<div class="callout callout-style-simple callout-none no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">None</span>Example: my <code>fpsketch</code> paper
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>I tried to write my <a href="https://arxiv.org/abs/2612.15163">recent <code>fpsketch</code> paper</a> in this way. It is ~6 pages of main text with 40 pages of references and appendices. The appendices contain:</p>
+<ul>
+<li>Long, very precise statements of the <code>fpsketch</code> algorithm.</li>
+<li>Formal statements of theorems that are just casually stated in 1 line in the main text.</li>
+<li>~6 pages going through related work in detail and comparing them point by point with <code>fpsketch</code>.</li>
+</ul>
+<p>Normally I would have put a longer description of the related work and the theorems in the main text, even though users who just want to understand what this python package does probably won’t care about these details. Instead, I mentioned them briefly in the main text and pointed readers to the appendices. Super interested readers can read the appendices directly, and readers who want more details than the main text but less than the full appendix can use an LLM to curate what they want to read.</p>
+</div>
+</div>
+</section>
+<section id="include-more-speculation-comments-or-answers-to-potential-questions" class="level3" data-number="2.3">
+<h3 data-number="2.3" class="anchored" data-anchor-id="include-more-speculation-comments-or-answers-to-potential-questions"><span class="header-section-number">2.3</span> Include more speculation, comments, or answers to potential questions</h3>
+<p>Specifically I’m imagining including an “FAQ” section in the appendix to answer miscellaneous questions that readers might have, which aren’t naturally answered in the course of the paper’s main narrative. If readers might upload a paper and ask a question like “what’s the argument for using this paper’s algorithm”, a direct answer to that question in the paper would be helpful for the LLM to refer to instead of generating its own response.</p>
+<div class="callout callout-style-simple callout-none no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">None</span>Example: my <code>fpsketch</code> paper
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>I tried this in my <a href="https://arxiv.org/abs/2612.15163">recent <code>fpsketch</code> paper</a>, in Appendix E.3.<sup>4</sup> I preemptively answered 3 categories of questions that didn’t feel natural to answer in the main text:</p>
+<ol type="1">
+<li>Motivation / novelty: what’s wrong with previous methods for Tanimoto similarity, and why should I want to use Tanimoto similarity in the first place?</li>
+<li>Practical usage: things like “how do I choose the embedding dimension”.</li>
+<li>Results / extensions: things like “how would I combine it with other methods in a larger workflow”.</li>
+</ol>
+<p>I figured these would be the main questions that reviewers or users would have. Even if they were answered <em>indirectly</em> in the paper, I thought a direct answer would help.</p>
+</div>
+</div>
+</section>
+<section id="state-explicitly-who-the-audience-is" class="level3" data-number="2.4">
+<h3 data-number="2.4" class="anchored" data-anchor-id="state-explicitly-who-the-audience-is"><span class="header-section-number">2.4</span> State explicitly who the audience is</h3>
+<p>Papers are usually written with a particular audience in mind, typically determined by the publication venue. This determines what papers explain explicitly and what they assume the reader already knows (example<sup>5</sup>). A large part of the value for LLM-assisted paper reading is knowing if you are <em>not</em> the paper’s target audience, in which case you’re probably better off getting the LLM’s summary. My proposal is to include an explicit paragraph about who the audience is to make it easier for readers to judge whether they are the audience. For example:</p>
+<blockquote class="blockquote">
+<p>We’ve written this paper assuming undergraduate linear algebra knowledge, familiarity with graph neural networks, and how molecules can be represented as graphs.</p>
+</blockquote>
+<p>I’m not sure why we don’t see this more already- my guess is that most journals have a pretty clear conception of who their audience is, or perhaps it is just seen as distasteful to say explicitly who you are writing for (since it’s basically the same as saying who you are <em>not</em> writing for). In any case, as interdisciplinary work becomes more common I think such statements will be more and more useful.</p>
+</section>
+<section id="papers-with-a-branched-or-non-linear-structure" class="level3" data-number="2.5">
+<h3 data-number="2.5" class="anchored" data-anchor-id="papers-with-a-branched-or-non-linear-structure"><span class="header-section-number">2.5</span> Papers with a branched or non-linear structure</h3>
+<p>Building on the idea above, what about a different intended audience for different sections of the paper? This could enable anything from a simple “skip this section if you already know about X” to a full “choose your own adventure” paper with different paths for different readers.</p>
+<p>For example, imagine a paper like the following:</p>
+<pre><code>&gt; - §1: Start ... GOTO §2 or §3
+&gt; - §2: intro for computer scientists ... GOTO §4.2
+&gt; - §3: intro for chemists ... GOTO §4.1
+&gt; - §4: methods
+&gt;     - §4.1: high-level
+&gt;     - §4.2: detailed methods
+&gt;     - ... GOTO §5 or Appendix X
+&gt; - §5: experiments
+&gt; - [...]</code></pre>
+<p>While this might seem like a confusing and difficult structure, arguably it’s better to have something accessible to multiple audiences with a bit of jumping around than something fully accessible to one audience but very inaccessible to another audience.</p>
+</section>
+<section id="sections-only-written-for-llms" class="level3" data-number="2.6">
+<h3 data-number="2.6" class="anchored" data-anchor-id="sections-only-written-for-llms"><span class="header-section-number">2.6</span> Sections only written for LLMs</h3>
+<p>Building again on the idea of explicitly stating an audience: could there be sections where the intended audience is an LLM? These could be sections that are text-heavy, poorly explained, or otherwise difficult for a person to read.</p>
+<p>I think that one should never <em>aim</em> to include these in a paper, but since people often do rushed work and write poorly I think it would at least be better for this low-quality work to be labelled as such so people don’t spend unnecessary time on it.</p>
+</section>
+</section>
+<section id="should-we-change-papers-for-llms" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="should-we-change-papers-for-llms"><span class="header-section-number">3</span> <em>Should</em> we change papers for LLMs?</h2>
+<p>An alternative view I suspect that many academics hold is that we shouldn’t re-format papers to be less understandable to unaided humans, since the point of a paper is human understanding. I don’t totally reject this view, but I have three counter-points:</p>
+<ol type="1">
+<li>To the extent that people are already using LLMs to help read papers I think we’ve already failed to make papers understandable by unaided humans.</li>
+<li>Papers are written for a particular audience, and even a well-written paper will probably not be understandable by people outside that audience.</li>
+<li>Time is finite and there are many papers, so people need to choose between reading fewer papers in more detail or reading more papers in less detail. The latter choice may often be the correct one, and LLMs are a useful tool for this, and we shouldn’t intentionally hinder readers from using this tool.</li>
+</ol>
+</section>
+<section id="conclusions" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="conclusions"><span class="header-section-number">4</span> Conclusions</h2>
+<p>I wrote this post to propose some ideas without necessarily fully endorsing them. At the moment, the ideas I most strongly endorse are:</p>
+<ol type="1">
+<li>Making a plain-text version available.</li>
+<li>Putting more details in appendices.</li>
+<li>Proactively answering questions in appendices.</li>
+</ol>
+<p>These feel like they leverage LLMs to enhance the LLM-assisted reading experience, without fundamentally changing what a paper is or detracting much from the non-LLM assisted reading experience.</p>
+<p>However, as I alluded to in <a href="../../blog/2026-12-17-ai-safety/">my previous blog post</a>, I’m not convinced that human understanding will drive scientific discovery in the future, possibly making papers a lot less relevant. So, at least for the next little while, writing papers will (probably) not be my priority.</p>
+
+
+</section>
+
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
+
+<ol>
+<li id="fn1"><p>This is not because I don’t believe in superintelligence coming- it’s because superintelligence probably means that humans have no role in science anymore, and in that world I imagine academic papers won’t have much of a purpose. That being said, even with current AI it feels childish to predict that the world will still look “normal” in 10 years. However, this line of thinking basically derails this thought experiment before it can start, so for the purposes of this post let’s just suspend our disbelief and just imagine a normal world where people use more advanced AI to read and write papers.↩︎</p></li>
+<li id="fn2"><p>“Publish or perish” means academics feel pressure to write papers even if they don’t have much to say. In this circumstance, dressing up their simple idea with complex language and excessive formalism probably helps them get published.↩︎</p></li>
+<li id="fn3"><p>A future with only LLMs and no direct reading of papers seems plausible, but if that’s the case I doubt scientists will continue trying to write papers (instead maybe just writing notes for LLMs), so a future where papers exist is probably also a future where people actually read papers at least sometimes.↩︎</p></li>
+<li id="fn4"><p>of v1 of the paper (in case I update it later on).↩︎</p></li>
+<li id="fn5"><p>For example, at NeurIPS papers assume readers are familiar with basic linear algebra, so statements like “let <img src="https://latex.codecogs.com/png.latex?W%5Cin%5Cmathbb%7BR%7D%5E%7Bn%5Ctimes%0Am%7D"> be a layer of neural network weights” would be acceptable in the introduction of a paper, while the same content published in a medical journal would presumably require a longer explanation of what a matrix is and what a neural network is.↩︎</p></li>
+</ol>
+</section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{tripp2026,
+  author = {Tripp, Austin},
+  title = {What Might a High-Quality Paper Look Like in a World of
+    {LLMs?}},
+  date = {2026-12-28},
+  url = {https://austintripp.ca/blog/2026-12-28-writing-papers-llms/},
+  langid = {en}
+}
+</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-tripp2026" class="csl-entry quarto-appendix-citeas">
+Tripp, Austin. 2026. <span>“What Might a High-Quality Paper Look Like in
+a World of LLMs?”</span> December 28. <a href="https://austintripp.ca/blog/2026-12-28-writing-papers-llms/">https://austintripp.ca/blog/2026-12-28-writing-papers-llms/</a>.
+</div></div></section></div> ]]></description>
+  <category>research papers</category>
+  <category>using large language models</category>
+  <category>opinion</category>
+  <guid>https://austintripp.ca/blog/2026-12-28-writing-papers-llms/</guid>
+  <pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Time to work on AI safety?</title>
   <dc:creator>Austin Tripp</dc:creator>
@@ -9984,58 +10177,6 @@ Citation of My Paper.”</span> May 1. <a href="https://austintripp.ca/blog/2026
   <category>research papers</category>
   <guid>https://austintripp.ca/blog/2026-05-01-first-hallucinated-citation/</guid>
   <pubDate>Fri, 01 May 2026 08:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Book review: The Drug Hunters</title>
-  <dc:creator>Austin Tripp</dc:creator>
-  <link>https://austintripp.ca/blog/2026-03-11-drug-hunters/</link>
-  <description><![CDATA[ 
-
-
-
-
-<div class="alert alert-info">
-<p>
-</p><p>This is a re-post from my <a href="https://github.com/AustinT/book-summaries/blob/master/non-fiction/2026-03-11-drug-hunters.md">book summaries repo</a>, which is my main home for book summaries. I’m posting here because this book is more work-relevant than usual.</p>
-<p></p>
-</div>
-<p><strong>Authors:</strong> Donald Kirsch and Ogi Ogas</p>
-<p><strong>Link:</strong> <a href="https://www.amazon.com/Drug-Hunters-Improbable-Discover-Medicines-ebook/dp/B01HDVCRY0/" class="uri">https://www.amazon.com/Drug-Hunters-Improbable-Discover-Medicines-ebook/dp/B01HDVCRY0/</a></p>
-<p>This book is the authors’ attempt to explain what the job of “drug hunter” is, specifically to explain how hard it is (partly to counter the “pharma is evil” narrative). The book takes a historical perspective, roughly covering different “eras” of drug hunting where the “hunting” was done in different places.</p>
-<p>Note first the term “hunter”: this is different than “inventor” or “designer”. This word choice is (at least partially) intentional. For most of human history, there was no notion that new drugs could be <em>created</em>, just found in nature. And, the vast majority of drugs ever created were “found” rather than “designed”: either a substance produced by plant/animal/fungus/etc was found and found to have a certain therapeutic effect, or somebody was testing artificial substances to see what happened and happened to find a therapeutic effect.</p>
-<p>The basic eras of drug hunting were:</p>
-<ul>
-<li>Plant era: in ancient times basically all drugs came from plants and were discovered by trial and error. Plants secrete all sorts of substances and people naturally try eating different plants, so randomly discovering therapeutic properties is not too surprising. People had no really understanding of <em>why</em> anything worked though. Example drug: quinine (anti-malarial drug extracted from the bark of a tree).</li>
-<li>Alchemy/chemical era: trying new chemicals synthesized by alchemists, again with no idea why anything worked. Example drug: ether (an anesthetic).</li>
-<li>Synthetic chemistry era: people use new chemical synthesis methods to <em>improve</em> on natural drugs. Example drug: aspirin (modified version of salicylic acid, where the modification of adding an acetyl group reduced unpleasant gastrointestinal side effects while preserving pharmacological activity).</li>
-<li>“Magic bullet” era: drugs were designed to achieve a specific effect in the body (eg killing a microorganism). The pre-requisite for this era was having some understanding of what actually caused disease (mostly germs), otherwise obviously nothing can be intentionally designed. Paul Ehrlich was studying dyes and had the idea of a “magic bullet”, a chemical that just targets and kills the pathogen (something he suspected might be possible because there were microscopy dyes that only stained pathogens and not animal cells). Example drug: arsphenamine (aka salvarsan), a drug against syphilis.</li>
-<li>“Regulation” era: not an era of discovery per se, but in the 1930s-40s governments (particularly the US government) started to regulate drugs to ensure they were safe. This obviously improved safety but made development and testing more costly. Notable drug disaster: Elixir Sulfanilamide, which was a drug mixed with toxic diethylene glycol (intended to give it a sweet flavor).</li>
-<li>“Science” era: for most of history pharmacy was a “pre-scientific field”, basically just a list of effects without any organizing principles or clear conceptual frameworks. Gilman and Goodman wrote an influential textbook that tried to describe all known drugs scientifically, forming the basis for pharmacy to be a more scientific field (like it is now).</li>
-<li>“Microbe” era: starting with penicillin, scientists screened compounds from microscopic organisms (bacteria and fungi). Example drugs: penicillin and streptomycin. The chapter ends with a commentary of how antibiotic discovery is not commercially attractive to big pharma, which is a huge shame.</li>
-<li>“Animal” era: medicines from animals, like hormones and antibodies. Example drug: insulin.</li>
-<li>“Epidemiological” era: using insights from epidemiology to understand causes of disease, and therefore how one might treat it. The chapter (chapter 10) discusses cholera and John Snow, although no drug was invented for Cholera at this time. Example drugs: Diuril and Captopril as anti-hypertensive agents. They were known to lower blood pressure, but this was only linked to cardiovascular health by the “Framingham Heart Study” which overturned medical opinion that hypertension was good.</li>
-</ul>
-<p>(<strong>NOTE</strong>: these eras are not sequential, some of them overlap, especially the later ones)</p>
-<p>In the end there are 2 chapters which don’t really fit into any of these eras: the story of how the birth control pill was invented and a collection of stories about drug discovery where luck played a huge part.</p>
-<p>Overall I’d highly recommend the book. The anecdotes are great, and it provides great context for the past of drug discovery, which was mostly about “screening” and “luck”. It implies that the current efforts from companies like Recursion to do drug <em>design</em> are 1) historically anomalous 2) very very difficult. I don’t think we should be deterred, just aware of the past. Overall I’d highly recommend this book to anybody in pharma / drug discovery / AI for drug discovery.</p>
-
-
-
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{tripp2026,
-  author = {Tripp, Austin},
-  title = {Book Review: {The} {Drug} {Hunters}},
-  date = {2026-03-11},
-  url = {https://austintripp.ca/blog/2026-03-11-drug-hunters/},
-  langid = {en}
-}
-</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-tripp2026" class="csl-entry quarto-appendix-citeas">
-Tripp, Austin. 2026. <span>“Book Review: The Drug Hunters.”</span> March
-11. <a href="https://austintripp.ca/blog/2026-03-11-drug-hunters/">https://austintripp.ca/blog/2026-03-11-drug-hunters/</a>.
-</div></div></section></div> ]]></description>
-  <category>book</category>
-  <category>drug discovery</category>
-  <guid>https://austintripp.ca/blog/2026-03-11-drug-hunters/</guid>
-  <pubDate>Wed, 11 Mar 2026 12:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
