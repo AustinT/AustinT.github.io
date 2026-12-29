@@ -89,22 +89,4 @@ Unable to execute JavaScript.
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {Tornados Are Just Wind at Close Range.},
-  date = {2025-07-26},
-  url = {https://austintripp.ca/blog/2025-07-26-tornados-are-wind/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “Tornados Are Just Wind at Close Range.” July 26. <https://austintripp.ca/blog/2025-07-26-tornados-are-wind/>.
-
 [^1]: In case you stumbled onto this page directly from a search engine, do note that I am not a meteorologist, I do machine learning / chemistry, so my comments could all just be completely wrong!

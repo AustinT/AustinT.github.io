@@ -51,21 +51,3 @@ Looking at [the base file for sparse matrices](https://github.com/scipy/scipy/bl
 Converting to a COO format is fast, and consists of just a few array swaps (see [source code](https://github.com/scipy/scipy/blob/f1251aa680623c20efa95a530a8b02e729f6d8d9/scipy/sparse/compressed.py#L931-L940)). Converting to a dok matrix on the other hand is *extremely* inefficient, mainly because it *converts to a COO matrix anyways as an intermediate step*! ([source](https://github.com/scipy/scipy/blob/f1251aa680623c20efa95a530a8b02e729f6d8d9/scipy/sparse/base.py#L891-L897)).
 
 Experimentally, I found converting to a COO matrix to be about 100x faster than converting to DOK with a large number of samples, and about twice as fast with a small number of samples.
-
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2018,
-  author = {Tripp, Austin},
-  title = {Sparse {Matrices:} 5 {Tips} and {Tricks}},
-  date = {2018-09-12},
-  url = {https://austintripp.ca/blog/2018/09/12/sparse-matrices-tips1/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2018. “Sparse Matrices: 5 Tips and Tricks.” September 12. <https://austintripp.ca/blog/2018/09/12/sparse-matrices-tips1/>.

@@ -25,22 +25,4 @@ Why do I find this small thing annoying? Mostly because:
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {Time Zones: Why You Shouldn’t Use the Terms {EST} or {GMT}},
-  date = {2025-07-13},
-  url = {https://austintripp.ca/blog/2025-07-13-time-zones/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “Time Zones: Why You Shouldn’t Use the Terms EST or GMT.” July 13. <https://austintripp.ca/blog/2025-07-13-time-zones/>.
-
 [^1]: Some calendars seem to correct for this but not always, eg “GMT” is a common reference time zone all year and therefore likely won’t be autocorrected.

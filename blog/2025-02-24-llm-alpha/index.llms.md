@@ -20,21 +20,3 @@ On a recent podcast, [Patrick McKenzie](https://www.kalzumeus.com/about/) mentio
 - People should also not put out content which is worse than the answer you get from asking an LLM (eg the same content but explained less clearly).
 
 I will generally try to uphold this principle in future blog posts.
-
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {Alpha over {LLMs}},
-  date = {2025-02-24},
-  url = {https://austintripp.ca/blog/2025-02-24-llm-alpha/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “Alpha over LLMs.” February 24. <https://austintripp.ca/blog/2025-02-24-llm-alpha/>.

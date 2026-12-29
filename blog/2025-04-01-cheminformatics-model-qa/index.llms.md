@@ -33,21 +33,3 @@ I was recently asked via email for my thoughts on which models to use *in genera
 **Q4**: What are recommended methods for doing multi-target GP regression?
 
 **A4**: I have not worked with multi-target GPs myself but am interested in looking more into this. I think separate GP models are one sensible approach. Another sensible approach is the “coregionalization” kernel where you jointly model all targets using the kernel k(x1, target1, x2, target2) = k_x(x1, x2) \* k_t(target1, target2). k_x can be a typical molecule kernel, k_t is some kind of “target similarity” (which would depend on your target so I don’t have a good recommendation for this). k_t=0 means the targets are unrelated, and if k_t(target1, target2) = 0 whenever target1 ≠ target2 this is mathematically equivalent to an independent GP model for each target. This is a good starting point but I can’t promise how well it will work.
-
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {Generic Recommendations for Cheminformatics Models},
-  date = {2025-04-01},
-  url = {https://austintripp.ca/blog/2025-04-01-cheminformatics-model-qa/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “Generic Recommendations for Cheminformatics Models.” April 1. <https://austintripp.ca/blog/2025-04-01-cheminformatics-model-qa/>.

@@ -71,21 +71,3 @@ This package lives at: <https://github.com/AustinT/sklearn_tanimoto_gp>. Commit 
 The overall capability is impressive: although adjustments were necessary in both cases, they were *relatively* small and easy to debug. Writing tests together with code is extremely helpful (but of course you need to check the tests). Things like package version numbers always need to be checked carefully though.
 
 Overall, I *would* recommend prompting LLMs to design small packages rather than writing them from scratch yourself.
-
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {Coding Python Packages with {AI}},
-  date = {2025-04-12},
-  url = {https://austintripp.ca/blog/2025-04-12-ai-coding-python-package/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “Coding Python Packages with AI.” April 12. <https://austintripp.ca/blog/2025-04-12-ai-coding-python-package/>.

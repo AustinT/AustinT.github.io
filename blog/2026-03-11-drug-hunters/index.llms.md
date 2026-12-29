@@ -41,21 +41,3 @@ The basic eras of drug hunting were:
 In the end there are 2 chapters which don’t really fit into any of these eras: the story of how the birth control pill was invented and a collection of stories about drug discovery where luck played a huge part.
 
 Overall I’d highly recommend the book. The anecdotes are great, and it provides great context for the past of drug discovery, which was mostly about “screening” and “luck”. It implies that the current efforts from companies like Recursion to do drug *design* are 1) historically anomalous 2) very very difficult. I don’t think we should be deterred, just aware of the past. Overall I’d highly recommend this book to anybody in pharma / drug discovery / AI for drug discovery.
-
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2026,
-  author = {Tripp, Austin},
-  title = {Book Review: {The} {Drug} {Hunters}},
-  date = {2026-03-11},
-  url = {https://austintripp.ca/blog/2026-03-11-drug-hunters/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2026. “Book Review: The Drug Hunters.” March 11. <https://austintripp.ca/blog/2026-03-11-drug-hunters/>.

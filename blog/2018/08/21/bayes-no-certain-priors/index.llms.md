@@ -55,25 +55,6 @@ I found this cool website, which is a “prior belief calibrator”: <http://con
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2018,
-  author = {Tripp, Austin},
-  title = {Why You Should Never Be Certain of Your Beliefs: A {Bayesian}
-    Perspective},
-  date = {2018-08-21},
-  url = {https://austintripp.ca/blog/2018/08/21/bayes-no-certain-priors/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2018. “Why You Should Never Be Certain of Your Beliefs: A Bayesian Perspective.” August 21. <https://austintripp.ca/blog/2018/08/21/bayes-no-certain-priors/>.
-
 [^1]: specifically, when $\epsilon = \frac{p(f)}{1-p(f)}$, the $f$ is equally likely to be true and false. If $\epsilon$ is higher, g is maximized when $f$ is false, and if it is lower, then $g$ is maximized when $f$ is true. So depending on the value of epsilon, your belief could change.
 
 [^2]: including the setup of this model, which is simplistic and could reasonably be disagreed with.

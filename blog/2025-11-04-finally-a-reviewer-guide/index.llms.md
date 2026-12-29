@@ -51,21 +51,3 @@ Essentially they point to a generic series of problems in the field, then presen
 ## Conclusion
 
 Overall good guide, I’m happy they provided this, and it encouraged me to call out poor motivation and contextualization more than I do already.
-
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {Finally, an {ML} Conference Review Guide!},
-  date = {2025-11-04},
-  url = {https://austintripp.ca/blog/2025-11-04-finally-a-reviewer-guide/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “Finally, an ML Conference Review Guide!” November 4. <https://austintripp.ca/blog/2025-11-04-finally-a-reviewer-guide/>.

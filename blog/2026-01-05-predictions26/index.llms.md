@@ -113,23 +113,4 @@ Mostly these predictions are just “current trends will continue”, so they ar
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2026,
-  author = {Tripp, Austin},
-  title = {Predictions for {ML/AI} in 2026 (and 2025 Predictions
-    Re-Visited).},
-  date = {2026-01-05},
-  url = {https://austintripp.ca/blog/2026-01-05-predictions26/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2026. “Predictions for ML/AI in 2026 (and 2025 Predictions Re-Visited).” January 5. <https://austintripp.ca/blog/2026-01-05-predictions26/>.
-
 [^1]: I’ll highlight predictions from the [State of AI report](https://www.stateof.ai/2025-report-launch).

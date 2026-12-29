@@ -86,21 +86,3 @@ Cons:
 My impression was that all of the static site generators I considered were pretty good. In the end I chose Nikola. My main reason for this was that the out-of-the-box website looked decent and had the features I needed. My guess was that if in the future I needed to do anything fancier, it would be easier to inspect the package and figure out how to do it than if I used another framework (especially one that was not python-based). Hopefully my decision is vindicated in the future.
 
 If you find this list helpful, please do let me know!
-
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2024,
-  author = {Tripp, Austin},
-  title = {How {I} Chose a Static Site Generator},
-  date = {2024-09-09},
-  url = {https://austintripp.ca/blog/2024-09-09-static-site-generators/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2024. “How I Chose a Static Site Generator.” September 9. <https://austintripp.ca/blog/2024-09-09-static-site-generators/>.

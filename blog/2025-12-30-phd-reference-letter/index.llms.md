@@ -182,24 +182,6 @@ A few things I haven’t fully thought through or formed an opinion on:
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {Thoughts on Writing {PhD} Reference Letters.},
-  date = {2025-12-30},
-  url = {https://austintripp.ca/blog/2025-12-30-phd-reference-letter/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “Thoughts on Writing PhD Reference Letters.” December 30. <https://austintripp.ca/blog/2025-12-30-phd-reference-letter/>.
-
 [^1]: Professor A might think “the student doesn’t want to work with me”, and Professors B,C,D might think “if the referee mentions prof A but not me then maybe the student is not a good fit for me”.
 
 [^2]: By “done” I mean “the critical details don’t change”. For example, if I want to mention a student’s intended supervisor and research direction in the letter, these shouldn’t change. The writing and phrasing can change.

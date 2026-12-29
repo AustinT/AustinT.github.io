@@ -32,22 +32,4 @@ I attended the NeurIPS *workshops* this year (not the main conference).[^1] Here
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {Review of {NeurIPS} 2025},
-  date = {2025-12-18},
-  url = {https://austintripp.ca/blog/2025-12-18-neurips25/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “Review of NeurIPS 2025.” December 18. <https://austintripp.ca/blog/2025-12-18-neurips25/>.
-
 [^1]: but I was there for some nice company parties during the week 😀

@@ -139,22 +139,3 @@ Claude Sonnet 4.5’s guess was as follows:
 > The pre-LLM personalization was likely just scraped variables plugged into templates. You can safely ignore or mark as spam.
 
 Seems plausible to me! If anybody has a better guess do let me know.
-
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2026,
-  author = {Tripp, Austin},
-  title = {Some Odd Requests {I’ve} Received to Put Links on My
-    Website.},
-  date = {2026-01-04},
-  url = {https://austintripp.ca/blog/2026-01-04-odd-link-requests/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2026. “Some Odd Requests I’ve Received to Put Links on My Website.” January 4. <https://austintripp.ca/blog/2026-01-04-odd-link-requests/>.

@@ -27,22 +27,4 @@ Overall this seems like a good initiative, but I hope this doesn’t cause peopl
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {Punishing Poor Reviewers at {CVPR}},
-  date = {2025-03-04},
-  url = {https://austintripp.ca/blog/2025-03-04-punish-bad-reviewers/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “Punishing Poor Reviewers at CVPR.” March 4. <https://austintripp.ca/blog/2025-03-04-punish-bad-reviewers/>.
-
 [^1]: <https://cvpr.thecvf.com/Conferences/2025/CVPRChanges>

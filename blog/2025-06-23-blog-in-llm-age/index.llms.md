@@ -60,22 +60,4 @@ This post was **not** checked for LLM alpha (see [this blog post](../../blog/202
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {Blogging in the {LLM} Age: A Second Golden Age for Blogs?},
-  date = {2025-06-23},
-  url = {https://austintripp.ca/blog/2025-06-23-blog-in-llm-age/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “Blogging in the LLM Age: A Second Golden Age for Blogs?” June 23. <https://austintripp.ca/blog/2025-06-23-blog-in-llm-age/>.
-
 [^1]: in particular, see this post by Gwern: <https://gwern.net/blog/2024/writing-online>

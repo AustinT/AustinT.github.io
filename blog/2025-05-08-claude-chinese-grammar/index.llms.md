@@ -40,21 +40,3 @@ It responded:
 > The key insight is that 由…筹建的 forms a passive participial phrase (“planned and built by…”) that describes the International Space Station, while 上马了 is the main predicate of the sentence.
 
 Very sensible. If you are confused by a sentence when learning a language, you should *definitely* try directly asking an LLM! It’s easy and can work very well!
-
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {Reminder That {Claude} Is Really Good for {Chinese} Grammar},
-  date = {2025-05-08},
-  url = {https://austintripp.ca/blog/2025-05-08-claude-chinese-grammar/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “Reminder That Claude Is Really Good for Chinese Grammar.” May 8. <https://austintripp.ca/blog/2025-05-08-claude-chinese-grammar/>.

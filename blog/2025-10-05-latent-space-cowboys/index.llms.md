@@ -24,25 +24,6 @@ Overall the idea is sound and I appreciated the experiments. That being said, I 
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {Latent {Space} {COWBOYS:} A {VAE-BO} Method {I} Can Actually
-    Buy Into!},
-  date = {2025-10-05},
-  url = {https://austintripp.ca/blog/2025-10-05-latent-space-cowboys/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “Latent Space COWBOYS: A VAE-BO Method I Can Actually Buy Into!” October 5. <https://austintripp.ca/blog/2025-10-05-latent-space-cowboys/>.
-
 [^1]: See *The promises and pitfalls of deep kernel learning* (<https://proceedings.mlr.press/v161/ober21a.html>)
 
 [^2]: ICML 2025. See <https://arxiv.org/abs/2507.03910>

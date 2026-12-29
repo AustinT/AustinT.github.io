@@ -35,22 +35,4 @@ This is a “quickpost”: a post which I have tried to write quickly, without v
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {Why Don’t {ML} Conferences Provide Reviewer Instructions?},
-  date = {2025-02-25},
-  url = {https://austintripp.ca/blog/2025-02-25-no-reviewer-instructions/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “Why Don’t ML Conferences Provide Reviewer Instructions?” February 25. <https://austintripp.ca/blog/2025-02-25-no-reviewer-instructions/>.
-
 [^1]: The only exceptions are some ML conference workshops and TMLR, which is not a conference and was made explicitly to use different [acceptance criteria](https://jmlr.org/tmlr/acceptance-criteria.html).

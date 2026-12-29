@@ -87,24 +87,6 @@ If you are a researcher like me who wants to write short technical documents wit
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2026,
-  author = {Tripp, Austin},
-  title = {Quarto Is Great!},
-  date = {2026-05-10},
-  url = {https://austintripp.ca/blog/2026-05-10-quarto-is-great/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2026. “Quarto Is Great!” May 10. <https://austintripp.ca/blog/2026-05-10-quarto-is-great/>.
-
 [^1]: Abstracting away the complexity that markdown itself does not have a unified syntax and there are several variants. Looks like Quarto is based on pandoc markdown.
 
 [^2]: Technically the word `python` should be surrounded with curly braces. I had to sacrifice accuracy a bit to preview quarto syntax within a quarto document without that syntax actually being used and compiled!

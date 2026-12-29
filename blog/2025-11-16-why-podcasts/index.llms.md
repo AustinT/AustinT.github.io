@@ -28,21 +28,3 @@ Here are a couple of my favourite podcasts and a blurb about why I like them:
 - **Complex systems** (Patrick McKenzie): he tells stories about tech/finance in sarcastically funny ways (makes boring topics interesting). His podcasts are short enough that I don’t lose interest.
 
 So, if you aren’t already a podcast listener, I think you should give it a try!
-
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {Why Listen to Podcasts?},
-  date = {2025-11-16},
-  url = {https://austintripp.ca/blog/2025-11-16-why-podcasts/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “Why Listen to Podcasts?” November 16. <https://austintripp.ca/blog/2025-11-16-why-podcasts/>.

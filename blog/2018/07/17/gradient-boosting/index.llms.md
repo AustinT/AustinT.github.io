@@ -94,22 +94,3 @@ So in summary, the main difference between these libraries is how they choose to
 ## Conclusion
 
 In summary, I’ve explained what bagging and boosting are, and some of the key gradient boosting libraries. Even though boosting techniques don’t seem very prominent in modern machine learning literature, I think they are still valuable to know. They are especially useful for serving machine learning models at scale, where simple models like decision trees have huge speed advantages on large datasets. So I believe that boosting/gradient boosting will prove useful well into the future.
-
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2018,
-  author = {Tripp, Austin},
-  title = {An {Overview} of {Gradient} {Boosting} and {Popular}
-    {Libraries} for It.},
-  date = {2018-07-17},
-  url = {https://austintripp.ca/blog/2018/07/17/gradient-boosting/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2018. “An Overview of Gradient Boosting and Popular Libraries for It.” July 17. <https://austintripp.ca/blog/2018/07/17/gradient-boosting/>.

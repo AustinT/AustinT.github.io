@@ -81,24 +81,6 @@ This is a “quickpost”: a post which I have tried to write quickly, without v
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {Problems with {ML} for Toxicity Prediction.},
-  date = {2025-05-13},
-  url = {https://austintripp.ca/blog/2025-05-13-ml-toxicity-pred/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “Problems with ML for Toxicity Prediction.” May 13. <https://austintripp.ca/blog/2025-05-13-ml-toxicity-pred/>.
-
 [^1]: This is an issue for all kinds of cheminformatics tasks, not just toxicity.
 
 [^2]: Example image from wikipedia: [![Tautomers](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Tautomers.svg/512px-Tautomers.svg.png?20161224141657)](https://commons.wikimedia.org/wiki/File:Tautomers.svg "Example of tautomers. Image by Vaccinationist, Public domain, via Wikimedia Commons")

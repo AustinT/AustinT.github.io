@@ -87,21 +87,3 @@ Hopefully you are persuaded that it is worthwhile to make a professional website
 \[1\] I will use the term “CV” from now on. I am aware that in some countries there is a distinction between a CV and a resume, but I will use them synonymously here.
 
 \[2\] A lot of people have blogs which are not really maintained or do not receive much effort. This is very understandable: people are busy!
-
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2024,
-  author = {Tripp, Austin},
-  title = {Reasons to Have a Website},
-  date = {2024-08-26},
-  url = {https://austintripp.ca/blog/2024-08-26-reasons-website/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2024. “Reasons to Have a Website.” August 26. <https://austintripp.ca/blog/2024-08-26-reasons-website/>.

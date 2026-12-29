@@ -35,24 +35,6 @@ So, I’ve decided to try out a different system of *badges* for posts, reportin
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2026,
-  author = {Tripp, Austin},
-  title = {Replacing Disclaimers with Badges on My Blog.},
-  date = {2026-08-24},
-  url = {https://austintripp.ca/blog/2026-08-24-blog-badges/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2026. “Replacing Disclaimers with Badges on My Blog.” August 24. <https://austintripp.ca/blog/2026-08-24-blog-badges/>.
-
 [^1]: For “promotion” posts it’s the idea itself I want to promote, not my personal description of the idea.
 
 [^2]: Most recently [Dan MacKinlay](https://danmackinlay.name/)’s website, which I like I lot!

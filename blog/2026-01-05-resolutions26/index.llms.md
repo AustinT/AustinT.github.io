@@ -44,23 +44,4 @@ Since I met all my goals last year, this year I need to be more ambitious! My 20
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2026,
-  author = {Tripp, Austin},
-  title = {New {Year’s} {Resolutions} for 2026 (and Scoring 2025
-    Resolutions)},
-  date = {2026-01-05},
-  url = {https://austintripp.ca/blog/2026-01-05-resolutions26/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2026. “New Year’s Resolutions for 2026 (and Scoring 2025 Resolutions).” January 5. <https://austintripp.ca/blog/2026-01-05-resolutions26/>.
-
 [^1]: Good chance this will happen via my work anyway.

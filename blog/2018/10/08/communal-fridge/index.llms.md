@@ -42,21 +42,3 @@ This solution is inspired by the military, where if a squad as a whole fails, th
 ## Conclusions
 
 In the end, the class representatives chose the volunteer solution, because we think our class is fairly mature, and it is conceptually the simplest system. However, I do really like the free market solution, because of all the neat properties it has (like a self-adjusting price). It felt like something straight out of an ECON 101 textbook. Hopefully the volunteer system will stand the test of time.
-
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2018,
-  author = {Tripp, Austin},
-  title = {How to {Keep} a {Communal} {Fridge} {Clean}},
-  date = {2018-10-08},
-  url = {https://austintripp.ca/blog/2018/10/08/communal-fridge/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2018. “How to Keep a Communal Fridge Clean.” October 8. <https://austintripp.ca/blog/2018/10/08/communal-fridge/>.

@@ -123,24 +123,6 @@ Overall, ML has grown bigger every year for the past 10 years, and 2024 was no e
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {Review of {NeurIPS} 2024 and Predictions for {ML} in 2025},
-  date = {2025-01-01},
-  url = {https://austintripp.ca/blog/2025-01-01-neurips24-and-trends25/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “Review of NeurIPS 2024 and Predictions for ML in 2025.” January 1. <https://austintripp.ca/blog/2025-01-01-neurips24-and-trends25/>.
-
 [^1]: There were of course many people from these frontier labs in attendance.
 
 [^2]: NOTE: not presented at NeurIPS. I wrote a [previous blog post](../../blog/2024-10-13-vizier-bayesopt/) about it.

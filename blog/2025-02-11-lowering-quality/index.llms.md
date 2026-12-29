@@ -22,22 +22,4 @@ This is a “quickpost”: a post which I have tried to write quickly, without v
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {Experiment: More Posts, Lower Quality},
-  date = {2025-02-11},
-  url = {https://austintripp.ca/blog/2025-02-11-lowering-quality/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “Experiment: More Posts, Lower Quality.” February 11. <https://austintripp.ca/blog/2025-02-11-lowering-quality/>.
-
 [^1]: Note however that the baseline was me not writing anything for 4 years during my PhD, so the bar for “success” was pretty low.

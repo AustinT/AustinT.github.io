@@ -67,21 +67,3 @@ I’ve been learning Chinese for almost 10 years now, but still make awkward-sou
 > Overall, your Chinese is quite comprehensible, with only minor grammar issues. The main areas for improvement are word choice and making expressions sound more natural. You have a good grasp of basic sentence structure, but some phrases could be more idiomatic.
 
 Overall this feedback is very good! I assume this will work well for other languages too.
-
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {Using {LLMs} to Improve My {Chinese}},
-  date = {2025-03-30},
-  url = {https://austintripp.ca/blog/2025-03-30-llms-improve-chinese/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “Using LLMs to Improve My Chinese.” March 30. <https://austintripp.ca/blog/2025-03-30-llms-improve-chinese/>.

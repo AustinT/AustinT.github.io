@@ -2663,7 +2663,7 @@ background-color: null;
 font-style: inherit;">False</span>)</span>
 <span id="cb13-40">plt.show()</span></code></pre></div></div>
 </details>
-<div id="cell-fig-tanimoto-results" class="cell quarto-layout-panel" data-execution_count="8" data-layout-ncol="1">
+<div id="cell-fig-tanimoto-results" class="cell quarto-layout-panel" data-layout-ncol="1" data-execution_count="8">
 <div class="quarto-layout-row">
 <div class="cell-output cell-output-display quarto-layout-cell" style="flex-basis: 100.0%;justify-content: flex-start;">
 <div id="fig-tanimoto-results" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -3208,7 +3208,7 @@ background-color: null;
 font-style: inherit;">False</span>)</span>
 <span id="cb17-53">plt.show()</span></code></pre></div></div>
 </details>
-<div id="cell-fig-giant-results" class="cell quarto-layout-panel" data-execution_count="11" data-layout-ncol="1">
+<div id="cell-fig-giant-results" class="cell quarto-layout-panel" data-layout-ncol="1" data-execution_count="11">
 <div class="quarto-layout-row">
 <div class="cell-output cell-output-display quarto-layout-cell" style="flex-basis: 100.0%;justify-content: flex-start;">
 <div id="fig-giant-results" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -3369,7 +3369,7 @@ font-style: inherit;">None</span>)</span>
 <span id="cb18-27">cax.set_position([cax_pos.x0, img_pos.y0, cax_pos.width, img_pos.height])</span>
 <span id="cb18-28">plt.show()</span></code></pre></div></div>
 </details>
-<div id="cell-fig-giant-heatmap" class="cell quarto-layout-panel" data-execution_count="12" data-layout-ncol="1">
+<div id="cell-fig-giant-heatmap" class="cell quarto-layout-panel" data-layout-ncol="1" data-execution_count="12">
 <div class="quarto-layout-row">
 <div class="cell-output cell-output-display quarto-layout-cell" style="flex-basis: 100.0%;justify-content: flex-start;">
 <div id="fig-giant-heatmap" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -3483,17 +3483,7 @@ Algorithm.”</span> August 31. <a href="https://austintripp.ca/blog/2026-08-31-
 <li id="fn1"><p>For “promotion” posts it’s the idea itself I want to promote, not my personal description of the idea.↩︎</p></li>
 <li id="fn2"><p>Most recently <a href="https://danmackinlay.name/">Dan MacKinlay</a>’s website, which I like I lot!↩︎</p></li>
 </ol>
-</section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{tripp2026,
-  author = {Tripp, Austin},
-  title = {Replacing Disclaimers with Badges on My Blog.},
-  date = {2026-08-24},
-  url = {https://austintripp.ca/blog/2026-08-24-blog-badges/},
-  langid = {en}
-}
-</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-tripp2026" class="csl-entry quarto-appendix-citeas">
-Tripp, Austin. 2026. <span>“Replacing Disclaimers with Badges on My
-Blog.”</span> August 24. <a href="https://austintripp.ca/blog/2026-08-24-blog-badges/">https://austintripp.ca/blog/2026-08-24-blog-badges/</a>.
-</div></div></section></div> ]]></description>
+</section></div> ]]></description>
   <category>blog</category>
   <category>announcement</category>
   <guid>https://austintripp.ca/blog/2026-08-24-blog-badges/</guid>
@@ -9961,16 +9951,7 @@ Figure&nbsp;1: Plot of <img src="https://latex.codecogs.com/png.latex?y%20=%20mx
 <li id="fn2"><p>Technically the word <code>python</code> should be surrounded with curly braces. I had to sacrifice accuracy a bit to preview quarto syntax within a quarto document without that syntax actually being used and compiled!↩︎</p></li>
 <li id="fn3"><p>More details in <a href="../../blog/2026-05-10-quarto-website/">this other post</a>↩︎</p></li>
 </ol>
-</section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{tripp2026,
-  author = {Tripp, Austin},
-  title = {Quarto Is Great!},
-  date = {2026-05-10},
-  url = {https://austintripp.ca/blog/2026-05-10-quarto-is-great/},
-  langid = {en}
-}
-</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-tripp2026" class="csl-entry quarto-appendix-citeas">
-Tripp, Austin. 2026. <span>“Quarto Is Great!”</span> May 10. <a href="https://austintripp.ca/blog/2026-05-10-quarto-is-great/">https://austintripp.ca/blog/2026-05-10-quarto-is-great/</a>.
-</div></div></section></div> ]]></description>
+</section></div> ]]></description>
   <category>opinion</category>
   <guid>https://austintripp.ca/blog/2026-05-10-quarto-is-great/</guid>
   <pubDate>Sun, 10 May 2026 00:00:00 GMT</pubDate>
@@ -10011,17 +9992,7 @@ Tripp, Austin. 2026. <span>“Quarto Is Great!”</span> May 10. <a href="https:
 </ul>
 ↩︎</li>
 </ol>
-</section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{tripp2026,
-  author = {Tripp, Austin},
-  title = {Refactoring My Website to Use {Quarto}},
-  date = {2026-05-10},
-  url = {https://austintripp.ca/blog/2026-05-10-quarto-website/},
-  langid = {en}
-}
-</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-tripp2026" class="csl-entry quarto-appendix-citeas">
-Tripp, Austin. 2026. <span>“Refactoring My Website to Use
-Quarto.”</span> May 10. <a href="https://austintripp.ca/blog/2026-05-10-quarto-website/">https://austintripp.ca/blog/2026-05-10-quarto-website/</a>.
-</div></div></section></div> ]]></description>
+</section></div> ]]></description>
   <category>website</category>
   <guid>https://austintripp.ca/blog/2026-05-10-quarto-website/</guid>
   <pubDate>Sun, 10 May 2026 00:00:00 GMT</pubDate>
@@ -10161,18 +10132,7 @@ Tripp, Austin. 2026. <span>“Write Research Papers to Be
 </ol>
 ↩︎</li>
 </ol>
-</section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{tripp2026,
-  author = {Tripp, Austin},
-  title = {Getting Value Out of Coding Agents for Low-Urgency,
-    Low-Impact Projects.},
-  date = {2026-05-04},
-  url = {https://austintripp.ca/blog/2026-05-04-llms-for-low-stakes-projects/},
-  langid = {en}
-}
-</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-tripp2026" class="csl-entry quarto-appendix-citeas">
-Tripp, Austin. 2026. <span>“Getting Value Out of Coding Agents for
-Low-Urgency, Low-Impact Projects.”</span> May 4. <a href="https://austintripp.ca/blog/2026-05-04-llms-for-low-stakes-projects/">https://austintripp.ca/blog/2026-05-04-llms-for-low-stakes-projects/</a>.
-</div></div></section></div> ]]></description>
+</section></div> ]]></description>
   <category>using large language models</category>
   <category>website</category>
   <guid>https://austintripp.ca/blog/2026-05-04-llms-for-low-stakes-projects/</guid>
@@ -10231,17 +10191,7 @@ Low-Urgency, Low-Impact Projects.”</span> May 4. <a href="https://austintripp.
 <ol>
 <li id="fn1"><p>One might encounter these when deploying Tanimoto Kernel Gaussian Processes on large datasets.↩︎</p></li>
 </ol>
-</section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@online{tripp2026,
-  author = {Tripp, Austin},
-  title = {First Time Encountering a Hallucinated Citation of My Paper.},
-  date = {2026-05-01},
-  url = {https://austintripp.ca/blog/2026-05-01-first-hallucinated-citation/},
-  langid = {en}
-}
-</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-tripp2026" class="csl-entry quarto-appendix-citeas">
-Tripp, Austin. 2026. <span>“First Time Encountering a Hallucinated
-Citation of My Paper.”</span> May 1. <a href="https://austintripp.ca/blog/2026-05-01-first-hallucinated-citation/">https://austintripp.ca/blog/2026-05-01-first-hallucinated-citation/</a>.
-</div></div></section></div> ]]></description>
+</section></div> ]]></description>
   <category>research papers</category>
   <guid>https://austintripp.ca/blog/2026-05-01-first-hallucinated-citation/</guid>
   <pubDate>Fri, 01 May 2026 08:00:00 GMT</pubDate>

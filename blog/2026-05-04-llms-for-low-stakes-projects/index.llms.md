@@ -62,23 +62,4 @@ Overall it felt really nice to tick a lot of these low-urgency tasks off of my t
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2026,
-  author = {Tripp, Austin},
-  title = {Getting Value Out of Coding Agents for Low-Urgency,
-    Low-Impact Projects.},
-  date = {2026-05-04},
-  url = {https://austintripp.ca/blog/2026-05-04-llms-for-low-stakes-projects/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2026. “Getting Value Out of Coding Agents for Low-Urgency, Low-Impact Projects.” May 4. <https://austintripp.ca/blog/2026-05-04-llms-for-low-stakes-projects/>.
-
 [^1]: The mess was essentially:

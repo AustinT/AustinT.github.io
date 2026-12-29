@@ -64,23 +64,4 @@ For employers:
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {Hiring Is Hard: Why Good Applicants Without Connections Can
-    Get Overlooked},
-  date = {2025-02-09},
-  url = {https://austintripp.ca/blog/2025-02-09-hiring-is-hard/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “Hiring Is Hard: Why Good Applicants Without Connections Can Get Overlooked.” February 9. <https://austintripp.ca/blog/2025-02-09-hiring-is-hard/>.
-
 [^1]: At least until the advent of LLMs. More on this below.

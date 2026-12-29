@@ -28,24 +28,6 @@ Hopefully (🤞) this is the final form of my website- I shouldn’t need any mo
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2026,
-  author = {Tripp, Austin},
-  title = {Refactoring My Website to Use {Quarto}},
-  date = {2026-05-10},
-  url = {https://austintripp.ca/blog/2026-05-10-quarto-website/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2026. “Refactoring My Website to Use Quarto.” May 10. <https://austintripp.ca/blog/2026-05-10-quarto-website/>.
-
 [^1]: Examples:
 
     - images not rendering properly

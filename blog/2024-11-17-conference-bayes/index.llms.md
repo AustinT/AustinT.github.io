@@ -56,24 +56,6 @@ Of course, there are reasons to attend a conference besides forming accurate bel
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2024,
-  author = {Tripp, Austin},
-  title = {Scientific Conferences as Approximate {Bayesian} Inference},
-  date = {2024-11-17},
-  url = {https://austintripp.ca/blog/2024-11-17-conference-bayes/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2024. “Scientific Conferences as Approximate Bayesian Inference.” November 17. <https://austintripp.ca/blog/2024-11-17-conference-bayes/>.
-
 [^1]: This is just an example topic: I’m not a biologist and this is definitely not something that I have an informed opinion on.
 
 [^2]: If this doesn’t intuitively seem true to you, a useful intuition pump is to imagine estimating $P(\mathrm{heads})$ for a (potentially) biased coin. If $N=1000$ observations are made simultaneously, people will probably update their beliefs to closely match the empirical distribution of heads. If instead people see 1 observation per day for 1000 days, they probably won’t arrive at the same estimate unless they explicitly track outcomes.

@@ -45,22 +45,3 @@ Bad data: look at average salary/work hours/satisfaction for people in field X.
 Better intuition: does the team/manager/work environment at the company that gave you an offer feel “right”?
 
 Better data: get data on salary/work hours/job satisfaction for your prospective company specifically (usually hard to get this data though).
-
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2024,
-  author = {Tripp, Austin},
-  title = {Being “Data-Driven” Does Not Mean That You Should Use Bad
-    Data.},
-  date = {2024-10-09},
-  url = {https://austintripp.ca/blog/2024-10-09-data-driven-bad-data/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2024. “Being ‘Data-Driven’ Does Not Mean That You Should Use Bad Data.” October 9. <https://austintripp.ca/blog/2024-10-09-data-driven-bad-data/>.

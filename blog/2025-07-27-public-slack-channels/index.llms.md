@@ -43,21 +43,3 @@ There are still reasons to send a DM: essentially cases where none of the reason
 Although I don’t 100% believe in the “no DM” philosophy for Slack, I think I understand the core arguments for it. I think the downsides of notifying many people depend on the size of channels and the total number of people at a company…
 
 Also, in case it wasn’t clear, the advice in this article is not super specific to Slack, it likely also applies to MS Teams, Discord, etc.
-
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {The Case for Public {Slack} Channels Only (No {DMs).}},
-  date = {2025-07-27},
-  url = {https://austintripp.ca/blog/2025-07-27-public-slack-channels/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “The Case for Public Slack Channels Only (No DMs).” July 27. <https://austintripp.ca/blog/2025-07-27-public-slack-channels/>.

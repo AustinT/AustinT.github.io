@@ -59,22 +59,3 @@ This can be interpreted in a simple way: if a node has a child, then it will tak
 Otherwise, the tree can have leaves. So the largest tree you can create is the largest tree you can make and still have enough rounds left for one computation ($T(R-t_c)$), with an additional leaf tree which can be fully computed, and still have time to pass its message to the root ($T(R-t_c-t_m)$).
 
 I really liked this formula because it was so clean and recursive.
-
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2018,
-  author = {Tripp, Austin},
-  title = {Paper {Review:} {A} {Computational} {Approach} to
-    {Organizational} {Structure}},
-  date = {2018-07-01},
-  url = {https://austintripp.ca/blog/2018/07/01/organization_structure_paper/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2018. “Paper Review: A Computational Approach to Organizational Structure.” July 1. <https://austintripp.ca/blog/2018/07/01/organization_structure_paper/>.

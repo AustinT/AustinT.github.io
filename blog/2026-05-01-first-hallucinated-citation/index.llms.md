@@ -51,22 +51,4 @@ Good to see!
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2026,
-  author = {Tripp, Austin},
-  title = {First Time Encountering a Hallucinated Citation of My Paper.},
-  date = {2026-05-01},
-  url = {https://austintripp.ca/blog/2026-05-01-first-hallucinated-citation/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2026. “First Time Encountering a Hallucinated Citation of My Paper.” May 1. <https://austintripp.ca/blog/2026-05-01-first-hallucinated-citation/>.
-
 [^1]: One might encounter these when deploying Tanimoto Kernel Gaussian Processes on large datasets.

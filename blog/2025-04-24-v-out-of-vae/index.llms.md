@@ -23,22 +23,3 @@ I recently read [this post about generative modelling in latent space](https://s
 KL-regularized autoencoders are just one part of a whole family of regularized autoencoders, some with a probabilistic interpretation (eg Wasserstein autoencoders), others less so.
 
 I will try to use the term “X-regularized autoencoder” myself in the future.
-
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2025,
-  author = {Tripp, Austin},
-  title = {Taking the {V} Out of {VAEs:} Long Live {KL-regularized}
-    Autoencoders!},
-  date = {2025-04-24},
-  url = {https://austintripp.ca/blog/2025-04-24-v-out-of-vae/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2025. “Taking the V Out of VAEs: Long Live KL-Regularized Autoencoders!” April 24. <https://austintripp.ca/blog/2025-04-24-v-out-of-vae/>.

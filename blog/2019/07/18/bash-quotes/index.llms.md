@@ -181,22 +181,4 @@ To be honest I hate quotation marks now.
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2019,
-  author = {Tripp, Austin},
-  title = {A {Quick} {Tutorial} on {Bash} {Quotes}},
-  date = {2019-07-18},
-  url = {https://austintripp.ca/blog/2019/07/18/bash-quotes/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2019. “A Quick Tutorial on Bash Quotes.” July 18. <https://austintripp.ca/blog/2019/07/18/bash-quotes/>.
-
 [^1]: Evaluated in Ubuntu terminal running bash.

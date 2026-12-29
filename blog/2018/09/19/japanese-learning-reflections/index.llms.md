@@ -77,24 +77,6 @@ My next visits will likely be Korea/China, in summer 2019. I feel pretty confide
 
 ## Footnotes
 
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2018,
-  author = {Tripp, Austin},
-  title = {Language {Travel} {Logs:} {Japanese} 2018},
-  date = {2018-09-19},
-  url = {https://austintripp.ca/blog/2018/09/19/japanese-learning-reflections/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2018. “Language Travel Logs: Japanese 2018.” September 19. <https://austintripp.ca/blog/2018/09/19/japanese-learning-reflections/>.
-
 [^1]: technically, it is a syllabary not an alphabet.
 
 [^2]: this is an *excellent* guide to learning Japanese. I really like his explanations. Best of all, it is free! (I don’t believe you should have to pay to learn a language)

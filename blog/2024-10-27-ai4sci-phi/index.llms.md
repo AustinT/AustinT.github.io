@@ -122,21 +122,3 @@ Essentially, my advice is:
 - Think about the potential of AI4sci in the specific sub-field you are thinking of entering, instead of just AI4sci as a whole
 
 Good luck! If you have questions or comments, please feel free to email me (or contact me via Twitter).
-
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2024,
-  author = {Tripp, Austin},
-  title = {Advice for Applying for a {PhD} in {AI} for Science in 2024},
-  date = {2024-10-27},
-  url = {https://austintripp.ca/blog/2024-10-27-ai4sci-phi/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2024. “Advice for Applying for a PhD in AI for Science in 2024.” October 27. <https://austintripp.ca/blog/2024-10-27-ai4sci-phi/>.

@@ -74,21 +74,3 @@ So you’ve seen some examples worked through. Look at all those K’s!! Althoug
 ## Conclusion
 
 This weird method works surprisingly well. Even though this is probably just a confirmation bias, now that I have this idea in mind I always think of Japanese pronunciations as variations on the Chinese pronunciation. And I really notice the large number of K’s! These kind of weird things are part of the reason I like learning languages.
-
-## Citation
-
-BibTeX citation:
-
-``` quarto-appendix-bibtex
-@online{tripp2018,
-  author = {Tripp, Austin},
-  title = {How to Guess a {Kanji’s} on-Yomi in 4 Easy Steps},
-  date = {2018-06-25},
-  url = {https://austintripp.ca/blog/2018/06/25/onyomi/},
-  langid = {en}
-}
-```
-
-For attribution, please cite this work as:
-
-Tripp, Austin. 2018. “How to Guess a Kanji’s on-Yomi in 4 Easy Steps.” June 25. <https://austintripp.ca/blog/2018/06/25/onyomi/>.
