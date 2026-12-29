@@ -166,7 +166,22 @@ from the rendered HTML, so embedded content such as iframes is left out.
 `src/filters/plain-text.lua` adds the "Plain text version" button below the badges on blog
 posts.
 
+In the copies, the badges are a list with their tooltip notes written out
+(`src/filters/badges.lua`). This relies on class names internal to Quarto, so check a
+copy after upgrading.
+
 To leave something out of the copies, give it `::: {.content-hidden when-format="llms-txt"}`.
+
+### Expected build warning
+
+Each blog post logs this during a render:
+
+```
+WARN: Unable to resolve link target: blog/<post>/index.llms.md
+```
+
+It is harmless. Quarto checks the button's link while rendering the page, before it has
+written the Markdown copy. We leave the warning visible rather than suppress it.
 
 ## Redirects
 

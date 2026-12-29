@@ -139,15 +139,29 @@ function Pandoc(doc)
   end
 
   local inlines = {}
+  local notes = {}
   for i, b in ipairs(badges) do
     if i > 1 then table.insert(inlines, pandoc.Space()) end
     table.insert(inlines, b)
+
+    local text = pandoc.utils.stringify(b)
+    local note = b.attributes.title
+    if note and note ~= "" then text = text .. ": " .. note end
+    table.insert(notes, { pandoc.Plain({ pandoc.Str(text) }) })
   end
 
   -- Plain, not Para: no <p> wrapper. Quarto builds listing teasers for posts
   -- without a description from the first <p> in the post, which would
   -- otherwise be this badge row.
-  local badge_div = pandoc.Div({ pandoc.Plain(inlines) }, pandoc.Attr("", { "post-badges" }))
+  --
+  -- The web page gets the pills, with notes as tooltips. The Markdown copy (see
+  -- llms-txt) has nothing to hover over, so it gets a list with the notes
+  -- written out. The two llms-* classes are the ones Quarto uses internally for
+  -- `when-format="llms-txt"` blocks.
+  local badge_div = pandoc.Div({
+    pandoc.Div({ pandoc.Plain(inlines) }, pandoc.Attr("", { "llms-hidden-content" })),
+    pandoc.Div({ pandoc.BulletList(notes) }, pandoc.Attr("", { "llms-conditional-content" })),
+  }, pandoc.Attr("", { "post-badges" }))
   table.insert(doc.blocks, 1, badge_div)
   return doc
 end
