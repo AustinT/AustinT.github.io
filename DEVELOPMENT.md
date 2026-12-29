@@ -157,6 +157,17 @@ For (legacy) Jupyter-notebook posts, put the field in the YAML of the raw frontm
 The site homepage (`src/index.qmd`) also shows the newest few highlighted posts,
 whatever their value.
 
+## Plain-text copies
+
+`llms-txt: true` in `src/_quarto.yml` makes Quarto write a Markdown copy of every page
+next to it (`index.llms.md`), plus an index of them at `/llms.txt`. The copies are made
+from the rendered HTML, so embedded content such as iframes is left out.
+
+`src/filters/plain-text.lua` adds the "Plain text version" button below the badges on blog
+posts.
+
+To leave something out of the copies, give it `::: {.content-hidden when-format="llms-txt"}`.
+
 ## Redirects
 
 Legacy URLs `/links/`, `/about/` and `/blog/all/` are handled by

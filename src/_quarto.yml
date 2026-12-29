@@ -16,6 +16,8 @@ website:
   title: "Austin Tripp's website"
   description: "Austin Tripp's personal website"
   site-url: "https://austintripp.ca"
+  # Also write a Markdown copy of each page (index.llms.md) and /llms.txt.
+  llms-txt: true
   navbar:
     left:
       - {href: index.qmd, text: Home}
@@ -33,6 +35,7 @@ website:
 filters:
   - filters/badges.lua
   - filters/date-finished.lua
+  - filters/plain-text.lua
 
 format:
   html:
