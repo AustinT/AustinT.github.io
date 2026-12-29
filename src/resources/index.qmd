@@ -7,6 +7,10 @@ Hopefully you find them useful.
 
 Please email me if any links are broken.
 
+## Books
+
+See summaries of books I've read [here](/books/).
+
 ## Learning (general)
 
 - On [this page](/resources/UW_course_reviews) I wrote a brief review of every
@@ -52,11 +56,6 @@ Exercising is important!
 - [This document](https://docs.google.com/document/d/16gJJeE1HdUl2BHCL19qAs-P4GrcnFTmibNdW5X3COLU/edit)
   might be a good starting point if you think you are too sedentary but do not know
   what kind of exercise you want to do.
-
-## Books
-
-I have a GitHub repository with summaries of some books I have read:
-<https://github.com/AustinT/book-summaries>.
 
 ## Software
 

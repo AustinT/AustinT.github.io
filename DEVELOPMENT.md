@@ -9,6 +9,7 @@ src/          # Quarto project root (website source)
 scripts/      # Build utilities
 decisions/    # Design decision records
 publications/ # Git submodule: AustinT/austin-tripp-publications (.bib files)
+book-summaries/ # Git submodule: AustinT/book-summaries (book summary entries)
 ```
 
 ## Checklist for updating the website
@@ -49,6 +50,42 @@ An optional third field controls an extra button on the paper page:
 
 If a `.bib` field contains a LaTeX accent not in the script's lookup table, the script raises
 an error identifying the entry and field. Convert it to Unicode in the `.bib` file and re-run.
+
+## Book summaries
+
+Book summaries live in their own repo, `github.com/AustinT/book-summaries`, included
+here as the `book-summaries/` submodule. See that repo's README for the entry format
+(one Markdown file per book in `books/`, with YAML frontmatter).
+
+On every `quarto render` / `quarto preview` / `quarto publish`, the pre-render script
+`scripts/copy_book_summaries.py` copies the entries into `src/books/`. These copies are
+gitignored: never edit them there, edit them in the `book-summaries` repo. The tracked
+files in `src/books/` are the listing page (`index.qmd`) and `_metadata.yml`.
+`src/filters/date-finished.lua` makes the pages show the entry's `date_finished`.
+
+Initialise the submodule after cloning (the same command as for paper pages above):
+
+```bash
+git submodule update --init
+```
+
+To add or edit a summary:
+
+1. Commit and push the change in the `book-summaries` repo.
+2. In this repo, pull the new version and commit the updated submodule pointer:
+
+   ```bash
+   git submodule update --remote book-summaries
+   git add book-summaries
+   git commit -m "Update book summaries"
+   ```
+
+3. Deploy as usual.
+
+The copy happens once when a render or preview starts, so after editing a summary
+while previewing, re-run `python3 scripts/copy_book_summaries.py` (or restart the
+preview). To preview a local clone instead of the submodule, set `BOOK_SUMMARIES_DIR` to
+its path. Why entries are copied rather than mounted: see `decisions/book-summaries.md`.
 
 ## Python environment
 

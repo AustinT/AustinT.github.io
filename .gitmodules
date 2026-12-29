@@ -1,3 +1,6 @@
 [submodule "publications"]
 	path = publications
 	url = https://github.com/AustinT/austin-tripp-publications
+[submodule "book-summaries"]
+	path = book-summaries
+	url = https://github.com/AustinT/book-summaries

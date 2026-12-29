@@ -7,21 +7,13 @@ categories:
 description: ""
 ---
 
-<div class="alert alert-info">
+::: {.callout-note}
 
-<p>
+This is a re-post from my [book summaries](https://github.com/AustinT/book-summaries/) repo,
+which as of December 2026 is also hosted [on this website](/books/).
+I'm posting here because this book is more work-relevant than usual.
 
-This is a re-post from my <a
-href="https://github.com/AustinT/book-summaries/blob/master/non-fiction/2026-03-11-drug-hunters.md">book
-summaries repo</a>, which is my main home for book summaries. I'm posting here
-because this book is more work-relevant than usual.
-
-</p>
-
-</div>
-
-
-
+:::
 
 **Authors:** Donald Kirsch and Ogi Ogas
 

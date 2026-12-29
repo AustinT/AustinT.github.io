@@ -1,0 +1,4 @@
+# Applies to every page in src/books/ (the copied book summaries).
+# Entry pages show `date_finished` (see filters/date-finished.lua) as the date.
+language:
+  title-block-published: "Finished"

@@ -1,0 +1,44 @@
+---
+title: "Book summaries"
+listing:
+  - id: nonfiction
+    contents: "*.md"
+    include: {category: non-fiction}
+    sort: "date_finished desc"
+    type: table
+    fields: [date_finished, title, author]
+    field-display-names: {date_finished: "Finished"}
+    sort-ui: [date_finished, title, author]
+    filter-ui: [title, author]
+    page-size: 100
+  - id: fiction
+    contents: "*.md"
+    include: {category: fiction}
+    sort: "date_finished desc"
+    type: table
+    fields: [date_finished, title, author]
+    field-display-names: {date_finished: "Finished"}
+    sort-ui: [date_finished, title, author]
+    filter-ui: [title, author]
+    page-size: 100
+---
+
+```{=html}
+<style>.quarto-listing-table .listing-date_finished { white-space: nowrap; }</style>
+```
+
+Short summaries and notes on books I have read. I write them mainly to help me
+remember and process what I read, and I hope some are useful to you.
+The source is in [this GitHub repo](https://github.com/AustinT/book-summaries).
+
+## Non-fiction
+
+::: {#nonfiction}
+:::
+
+## Fiction
+
+Fiction summaries may contain spoilers.
+
+::: {#fiction}
+:::

@@ -21,6 +21,10 @@ src/.quarto/
 # this: see decisions/quarto-migration.md.
 src/_freeze/site_libs/
 
+# Book summaries: copied from the book-summaries submodule by
+# scripts/copy_book_summaries.py (src/books/index.qmd is the only tracked file)
+src/books/*.md
+
 # Mac files
 .DS_store
 

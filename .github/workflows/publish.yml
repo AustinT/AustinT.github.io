@@ -9,6 +9,7 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+      - run: git submodule update --init book-summaries
       - uses: quarto-dev/quarto-actions/setup@v2
       - uses: astral-sh/setup-uv@v6
       - run: uv sync
