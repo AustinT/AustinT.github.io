@@ -16,7 +16,10 @@ Published
 
 2026-08-31
 
-☀️ High confidence 🤖 AI-assisted 💎 High effort 💡 High originality
+- ☀️ High confidence: I went through the idea myself in detail
+- 🤖 AI-assisted: I wrote some initial messy code, then Claude polished it. Text is my own with light AI help for editing.
+- 💎 High effort: This was a weekend project (excluding thinking time).
+- 💡 High originality: Seems like nobody has applied CountSketch to fingerprints before!
 
 During a discussion[^1] with Claude, it raised the idea of using *sketching* (random linear projections) to compress molecular fingerprints. After thinking this over a bit, I think it’s actually an amazing idea. This weekend I prototyped the idea in a new Python package `fpsketch`, and it seems very effective! I think this might be a strict improvement over the default of “folding” fingerprints. I’m excited to try it out and would love for others to try too.
 

@@ -12,7 +12,7 @@ Published
 
 2024-10-27
 
-🍂 Old
+- 🍂 Old: Published more than 2 years ago.
 
 With the immense growth of AI for science (AI4sci for brevity), I imagine many younger students are considering applying for PhDs in AI for science in this application cycle. This post is my attempt to turn my 5 years of experience in AI4sci into actionable advice for prospective PhD students.
 

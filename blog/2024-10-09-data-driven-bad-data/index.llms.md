@@ -12,7 +12,7 @@ Published
 
 2024-10-09
 
-🍂 Old
+- 🍂 Old: Published more than 2 years ago.
 
 Relying on data rather than intuitions to make decisions is usually a good thing, but is not always better. When one needs to make a decision about things for which there is no good data it might be better to rely on intuition rather than the best proxy available. Here are some examples where I think an intuition-based approach can be better than a data-driven approach (but still worse than a data-driven approach with good data):
 

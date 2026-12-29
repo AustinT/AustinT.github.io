@@ -16,7 +16,9 @@ Published
 
 2025-11-02
 
-☀️ High confidence 💎 High effort 🪞 Low originality
+- ☀️ High confidence: Highly confident in the claims.
+- 💎 High effort: I took the time to understand the proof.
+- 🪞 Low originality: I wrote this to ensure I understood it; the same points are probably explained better elsewhere.
 
 I’ve recently found myself arguing for expected utility maximization as an approach to practical decision making problems at work (mostly regarding molecule selection). This post is my attempt to write out an argument for using expected utility, targeted at non-mathematical (but still technical) readers.
 

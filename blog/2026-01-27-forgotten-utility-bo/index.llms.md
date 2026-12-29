@@ -16,7 +16,9 @@ Published
 
 2026-01-27
 
-☀️ High confidence 💎 High effort 💡 High originality
+- ☀️ High confidence: Highly confident in the claims.
+- 💎 High effort: Carefully researched, drafted, and revised.
+- 💡 High originality: Adding a utility function is of course not my original idea, but in the ML community I don’t think the consequences of excluding it are appreciated at all.
 
 Bayesian decision theory is one of the best justifications for BO- particularly for myopic acquisition functions like expected improvement. However, these acquisition functions are only “optimal” if one’s utility function is $u(y) =
 y$ (the identity function). Have BO researchers (and BO users) basically *forgotten* to swap this out for “real” utility functions in practice? In this post I argue that we have basically overlooked this detail (to our own detriment). It’s not *too* hard to fix, but unfortunately the $u(y) = y$ assumption is actually quite deeply embedded, and completely removing it will make things more complicated. Ultimately, despite the difficulty, I think we should do it anyway.

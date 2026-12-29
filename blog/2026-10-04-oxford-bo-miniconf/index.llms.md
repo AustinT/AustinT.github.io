@@ -12,7 +12,9 @@ Published
 
 2026-10-04
 
-🤖 AI-assisted ✏️ Quick post 🪞 Low originality
+- 🤖 AI-assisted: Claude proofread the post and lightly edited parts for clarity.
+- ✏️ Quick post: A short ~15 minute write-up
+- 🪞 Low originality: My notes from other people’s talks
 
 Last week (2026-09-29) I had the pleasure of attending a mini-conference in Oxford on Bayesian optimization (BO), focusing mostly on high dimensional BO and the recent paper proposing linear kernels on transformed inputs ([Doumont et al. 2026](#ref-doumont2026highdimbo)). I gave a talk on how I thought high-dimensional BO is the wrong problem to study (post [here](../../blog/2026-10-04-high-dim-bo-wrong-problem/)).
 

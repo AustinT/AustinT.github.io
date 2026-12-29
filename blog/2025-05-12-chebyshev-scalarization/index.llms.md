@@ -14,7 +14,9 @@ Published
 
 2025-05-12
 
-☀️ High confidence 💎 High effort 🧩 Medium originality
+- ☀️ High confidence: Highly confident in the claims.
+- 💎 High effort: I took a lot of time to understand this and write a proof.
+- 🧩 Medium originality: Of course Chebyshev scalarization isn’t my original idea and I’m sure a comparable proof exists somewhere, but I didn’t find it (with conditions clearly stated), and definitely not alongside interactive examples.
 
 I’ve been reading about multi-objective optimization recently.[^1] Many papers state limitations of “linear scalarization” approaches, mainly that it might not be able to represent all Pareto-optimal solutions (if this sentence does not make sense to you, see [background](#background-to-multi-objective-optimization)). Chebyshev scalarization is sometimes mentioned as an alternative which *can* represent all solutions. However, these papers mention it in passing without a proper explanation, and I did not find a good explanation of it online.[^2]
 

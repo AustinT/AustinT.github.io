@@ -14,7 +14,10 @@ Published
 
 2026-07-03
 
-☀️ High confidence 🤖 AI-assisted 💎 High effort 🧩 Medium originality
+- ☀️ High confidence: Highly confident in the claims.
+- 🤖 AI-assisted: AI helped with research, editing, or drafting parts of this.
+- 💎 High effort: Carefully researched, drafted, and revised.
+- 🧩 Medium originality: Vecchia is not original but I didn’t come across a comparable tutorial despite intentionally searching for it.
 
 I recently found myself wanting to use the Vecchia GP approximation for a problem at work where low-rank approximation methods were a poor fit. I had vaguely heard about this approximation from a conversation with [Marcus Noack](https://scholar.google.com/citations?user=RHRJtmgAAAAJ), and I understood that it was a *sparse* approximation to the GP covariance. I always assumed this meant rounding near-zero entries in a GP covariance matrix to be exactly zero, thereby creating a sparse matrix.
 

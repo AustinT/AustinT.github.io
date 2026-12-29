@@ -16,7 +16,9 @@ Published
 
 2026-02-21
 
-⛅ Medium confidence 🔧 Moderate effort 🧩 Medium originality
+- ⛅ Medium confidence: Reasonably confident.
+- 🔧 Moderate effort: A normal amount of drafting and revision.
+- 🧩 Medium originality
 
 I think the Bayesian optimization (BO) research community needs to change its evaluation practices. In a [previous post](../../blog/2026-01-25-model-centric-bo/) I explained how I think users should generally bring their own model to BO and try to calibrate it to their beliefs/expectations. In *this* post, I explain why existing evaluation practices are not well-suited to this stance on BO, and outline a different approach to BO evaluation based on algorithm behaviour.
 

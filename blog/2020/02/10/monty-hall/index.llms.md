@@ -10,7 +10,7 @@ Published
 
 2020-02-10
 
-🍂 Old
+- 🍂 Old: Published more than 2 years ago.
 
 **TL;DR**: the Monty Hall problem doesn’t have a well-defined solution.
 

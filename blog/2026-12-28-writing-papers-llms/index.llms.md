@@ -16,7 +16,11 @@ Published
 
 2026-12-28
 
-⛅ Medium confidence ✍️ Entirely human 🔧 Moderate effort 🧩 Medium originality 🌱 New
+- ⛅ Medium confidence: I like all these ideas but am not completely convinced on any of them. I’m essentially just throwing out ideas into the broader conversation.
+- ✍️ Entirely human: Certified organic™: no AI assistance was used.
+- 🔧 Moderate effort: Spent about a half day writing this. Ideally I’d polish this more but I needed to move on to other things.
+- 🧩 Medium originality
+- 🌱 New: Published within the last 60 days.
 
 I [wrote recently](../../blog/2026-12-08-reading-papers-llms/) that feeding a paper into an LLM and asking for a summary or answers to specific questions is usually better than skimming it. If you accept this view I think it massively changes what a high-quality paper will look like. This post is my attempt to explain what this might look like.
 

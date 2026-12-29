@@ -14,7 +14,11 @@ Published
 
 2026-12-08
 
-☀️ High confidence ✍️ Entirely human ✏️ Quick post 🪞 Low originality 🌱 New
+- ☀️ High confidence: My own personal experience
+- ✍️ Entirely human: Writing is all me (wrote with no internet access)
+- ✏️ Quick post: Wrote quickly in ~30min
+- 🪞 Low originality: My experience probably matches that of many others. I’m just writing it down.
+- 🌱 New: Published within the last 60 days.
 
 I’ve always had a difficult time keeping up with the literature in ML: there are so many cool papers coming out that always get added to my very long reading list, plus many topics I’d like to read up on given the time. Since ~2024 I’ve struggled to cap my reading list at 60 papers, and never managed to get it below 50.
 

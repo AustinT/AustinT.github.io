@@ -14,7 +14,9 @@ Published
 
 2026-02-14
 
-☀️ High confidence 🔧 Moderate effort 🪞 Low originality
+- ☀️ High confidence: Highly confident in the claims.
+- 🔧 Moderate effort: A normal amount of drafting and revision.
+- 🪞 Low originality
 
 The most common kind of Gaussian process (GP) model is:
 

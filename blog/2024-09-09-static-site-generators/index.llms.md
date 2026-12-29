@@ -10,7 +10,7 @@ Published
 
 2024-09-09
 
-🍂 Old
+- 🍂 Old: Published more than 2 years ago.
 
 Recently, I wanted to update my website to look a bit more polished (and support additional features such as automatically generating pages for my publications). In the end I decided to completely switch from building my website with Jekyll to [nikola](https://getnikola.com/) instead. This post explains my thought process for this (in case anybody else is considering a similar switch).
 

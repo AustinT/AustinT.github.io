@@ -16,7 +16,9 @@ Published
 
 2026-01-25
 
-☀️ High confidence 💎 High effort 🧩 Medium originality
+- ☀️ High confidence: Highly confident in the claims.
+- 💎 High effort: Carefully researched, drafted, and revised.
+- 🧩 Medium originality: It’s re-hashing ideas that are out there but I don’t think there is another paper/essay outlining a similar perspective.
 
 A lot of conversations at NeurIPS this year made me think that I view the role of the surrogate model in Bayesian optimization a bit differently than many other researchers in the field, and this profoundly impacts my view of many other aspects of BO. Therefore, the purpose of this post is to explain my view and contrast it with what I believe is the more mainstream view.
 

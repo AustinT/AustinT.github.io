@@ -14,7 +14,9 @@ Published
 
 2026-06-11
 
-⛅ Medium confidence 💎 High effort 💡 High originality
+- ⛅ Medium confidence: Reasonably confident.
+- 💎 High effort: Carefully researched, drafted, and revised.
+- 💡 High originality: While there are many guides on how to collaborate, I didn’t come across this specific advice articulated this way.
 
 I just wrote an article [How AI Experts Can Drive Better Collaboration in Drug Discovery](https://valencelabs.substack.com/p/how-ai-experts-can-drive-better-collaboration) on Valence’s substack, reflecting on some experiences I’ve had at Valence/Recursion. Please read it on substack!
 

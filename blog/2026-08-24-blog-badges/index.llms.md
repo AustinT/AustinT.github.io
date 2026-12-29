@@ -14,7 +14,8 @@ Published
 
 2026-08-24
 
-☀️ High confidence 💎 High effort
+- ☀️ High confidence: Highly confident in the claims.
+- 💎 High effort: Thought a lot about what I wanted to convey with my blog.
 
 My content standards for this blog have changed over time. Originally I aimed for all the content to be unique and (possibly?) valuable: questions or observations that I thought were original (or at least not easy to find). This included [the relationship between Adam and SGD](../../blog/2018/07/02/adam-to-sgd/), [tips and tricks for using sparse matrices in scipy](../../blog/2018/09/12/sparse-matrices-tips1/), and even [some theories about how to manage a communal fridge in a decentralized way](../../blog/2018/10/08/communal-fridge/). These were not groundbreaking discoveries or anything, maybe just the result of a day of reading, but I thought there was genuine value in distilling my reading into a 10 minute read. I have benefited many times from people explaining clearly in ~15 minutes what would otherwise take hours or days to understand and wanted to contribute.
 

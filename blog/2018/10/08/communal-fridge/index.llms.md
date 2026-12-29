@@ -8,7 +8,7 @@ Published
 
 2018-10-08
 
-🍂 Old
+- 🍂 Old: Published more than 2 years ago.
 
 Last month, my class decided that we should get a fridge for the class study room. This brought up an important question: how would the fridge be cleaned? I thought this was an interesting problem and deserved some discussion, both from a practical and a theoretical standpoint.
 

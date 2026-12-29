@@ -16,7 +16,9 @@ Published
 
 2026-02-09
 
-⛅ Medium confidence 🔧 Moderate effort 🧩 Medium originality
+- ⛅ Medium confidence: Reasonably confident.
+- 🔧 Moderate effort: A normal amount of drafting and revision.
+- 🧩 Medium originality
 
 I think the Bayesian optimization (BO) community is vastly underselling one of BO’s most practically appealing features: *modularity*. A “modular” algorithm is one composed of individual parts which are largely exchangeable. I think BO is extremely modular, and this is something users want in practice, but BO papers rarely describe it in this way. This post outlines these points in more detail and ends with some recommendations.
 

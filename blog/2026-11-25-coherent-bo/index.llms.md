@@ -14,7 +14,11 @@ Published
 
 2026-11-25
 
-☀️ High confidence ✍️ Entirely human 🔧 Moderate effort 🧩 Medium originality 🌱 New
+- ☀️ High confidence: Highly confident in the claims.
+- ✍️ Entirely human: Writing is all me, except for light proofreading and 2 footnotes fact-checked by Claude.
+- 🔧 Moderate effort: ~1h reading + writing up
+- 🧩 Medium originality: Inspired by a paper, but with some original insights from me
+- 🌱 New: Published within the last 60 days.
 
 Reading Reason et al. ([2026](#ref-reason2026measuringcoherencepredictivemodels)) today made me realize something surprising (but obvious in hindsight): Bayesian optimization (BO) algorithms usually assume a predictive model which performs Bayesian updating, even though approximate inference methods don’t actually guarantee this. Let’s use a simple example with 2 variables, $y_1$ and $y_2$. A Bayesian model will specify:
 

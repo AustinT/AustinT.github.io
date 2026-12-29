@@ -12,7 +12,7 @@ Published
 
 2018-08-21
 
-🍂 Old
+- 🍂 Old: Published more than 2 years ago.
 
 People are notoriously bad at estimating their percent confidence in their beliefs, as explained further in this [Wikipedia article](https://en.wikipedia.org/wiki/Overconfidence_effect). Something I thought of recently is what effect this overconfidence has from a Bayesian perspective. After a bit of math, I came to the conclusion that having extreme confidence in your beliefs (0% or 100% confidence) implies that you would be unable to change your beliefs if shown evidence to the contrary. I believe this simple argument suggests that it is very irrational to hold prior beliefs of 0 or 100%. If you do feel this way, then you should choose a very high value (99.99%) or a very low value (0.001%), but always leave some room for error.
 

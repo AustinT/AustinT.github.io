@@ -14,7 +14,7 @@ Published
 
 2026-05-04
 
-✏️ Quick post
+- ✏️ Quick post: Written quickly, without much editing or fact-checking.
 
 Don’t write your paper for somebody to *read* it, write for somebody to *skim* it.
 

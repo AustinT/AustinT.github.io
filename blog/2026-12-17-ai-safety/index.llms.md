@@ -16,7 +16,8 @@ Published
 
 2026-12-17
 
-✍️ Entirely human 🌱 New
+- ✍️ Entirely human: Certified organic™: no AI assistance was used.
+- 🌱 New: Published within the last 60 days.
 
 I’ve been sympathetic to effective altruist thinking for almost 10 years now, and as part of that I’ve believed that AI safety was an important problem to work on. A misaligned powerful AI is one of the few things that could actually cause human extinction, and to the extent that we believe such an AI is likely to arise we should work on countermeasures.
 

@@ -14,7 +14,7 @@ Published
 
 2024-12-10
 
-🍂 Old
+- 🍂 Old: Published more than 2 years ago.
 
 As much as I believe in the potential of Bayesian optimization (BO) to be useful for scientific discovery, after 4+ years I have seen many instances where BO *does not* work. In this post I explain a simple heuristic rule to decide whether you should expect BO to work well or not.
 

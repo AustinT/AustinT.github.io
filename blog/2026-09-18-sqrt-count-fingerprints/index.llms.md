@@ -18,7 +18,10 @@ Published
 
 2026-09-18
 
-⛅ Medium confidence 🤖 AI co-written 🔧 Moderate effort 🧩 Medium originality
+- ⛅ Medium confidence: I checked the theory myself. I reviewed the experiments like a paper review, but did not audit the code.
+- 🤖 AI co-written: Everything after the callout is written by Claude Fable.
+- 🔧 Moderate effort: Mostly done by Claude
+- 🧩 Medium originality: Square-root scaling itself is folklore. I have not seen the one-sided bound, the impossibility proof, or the ceiling measurement elsewhere.
 
 > **CAUTION:**
 >

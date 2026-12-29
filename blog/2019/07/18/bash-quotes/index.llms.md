@@ -10,7 +10,7 @@ Published
 
 2019-07-18
 
-🍂 Old
+- 🍂 Old: Published more than 2 years ago.
 
 Today I learned **way** more about quotations in bash than I ever thought I needed to know. I thought I would highlight the interesting use case that I discovered, which requires some special trickery to write a script that executes arbitrary commands. First, let’s quickly review some facts about bash quotes.
 

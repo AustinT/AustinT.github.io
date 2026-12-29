@@ -10,7 +10,9 @@ Published
 
 2026-12-15
 
-✍️ Entirely human ✏️ Quick post 🌱 New
+- ✍️ Entirely human: Writing is all me
+- ✏️ Quick post: Wrote in \<1h
+- 🌱 New: Published within the last 60 days.
 
 This year I attended the NeurIPS 2026 Paris satellite event, *workshops only* (like [last year](../../blog//2025-12-18-neurips25/)). This conference had a totally different feeling than previous conferences. Previously it was exciting, energizing, and motivating. This year felt more like “AGI is coming, let’s write a few papers while we still can.” And fair enough: AI progress has been crazy in 2026, you’d need to be insane or not paying attention to not feel this way even a little bit.
 

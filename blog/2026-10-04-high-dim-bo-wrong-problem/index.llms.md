@@ -16,7 +16,10 @@ Published
 
 2026-10-04
 
-⛅ Medium confidence 🤖 AI-assisted 🔧 Moderate effort 🧩 Medium originality
+- ⛅ Medium confidence: I’ve thought about this a fair bit, but it’s essentially just speculation.
+- 🤖 AI-assisted: Claude proofread the post and lightly edited parts for clarity.
+- 🔧 Moderate effort: I spent more time making slides, I typed this up in ≈ 30 minutes.
+- 🧩 Medium originality: Summary of my own talk/opinion, although this opinion is not very original.
 
 > **NOTE:**
 >

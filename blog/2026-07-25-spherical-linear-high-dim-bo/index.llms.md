@@ -18,7 +18,10 @@ Published
 
 2026-07-25
 
-⛅ Medium confidence 🤖 AI co-written 🔧 Moderate effort 💡 High originality
+- ⛅ Medium confidence: Checked conclusions reasonably well but not the code
+- 🤖 AI co-written: As explained below, most of the post is directly written by Fable.
+- 🔧 Moderate effort: A normal amount of drafting and revision.
+- 💡 High originality: This is commenting on a paper from last year; I have not seen this comment made anywhere else.
 
 ## Preamble
 

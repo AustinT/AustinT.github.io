@@ -14,7 +14,7 @@ Published
 
 2024-10-13
 
-🍂 Old
+- 🍂 Old: Published more than 2 years ago.
 
 Vizier, described in a [recent paper from Google](http://arxiv.org/abs/2408.11527), is a black-box optimization algorithm deployed for “numerous research and production systems at Google”. Allegedly, this one algorithm works well on a wide range of settings (something which the “no-free-lunch-theorem” suggests might not be possible). In this post I provide my thoughts on what key design decisions likely make this algorithm work well.
 

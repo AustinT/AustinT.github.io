@@ -14,7 +14,8 @@ Published
 
 2026-10-01
 
-✏️ Quick post 🪞 Low originality
+- ✏️ Quick post: Written in ~30 min after reading the paper
+- 🪞 Low originality: Basically a summary of a paper
 
 [Conditioning Gaussian Processes on Almost Anything](https://arxiv.org/abs/2605.21041) by [Henry Moss](https://henrymoss.github.io/) et al is probably my favourite GP paper of the year so far. GP models are still useful for small data molecular property prediction tasks, so improvements in speed, accuracy, or generality are always welcome.
 

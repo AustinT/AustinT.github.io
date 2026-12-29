@@ -16,7 +16,9 @@ Published
 
 2026-02-08
 
-☀️ High confidence 🔧 Moderate effort 🧩 Medium originality
+- ☀️ High confidence: Highly confident in the claims.
+- 🔧 Moderate effort: A normal amount of drafting and revision.
+- 🧩 Medium originality
 
 A lot of Bayesian optimization (BO) papers include experiments on “toy” functions. Examples of such toy functions are Ackley, Rosenbrock, Hartmann, and Branin. I basically ignore these experiments when I read papers and skip to the next section. When I review papers (and therefore cannot simply skip sections), I find my eyes glazing over and feel bored: I don’t care about these functions, don’t care about the results, and don’t really understand why the authors ran this experiment.
 

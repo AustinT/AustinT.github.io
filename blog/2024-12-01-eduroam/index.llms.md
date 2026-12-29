@@ -10,7 +10,7 @@ Published
 
 2024-12-01
 
-🍂 Old
+- 🍂 Old: Published more than 2 years ago.
 
 Eduroam is a fantastic piece of academic infrastructure: students/researchers from thousands of universities around the world can *automatically* connect to WiFi and any partner institutions using login details from their home institution. To me it’s surprising that it exists, given that it has many characteristics of projects which academia is *terrible* at accomplishing:
 

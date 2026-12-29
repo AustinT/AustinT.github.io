@@ -14,7 +14,7 @@ Published
 
 2024-10-07
 
-🍂 Old
+- 🍂 Old: Published more than 2 years ago.
 
 **NOTE** this blog post can be run as a jupyter notebook. I re-ordered the cells to make it easier to read; to re-produce all the plots see instructions at the end of the post.
 

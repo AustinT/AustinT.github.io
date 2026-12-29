@@ -10,7 +10,7 @@ Published
 
 2024-11-17
 
-🍂 Old
+- 🍂 Old: Published more than 2 years ago.
 
 Scientists should ideally form their beliefs based on evidence and update their beliefs as new evidence arrives. Unfortunately, humans are far from perfect Bayesian thinkers and therefore may struggle to do this properly. In this post I explain how conferences help scientists perform better Bayesian inference.
 

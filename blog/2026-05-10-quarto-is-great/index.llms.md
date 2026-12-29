@@ -12,7 +12,7 @@ Published
 
 2026-05-10
 
-🪞 Low originality
+- 🪞 Low originality
 
 A colleague recently introduced me to Quarto and I can’t believe I didn’t know about it sooner! Quarto is a document compiler- you write plain text files in `.qmd` and compile them to many output formats- pdf, html, slides, etc. For the kinds of writing I do, it feels like a *strict upgrade* from a set of tools I’ve already been using:
 

@@ -14,7 +14,9 @@ Published
 
 2026-02-16
 
-⛅ Medium confidence 🔧 Moderate effort 🧩 Medium originality
+- ⛅ Medium confidence: Reasonably confident.
+- 🔧 Moderate effort: A normal amount of drafting and revision.
+- 🧩 Medium originality
 
 In a recent blog post ([link](../../blog/2026-01-25-model-centric-bo/)) I described my “model-centric” view of Bayesian optimization (BO), essentially arguing that the model is the most important component of BO and BO users (and researchers) should do more to get it right. Under the assumption that the reader broadly agrees with the content of that post (or at least thinks this view of BO is one of several valid views), here I want to argue that the BO community should *re-brand* itself more towards model-based optimization and away from black-box optimization.
 

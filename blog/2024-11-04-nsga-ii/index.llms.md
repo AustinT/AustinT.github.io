@@ -12,7 +12,7 @@ Published
 
 2024-11-04
 
-🍂 Old
+- 🍂 Old: Published more than 2 years ago.
 
 Nondominated sorting genetic algorithm version 2, more commonly called NSGA-II, is a well-established genetic algorithm (aka evolutionary algorithm) for multi-objective optimization (MOO). In this post I try to extract the key insights/lessons from this paper.
 
