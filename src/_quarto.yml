@@ -41,7 +41,9 @@ format:
     html-math-method: katex
     # Dates on pages and in listings (listings inherit this unless they set their own).
     date-format: "YYYY-MM-DD"
-    css: assets/badges.css
+    css:
+      - assets/badges.css
+      - assets/home.css
 
 execute:
   freeze: auto

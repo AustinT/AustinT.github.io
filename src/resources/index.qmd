@@ -138,3 +138,20 @@ Presumably this collection of links already tells you a lot about me.
 See my [CV](/cv) for a description of my professional experience.
 Otherwise, I have a bit more information about me
 [here](/resources/about).
+
+---
+
+## Requesting a new link to be added to this page {#link-requests}
+
+<!--
+  KEEP IN SYNC with the "Link requests" card on the homepage (src/index.qmd).
+-->
+
+I am happy to link to things which I think are high-quality,
+_if_ I can reasonably assess the page's quality.
+Please email me if you think this is the case.
+Note that if you email me about something completely irrelevant
+to my expertise and interests then I will _not_ link to it
+because I _cannot_ determine whether it is high-quality
+(see [this blog post](/blog/2026-01-04-odd-link-requests/)
+for examples of some irrelevant requests).

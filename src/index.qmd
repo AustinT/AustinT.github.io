@@ -1,5 +1,14 @@
 ---
 title: Austin Tripp
+subtitle: "Machine learning researcher"
+about:
+  template: jolla
+  # If replacing this photo, strip its EXIF/GPS metadata first (phone photos embed location).
+  image: assets/img/headshot.jpg
+  image-alt: "Photo of Austin Tripp"
+  image-shape: round
+  image-width: 8em
+toc: false
 listing:
   # The 6 newest posts with any `highlight:` value (see DEVELOPMENT.md).
   id: home-highlights
@@ -19,84 +28,64 @@ listing:
   fields: [title, date]
 ---
 
-Welcome to [my personal website](/), thanks for visiting!
-This website hosts my
-[blog](/blog),
-[CV](/cv),
-[research summary](/research),
-and repository of miscellaneous [resources](/resources).
+::: {.home-links}
+<a href="mailto:austin.james.tripp[at]gmail.com"><i class="bi bi-envelope"></i> Email</a>
+<a href="https://github.com/AustinT"><i class="bi bi-github"></i> GitHub</a>
+<a href="https://scholar.google.com/citations?user=WAvRaxMAAAAJ"><i class="bi bi-mortarboard"></i> Scholar</a>
+<a href="/cv/"><i class="bi bi-file-earmark-person"></i> CV</a>
+<a href="https://bsky.app/profile/austinjtripp.bsky.social"><i class="bi bi-bluesky"></i> Bluesky</a>
+<a href="https://twitter.com/austinjtripp"><i class="bi bi-twitter-x"></i> Twitter/X</a>
+:::
 
-I am a researcher in science and machine learning, with expertise in Bayesian
-optimization and small molecule drug discovery. I want to make the world
-a better place and am currently exploring options for this, mainly [AI
-safety](/blog/2026-12-17-ai-safety/).
+Researcher in science and machine learning, with expertise in Bayesian
+optimization and small molecule drug discovery.
+I want to make the world a better place and am currently exploring options for
+this, mainly [AI safety](/blog/2026-12-17-ai-safety/).
+
+More about me: [blog](/blog), [CV](/cv), [research summary](/research),
+[resources](/resources).
 
 Feel free to reach out to me! I like hearing from interesting people
-or getting any kind of feedback about the website (positive, negative, technical[^links], etc).
-
-[^links]: Especially don't feel shy to email me about technical issues with the site like broken links.
+or getting any kind of feedback about the website (positive, negative, technical, etc).
 
 ---
+
+## Common questions
+
+<!--
+  KEEP IN SYNC: each card below is a one-line summary. Where a card has a
+  "More here" link to a page with a longer answer, that page has a matching HTML
+  comment; update both.
+-->
+
+```{=html}
+<div class="question-grid">
+  <div class="question-card">
+    <div class="question-card-title"><i class="bi bi-envelope"></i> Contacting me</div>
+    <div class="question-card-body">Email is the best way to reach me.</div>
+  </div>
+  <div class="question-card">
+    <div class="question-card-title"><i class="bi bi-people"></i> Collaborating with me</div>
+    <div class="question-card-body">Happy to collaborate on work relevant to my research. Email me.</div>
+  </div>
+  <div class="question-card">
+    <div class="question-card-title"><i class="bi bi-briefcase"></i> Hiring me</div>
+    <div class="question-card-body">Currently exploring full-time roles, esp. AI safety, not finance. More <a href="/cv/#hiring">here</a>.</div>
+  </div>
+  <div class="question-card">
+    <div class="question-card-title"><i class="bi bi-code-slash"></i> Inspiration for your own website</div>
+    <div class="question-card-body">Feel free to copy <a href="https://github.com/AustinT/AustinT.github.io">this site</a> (MIT licensed); attribution appreciated.</div>
+  </div>
+  <div class="question-card">
+    <div class="question-card-title"><i class="bi bi-link-45deg"></i> Link requests</div>
+    <div class="question-card-body">Email me; I only link to things I can judge as high quality. More <a href="/resources/#link-requests">here</a>.</div>
+  </div>
+</div>
+```
 
 ## Highlighted blog posts
 
-::: {#home-highlights}
-:::
-
 More on my [blog page](/blog).
 
----
-
-## Quick answers to common questions
-
-::: {.callout-note collapse="true" appearance="simple" icon="false" title="Contacting me"}
-The best way to reach me is by email.
-My email can be found at the bottom of this page.
-:::
-
-::: {.callout-note collapse="true" appearance="simple" icon="false" title="Collaborating with me"}
-I am happy to work together on academic collaborations
-(at least ones which are relevant to my work and research interests).
-Feel free to contact me.
-:::
-
-::: {.callout-note collapse="true" appearance="simple" icon="false" title="Hiring me (for consulting or employment)"}
-**Full-time**: with rapid advances in AI I'm starting to think about new opportunities,
-particularly in AI safety or other ways to help AI have a positive impact on humanity.
-I'm happy to hear about teams doing interesting work!
-[Note that I'm not looking for finance roles.](/no-finance/)
-
-**Consulting**: In principle I am also open to contract/consulting work.
-If you are interested, please reach out by email.
-:::
-
-::: {.callout-note collapse="true" appearance="simple" icon="false" title="Learning more about me"}
-You can look at my [CV](/cv) to understand my accomplishments,
-my GitHub profile to look at my code (link below),
-my Google scholar to view my academic publications (link below),
-or my [blog](/blog) to learn about how I think.
-:::
-
-::: {.callout-note collapse="true" appearance="simple" icon="false" title="Inspiration for your own website"}
-If you like my website, please adapt it as needed for your own website. All
-code and content is available under an MIT license. You are free to fork the
-[repository on GitHub](https://github.com/AustinT/AustinT.github.io)
-or otherwise copy the source code.
-
-Some blog posts about the design of this website can be found on my [blog](/blog).
-Perhaps they will be helpful.
-
-If you do use material from my website, I would appreciate attribution, for
-example by including a list of websites you copied.
-:::
-
-::: {.callout-note collapse="true" appearance="simple" icon="false" title="Asking me to put a link to your website on my website"}
-I am happy to link to things which I think are high-quality,
-_if_ I can reasonably assess the page's quality.
-Please email me if you think this is the case.
-Note that if you email me about something completely irrelevant
-to my expertise and interests then I will _not_ link to it
-because I _cannot_ determine whether it is high-quality
-(see [this blog post](/blog/2026-01-04-odd-link-requests/)
-for examples of some irrelevant requests).
+::: {#home-highlights}
 :::
