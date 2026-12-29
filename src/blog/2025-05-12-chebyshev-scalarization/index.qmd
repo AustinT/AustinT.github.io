@@ -81,7 +81,7 @@ and write[^succ] $\mathbf{f}\succ \mathbf{f}'$.
 
 Unlike in single-objective optimization,
 there may not be a single dominant point $\mathbf{f}^\ast$.
-For example, in the set $\\{[0, 1], [1, 0]\\}$, neither point dominates the other: they are both better in one dimension and worse in the other.
+For example, in the set $\{[0, 1], [1, 0]\}$, neither point dominates the other: they are both better in one dimension and worse in the other.
 Therefore, MOO generally seeks points
 $\mathbf{f}^*$ which are _not dominated_ by any other vector $\mathbf{f}$.
 Such vectors are called _Pareto optimal_,
@@ -89,14 +89,14 @@ and the collection of all such vectors is called the _Pareto set_.
 
 For a more precise definition, see this footnote.[^paretodefn]
 
-[^paretodefn]: Is the Pareto set a subset of $\mathcal{X}$ or $\mathbb{R}^k$? It can be both depending on the context. For this post I will define the Pareto set to be a subset of $\mathbb{R}^k$, specifically the set of all non-dominated vectors in the image of $\mathcal{X}$ under $\mathbf{f}$. $$\\{\mathbf{f}(x)| x\in\mathcal{X} \text{ and } \not\exists y\in\mathcal{X} : \mathbf{f}(y)\succ \mathbf{f}(x)\\}$$ However, in the broader context of MOO I think the Pareto set should _really_ be the set of all inputs $x$ which achieve these Pareto optimal values. I've mainly chosen the first definition for simplicity in this post.
+[^paretodefn]: Is the Pareto set a subset of $\mathcal{X}$ or $\mathbb{R}^k$? It can be both depending on the context. For this post I will define the Pareto set to be a subset of $\mathbb{R}^k$, specifically the set of all non-dominated vectors in the image of $\mathcal{X}$ under $\mathbf{f}$. $$\{\mathbf{f}(x)| x\in\mathcal{X} \text{ and } \not\exists y\in\mathcal{X} : \mathbf{f}(y)\succ \mathbf{f}(x)\}$$ However, in the broader context of MOO I think the Pareto set should _really_ be the set of all inputs $x$ which achieve these Pareto optimal values. I've mainly chosen the first definition for simplicity in this post.
 
 ### Scalarization: turning multi-objective optimization into single-objective optimization
 
 Optimization algorithms which are _truly_ multi-objective will look very different from single-objective optimization algorithms because they need to find a Pareto set and explore different trade-offs between the k objectives.
 This is a shame, since single-objective optimization is well-studied and many useful algorithms have been developed.
 _Scalarization_ is essentially an attempt to turn a MOO problem into a _set_ of single-objective problems via a set of _scalarization functions_
-$$\\{s_\theta: \mathbb{R}^k\mapsto \mathbb{R}\\}_{\theta\in\Theta}\ .$$
+$$\{s_\theta: \mathbb{R}^k\mapsto \mathbb{R}\}_{\theta\in\Theta}\ .$$
 
 Each scalarization function assigns a single (scalar) score to the vector-valued output of $\mathbf{f}$.
 The most common type of scalarization is _linear scalarization_, aka "weighted sum":
@@ -324,10 +324,10 @@ must be Pareto optimal.
 **Proof**:
 Assume a $\mathbf f^\ast$ is _not_ Pareto optimal,
 then there is another point $\mathbf f ' \succ\mathbf f^\ast$.
-By monotonicity, $s(\mathbf f') > s(\mathbf f)$,
-because $f'_i \geq f_i$ in all dimensions
-(showing $s(\mathbf f') \geq s(\mathbf f)$),
-and $f'_i > f_i$ in at least 1 dimension,
+By monotonicity, $s(\mathbf f') > s(\mathbf f^\ast)$,
+because $f'_i \geq f^\ast_i$ in all dimensions
+(showing $s(\mathbf f') \geq s(\mathbf f^\ast)$),
+and $f'_i > f^\ast_i$ in at least 1 dimension,
 thereby getting strict inequality.
 Therefore, $s(\mathbf{f}^\ast)$ must not actually be a maximizer: a contradiction.
 
