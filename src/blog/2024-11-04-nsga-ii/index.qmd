@@ -5,7 +5,7 @@ categories:
 - research papers
 highlight: years
 description: "An explanation of the NSGA-II genetic algorithm."
-google-scholar: true
+citation: true
 ---
 
 Nondominated sorting genetic algorithm version 2,

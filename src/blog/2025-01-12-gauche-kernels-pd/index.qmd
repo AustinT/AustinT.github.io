@@ -4,6 +4,7 @@ date: 2025-01-12
 categories:
 - machine learning
 description: "A mathematical analysis of whether the fingerprint kernels in the GAUCHE library for Gaussian processes in chemistry are positive definite (PD)."
+citation: true
 google-scholar: true
 ---
 

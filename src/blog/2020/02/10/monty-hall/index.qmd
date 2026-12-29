@@ -5,6 +5,7 @@ categories:
 - statistics
 highlight: all-time
 description: ""
+citation: true
 ---
 
 **TL;DR**: the Monty Hall problem doesn't have a well-defined solution.

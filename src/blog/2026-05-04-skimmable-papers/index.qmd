@@ -9,6 +9,7 @@ highlight: months
 description: ""
 
 effort: low
+citation: true
 ---
 
 Don't write your paper for somebody to _read_ it, write for somebody to _skim_

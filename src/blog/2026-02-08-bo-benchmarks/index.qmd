@@ -7,7 +7,7 @@ categories:
 - opinion
 highlight: months
 description: "A critique of toy benchmark functions (Ackley, Branin, Hartmann, etc.) as evaluation tools for Bayesian optimization."
-google-scholar: true
+citation: true
 
 # Tags
 confidence: high

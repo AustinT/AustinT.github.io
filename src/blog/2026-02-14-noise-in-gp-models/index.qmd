@@ -7,6 +7,7 @@ categories:
 - bayesian optimization
 highlight: months
 description: "This post identifies a subtle but consequential issue in standard Gaussian process models: the noise parameter conflates genuine measurement noise with model misspecification, causing the model to underestimate epistemic uncertainty."
+citation: true
 google-scholar: true
 
 # Tags

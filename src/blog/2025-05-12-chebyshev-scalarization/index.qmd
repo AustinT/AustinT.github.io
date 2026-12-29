@@ -6,6 +6,7 @@ categories:
 - bayesian optimization
 highlight: all-time
 description: "A self-contained explanation of Chebyshev scalarization for multi-objective optimization."
+citation: true
 google-scholar: true
 
 # Custom badges

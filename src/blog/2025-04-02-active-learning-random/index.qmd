@@ -5,6 +5,7 @@ categories:
 - machine learning
 - speculation
 description: ""
+citation: true
 ---
 
 I am a big fan of active learning, but I am also acutely aware of its potential

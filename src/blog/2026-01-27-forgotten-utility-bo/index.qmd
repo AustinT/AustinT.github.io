@@ -7,7 +7,7 @@ categories:
 - opinion
 highlight: years
 description: "The Bayesian optimization community has neglected utility functions by defaulting to u(y) = y, which encodes a specific risk/reward preference that rarely matches real users' needs."
-google-scholar: true
+citation: true
 
 # Custom badges
 confidence: high

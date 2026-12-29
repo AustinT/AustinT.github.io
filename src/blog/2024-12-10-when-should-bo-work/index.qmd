@@ -6,6 +6,7 @@ categories:
 - bayesian optimization
 - speculation
 description: ""
+citation: true
 ---
 
 As much as I believe in the potential of Bayesian optimization (BO) to be

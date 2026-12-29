@@ -157,6 +157,18 @@ For (legacy) Jupyter-notebook posts, put the field in the YAML of the raw frontm
 The site homepage (`src/index.qmd`) also shows the newest few highlighted posts,
 whatever their value.
 
+### Citations and Google Scholar
+
+Both are opt-in per post (the default is set in `src/blog/_metadata.yml`):
+
+- **Neither (default)**: personal posts, news, announcements, short takes, link posts.
+- **`citation: true`**: substantive posts which somebody might want to reference.
+  Adds a "Citation" section (with BibTeX) to the end of the post.
+- **`citation: true` and `google-scholar: true`**: technical work which reads like a
+  short paper or technical report. Also adds the metadata tags which Google Scholar
+  looks for. Opinion posts should not use this: Scholar's
+  [guidelines](https://scholar.google.com/intl/en/scholar/inclusion.html) exclude editorials.
+
 ## Plain-text copies
 
 `llms-txt: true` in `src/_quarto.yml` makes Quarto write a Markdown copy of every page

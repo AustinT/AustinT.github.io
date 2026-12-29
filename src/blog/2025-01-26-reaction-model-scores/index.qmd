@@ -7,6 +7,7 @@ categories:
 - machine learning
 - speculation
 description: ""
+citation: true
 ---
 
 Machine-learning for retrosynthesis is a popular research topic. Popular

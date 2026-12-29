@@ -7,7 +7,7 @@ categories:
 - opinion
 highlight: months
 description: "This post argues that Bayesian optimization's decomposition into a surrogate model, acquisition function, and inner-loop optimizer is a practically valuable form of modularity that the research community consistently undersells."
-google-scholar: true
+citation: true
 
 confidence: medium
 effort: medium

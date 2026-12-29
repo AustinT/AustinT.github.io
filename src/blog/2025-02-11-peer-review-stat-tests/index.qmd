@@ -6,6 +6,7 @@ categories:
 - machine learning
 - peer review
 description: ""
+citation: true
 ---
 
 So many ML papers contain tables like

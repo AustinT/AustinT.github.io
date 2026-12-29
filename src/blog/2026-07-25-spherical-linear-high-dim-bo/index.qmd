@@ -23,6 +23,8 @@ ai-involvement-note: "As explained below, most of the post is directly written b
 effort: medium
 originality: high
 originality-note: "This is commenting on a paper from last year; I have not seen this comment made anywhere else."
+citation: true
+google-scholar: true
 ---
 
 ## Preamble
