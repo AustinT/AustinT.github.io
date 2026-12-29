@@ -1,0 +1,103 @@
+/* Homepage styles */
+
+/* Row of link buttons used on the centered (jolla) layout. */
+.home-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center;
+  gap: 0.5rem;
+  margin: 0 0 1.25rem;
+}
+
+.home-links p {
+  margin: 0;
+}
+
+.home-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.8rem;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  opacity: 0.85;
+}
+
+.home-links a:hover {
+  opacity: 1;
+  background: color-mix(in srgb, currentColor 10%, transparent);
+}
+
+/* Compact the centered (jolla) header so the content starts higher up.
+   Selectors are prefixed with `body` to out-rank Quarto's own jolla rules. */
+body div.quarto-about-jolla {
+  margin-top: 1rem;
+}
+
+body .quarto-about-jolla .about-image {
+  margin-bottom: 0.75em;
+}
+
+body .quarto-about-jolla #title-block-header.quarto-title-block {
+  margin-bottom: 0;
+}
+
+/* Space between the tagline and the link buttons. */
+body .quarto-about-jolla main {
+  margin-top: 0.5rem;
+}
+
+body .quarto-about-jolla .quarto-title .subtitle {
+  margin-bottom: 0.5rem;
+}
+
+/* Left-align the page body (Quarto centers all jolla text); the photo, name
+   and link buttons above it stay centered. */
+body .quarto-about-jolla main {
+  text-align: left;
+}
+
+/* ---- "Common questions" cards on the homepage ---- */
+
+.question-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 767px) {
+  .question-grid {
+    grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  }
+}
+
+/* Cards (styled to sit alongside the blog-post cards above). Not links
+   themselves: any links are inline in the card text. */
+.question-card {
+  height: 100%;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid var(--bs-border-color, #dee2e6);
+  border-radius: 0.375rem;
+}
+
+.question-card-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.question-card-title i {
+  color: var(--bs-link-color);
+  margin-right: 0.25rem;
+}
+
+.question-card-body {
+  margin-top: 0.35rem;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  opacity: 0.8;
+}
