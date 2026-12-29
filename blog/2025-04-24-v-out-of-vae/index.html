@@ -174,6 +174,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<nav class="plain-text-version"><a class="btn btn-outline-secondary btn-sm" href="index.llms.md"><i class="bi bi-file-text"></i> Plain text version</a></nav>
 <p>I recently read <a href="https://sander.ai/2025/04/15/latents.html#">this post about generative modelling in latent space</a> by Sander Dieleman and agreed strongly with the following quote (copied verbatim except for typo correction):</p>
 <blockquote class="blockquote">
 <p>KL regularisation, on the other hand, is a core part of the traditional VAE setup: it is one of the two terms constituting the evidence lower bound (ELBO), which bounds the likelihood from below and enables VAE training to tractably (but indirectly) maximise the likelihood of the data. It encourages the latents to follow the imposed prior distribution (usually Gaussian). Crucially however,&nbsp;the ELBO is only truly a lower bound on the likelihood if there is no scaling hyperparameter&nbsp;in front of this term. Yet almost invariably, the KL term used to regularise continuous latent spaces is&nbsp;scaled down significantly&nbsp;(usually by several orders of magnitude), all but severing the connection with the variational inference context in which it originally arose.</p>

@@ -101,3 +101,8 @@
   border-color: #55b8b0;
   color: #0f3d39;
 }
+
+/* "Plain text version" button, below the badges. */
+.plain-text-version {
+  margin-bottom: 1.5rem;
+}
