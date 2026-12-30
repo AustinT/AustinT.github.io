@@ -46,13 +46,13 @@ Although MOO is a problem in $\mathcal{X}$ space, the remainder of this post wil
 
 If a point $\mathbf{f}$ is at least as large as a point $\mathbf{f}'$ in *every* dimension and exceeds $\mathbf{f}'$ in *at least one* dimension, we say that $\mathbf{f}$ *dominates* $\mathbf{f}'$ and write[^5] $\mathbf{f}\succ \mathbf{f}'$.
 
-Unlike in single-objective optimization, there may not be a single dominant point $\mathbf{f}^\ast$. For example, in the set $\\{[0, 1], [1, 0]\\}$, neither point dominates the other: they are both better in one dimension and worse in the other. Therefore, MOO generally seeks points $\mathbf{f}^*$ which are *not dominated* by any other vector $\mathbf{f}$. Such vectors are called *Pareto optimal*, and the collection of all such vectors is called the *Pareto set*.
+Unlike in single-objective optimization, there may not be a single dominant point $\mathbf{f}^\ast$. For example, in the set $\{[0, 1], [1, 0]\}$, neither point dominates the other: they are both better in one dimension and worse in the other. Therefore, MOO generally seeks points $\mathbf{f}^*$ which are *not dominated* by any other vector $\mathbf{f}$. Such vectors are called *Pareto optimal*, and the collection of all such vectors is called the *Pareto set*.
 
 For a more precise definition, see this footnote.[^6]
 
 ### Scalarization: turning multi-objective optimization into single-objective optimization
 
-Optimization algorithms which are *truly* multi-objective will look very different from single-objective optimization algorithms because they need to find a Pareto set and explore different trade-offs between the k objectives. This is a shame, since single-objective optimization is well-studied and many useful algorithms have been developed. *Scalarization* is essentially an attempt to turn a MOO problem into a *set* of single-objective problems via a set of *scalarization functions* $$\\{s_\theta: \mathbb{R}^k\mapsto \mathbb{R}\\}_{\theta\in\Theta}\ .$$
+Optimization algorithms which are *truly* multi-objective will look very different from single-objective optimization algorithms because they need to find a Pareto set and explore different trade-offs between the k objectives. This is a shame, since single-objective optimization is well-studied and many useful algorithms have been developed. *Scalarization* is essentially an attempt to turn a MOO problem into a *set* of single-objective problems via a set of *scalarization functions* $$\{s_\theta: \mathbb{R}^k\mapsto \mathbb{R}\}_{\theta\in\Theta}\ .$$
 
 Each scalarization function assigns a single (scalar) score to the vector-valued output of $\mathbf{f}$. The most common type of scalarization is *linear scalarization*, aka “weighted sum”: $$s_{\mathbf{w}}(\mathbf{f}) = \sum_i w_i f_i$$ where $\mathbf{w}=[w_1,\ldots,w_k]$ is a vector of positive weights.
 
@@ -183,7 +183,7 @@ The following propositions show that strictly monotonic functions are only maxim
 
 **Proposition A.1**: if $s: \mathbb{R}^k\mapsto\mathbb{R}$ is strictly monotonically increasing, then all maximizers $$\mathbf f^\ast\in\arg\max_{\mathbf{f} \in \mathbf{f}(\mathcal{X})} s(\mathbf{f})$$ must be Pareto optimal.
 
-**Proof**: Assume a $\mathbf f^\ast$ is *not* Pareto optimal, then there is another point $\mathbf f ' \succ\mathbf f^\ast$. By monotonicity, $s(\mathbf f') > s(\mathbf f)$, because $f'_i \geq f_i$ in all dimensions (showing $s(\mathbf f') \geq s(\mathbf f)$), and $f'_i > f_i$ in at least 1 dimension, thereby getting strict inequality. Therefore, $s(\mathbf{f}^\ast)$ must not actually be a maximizer: a contradiction.
+**Proof**: Assume a $\mathbf f^\ast$ is *not* Pareto optimal, then there is another point $\mathbf f ' \succ\mathbf f^\ast$. By monotonicity, $s(\mathbf f') > s(\mathbf f^\ast)$, because $f'_i \geq f^\ast_i$ in all dimensions (showing $s(\mathbf f') \geq s(\mathbf f^\ast)$), and $f'_i > f^\ast_i$ in at least 1 dimension, thereby getting strict inequality. Therefore, $s(\mathbf{f}^\ast)$ must not actually be a maximizer: a contradiction.
 
 **Proposition A.2**: if $s: \mathbb{R}^k\mapsto\mathbb{R}$ is non-strictly monotonically increasing, then the set $$M=\arg\max_{\mathbf{f} \in \mathbf{f}(\mathcal{X})} s(\mathbf{f})$$ must contain at least one non-dominated point.
 
@@ -239,7 +239,7 @@ Tripp, Austin. 2025. “Chebyshev Scalarization Explained.” May 12. <https://a
 
 [^5]: We use $\succ$ instead of $>$ because “domination” is only a partial ordering.
 
-[^6]: Is the Pareto set a subset of $\mathcal{X}$ or $\mathbb{R}^k$? It can be both depending on the context. For this post I will define the Pareto set to be a subset of $\mathbb{R}^k$, specifically the set of all non-dominated vectors in the image of $\mathcal{X}$ under $\mathbf{f}$. $$\\{\mathbf{f}(x)| x\in\mathcal{X} \text{ and } \not\exists y\in\mathcal{X} : \mathbf{f}(y)\succ \mathbf{f}(x)\\}$$ However, in the broader context of MOO I think the Pareto set should *really* be the set of all inputs $x$ which achieve these Pareto optimal values. I’ve mainly chosen the first definition for simplicity in this post.
+[^6]: Is the Pareto set a subset of $\mathcal{X}$ or $\mathbb{R}^k$? It can be both depending on the context. For this post I will define the Pareto set to be a subset of $\mathbb{R}^k$, specifically the set of all non-dominated vectors in the image of $\mathcal{X}$ under $\mathbf{f}$. $$\{\mathbf{f}(x)| x\in\mathcal{X} \text{ and } \not\exists y\in\mathcal{X} : \mathbf{f}(y)\succ \mathbf{f}(x)\}$$ However, in the broader context of MOO I think the Pareto set should *really* be the set of all inputs $x$ which achieve these Pareto optimal values. I’ve mainly chosen the first definition for simplicity in this post.
 
 [^7]: Sometimes also spelled Tschebyschev or Tchebycheff, but I will just use Chebyshev.
 

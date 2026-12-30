@@ -34,6 +34,14 @@ Email me; I only link to things I can judge as high quality. More [here](./resou
 
 More on my [blog page](./blog).
 
+##### Please don’t contribute to making misaligned AI
+
+2026-12-30
+
+##### The current AI safety situation (as I understand it)
+
+2026-12-30
+
 ##### Time to work on AI safety?
 
 2026-12-17
@@ -49,11 +57,3 @@ More on my [blog page](./blog).
 ##### High-dimensional BO is the wrong problem to study
 
 2026-10-04
-
-##### fpsketch: a better fingerprint compression algorithm
-
-2026-08-31
-
-##### Why does spherical-linear Bayesian optimization work?
-
-2026-07-25

@@ -20,6 +20,18 @@ Sometimes I write about topics which I know more about. You may find posts with 
 
 ## Recent highlights
 
+##### Please don’t contribute to making misaligned AI
+
+Don’t accept contract AI training work.
+
+2026-12-30
+
+##### The current AI safety situation (as I understand it)
+
+Summary: we are racing towards RSI and should stop.
+
+2026-12-30
+
 ##### Time to work on AI safety?
 
 I think I should pivot into AI safety.
@@ -98,16 +110,6 @@ A critique of toy benchmark functions (Ackley, Branin, Hartmann, etc.) as evalua
 
 2026-02-08
 
-##### New Year’s Resolutions for 2026 (and scoring 2025 resolutions)
-
-2026-01-05
-
-##### An accessible introduction to mutual information using a d20
-
-Scientists want to do ‘informative’ experiments. What makes an experiment informative? I believe that information…
-
-2025-08-10
-
 ## Overall highlights
 
 ##### The Vecchia Gaussian Process Approximation Explained
@@ -162,6 +164,9 @@ Scientists want to do ‘informative’ experiments. What makes an experiment in
 
 | Date | Title | Categories |
 |----|----|----|
+| 2026-12-30 | [Landscape of AI safety jobs](../blog/2026-12-30-ai-safety-jobs/index.llms.md) | AI safety, employment |
+| 2026-12-30 | [Please don’t contribute to making misaligned AI](../blog/2026-12-30-refuse-ai-contract-work/index.llms.md) | AI safety, opinion, employment |
+| 2026-12-30 | [The current AI safety situation (as I understand it)](../blog/2026-12-30-ai-safety-situation/index.llms.md) | AI safety |
 | 2026-12-28 | [What might a high-quality paper look like in a world of LLMs?](../blog/2026-12-28-writing-papers-llms/index.llms.md) | research papers, using large language models, opinion |
 | 2026-12-17 | [Time to work on AI safety?](../blog/2026-12-17-ai-safety/index.llms.md) | announcement, AI safety, machine learning |
 | 2026-12-15 | [Review of NeurIPS 2026](../blog/2026-12-15-neurips26/index.llms.md) | machine learning |

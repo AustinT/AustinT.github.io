@@ -14,6 +14,8 @@ Published
 
 2024-12-30
 
+- 🍂 Old: Published more than 2 years ago.
+
 Although English is the common language for international scientific communication, most scientists are not native English speakers. To account for this, I think that all scientists (especially native English speakers) should try to write text which is easy to read for non-native speakers. I propose the following rules for this:
 
 1.  *ABSOLUTELY NO CULTURAL REFERENCES.* Americans: pay extra attention to this! ([link](#no-cultural-references))
