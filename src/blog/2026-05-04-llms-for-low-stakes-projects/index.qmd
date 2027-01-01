@@ -85,7 +85,7 @@ I noticed an error where `\mathcal` letters on my blog wouldn't render
 correctly on Google Chrome. My interim solution was just to not use `\mathcal`
 fonts, which is fine because none of my posts are so technical that the
 notation and distinction really matters. However, every time I opened my
-website repo I saw the item sitting in my uncommitted `TODO.md` file.
+website repo I saw the item sitting in my uncommitted `TODO.md` file. <!-- todo-ok -->
 
 I asked Claude about the error, and it suggested migrating to math displayed
 with SVG instead. We got it working after 1 failed attempt, and it solved the

@@ -19,6 +19,14 @@ book-summaries/ # Git submodule: AustinT/book-summaries (book summary entries)
 3. Commit changes on a separate branch, then merge to `src`.
 4. Deploy (see below).
 
+## Leftover TODOs
+
+Pushing to `src` deploys the site, so the publish workflow
+(`.github/workflows/publish.yml`) first searches the source for `TODO` and fails
+without deploying if it finds one. If a mention is intentional, add
+`<!-- todo-ok -->` to the same line. Newly generated paper pages contain TODO
+placeholders, so write or delete each of those sections before pushing.
+
 ## Adding paper pages
 
 Paper pages live in `src/research/papers/` and are scaffolded from the `publications/` submodule

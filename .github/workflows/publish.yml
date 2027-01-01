@@ -9,6 +9,13 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+      - name: Check for leftover TODOs
+        run: |
+          if git grep -nwI TODO -- 'src/*.qmd' 'src/*.md' 'src/*.ipynb' |
+              grep -vF 'todo-ok'; then
+            echo "Leftover TODOs found (see DEVELOPMENT.md)"
+            exit 1
+          fi
       - run: git submodule update --init book-summaries
       - uses: quarto-dev/quarto-actions/setup@v2
       - uses: astral-sh/setup-uv@v6
