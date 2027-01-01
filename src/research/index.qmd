@@ -62,7 +62,7 @@ Click any paper title below for more detail.
 ::: {#papers-list}
 :::
 
-## Retrospective thoughts on my papers
+### Retrospective thoughts on my papers
 
 On each paper's page
 I have tried to provide an honest evaluation of the paper.
