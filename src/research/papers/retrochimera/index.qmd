@@ -1,0 +1,25 @@
+---
+title: "Chemist-aligned retrosynthesis by ensembling diverse inductive bias models"
+year: 2026
+order: 1000
+authors: "Krzysztof Maziarz, Guoqing Liu, Felix Pultar, John Gardner, Tobias Gensch, Jean Helie, Hubert Misztela, Austin Tripp, Junren Li, Aleksei Kornev, Piotr Gaiński, Holger Hoefling, Mike Fortunato, Rishi Gupta, Andrew Baxter, Darren L. Poole, Jennifer M. Elward, Adrian Krzyzanowski, Peter Pogány, Stephen D. Pickett, Ian D. Wall, Christopher M. Bishop, Philip G. Humphreys, James A. Lumley, Mario P. Wiesenfeldt, Marwin H. S. Segler"
+venue: "Nature"
+paper_url: "https://doi.org/10.1038/s41586-026-11160-9"
+categories: [paper]
+---
+
+[Read the paper](https://doi.org/10.1038/s41586-026-11160-9){.btn .btn-primary .btn-sm}
+
+## Summary
+
+Introduces RetroChimera retrosynthesis model.
+
+## My contribution
+
+Very little: most of the work was done after my internship ended; I worked on general internal infrastructure + some preliminary experiments / ideation.
+
+## Thoughts
+
+(as of 2027-01-01)
+
+This was a solid model: not much else to say.
