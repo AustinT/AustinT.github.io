@@ -4,11 +4,12 @@ year: 2024
 order: 1000
 authors: "Austin Tripp, José Miguel Hernández-Lobato"
 venue: "ICML 2024 AI for Science Workshop"
+authoritative_url: "https://arxiv.org/abs/2406.07709"
 paper_url: "https://openreview.net/forum?id=V4aG4wsoIt"
 categories: [workshop]
 ---
 
-[Read the paper](https://openreview.net/forum?id=V4aG4wsoIt){.btn .btn-primary .btn-sm}
+[Official version](https://openreview.net/forum?id=V4aG4wsoIt){.btn .btn-outline-primary .btn-sm} [Version I consider authoritative](https://arxiv.org/abs/2406.07709){.btn .btn-primary .btn-sm}
 
 ## Summary
 

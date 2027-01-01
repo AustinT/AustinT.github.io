@@ -3,9 +3,9 @@ title: "A study of EHVI vs fixed scalarization for molecule design"
 year: 2025
 order: 999999
 authors: "Anabel Yong, Austin Tripp, Layla Hosseini-Gerami, Brooks Paige"
-venue: "arXiv preprint"
-paper_url: "https://arxiv.org/abs/2507.13704"
-categories: [preprint]
+venue: "NeurIPS 2025 AI for Science Workshop"
+authoritative_url: "https://arxiv.org/abs/2507.13704"
+categories: [workshop]
 ---
 
 [Read the paper](https://arxiv.org/abs/2507.13704){.btn .btn-primary .btn-sm}
