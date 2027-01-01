@@ -73,3 +73,14 @@ I added this because:
 
 If you would like me to write about a specific article that is missing or would like an update
 on an existing article, please send me an email and I will write an update.
+
+
+## Software
+
+Some Python packages I have published (all on [my PyPI page](https://pypi.org/user/konkorde/)):
+
+- [`fpsketch`](https://pypi.org/project/fpsketch/): compresses molecular count fingerprints while preserving Tanimoto similarity
+- [`tanimoto-gp`](https://pypi.org/project/tanimoto-gp/): exact Gaussian processes with a Tanimoto kernel
+- [`kern-gp`](https://pypi.org/project/kern-gp/): Gaussian processes with arbitrary kernels
+- [`mol-ga`](https://pypi.org/project/mol-ga/): simple genetic algorithms for molecular design
+- [`dockstring`](https://pypi.org/project/dockstring/): molecular docking against 58 protein targets
