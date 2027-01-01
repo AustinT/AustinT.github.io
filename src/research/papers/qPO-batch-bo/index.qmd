@@ -12,12 +12,16 @@ categories: [paper]
 
 ## Summary
 
-<!-- TODO --> (no content here yet)
+Introduces qPO, a BO acquisition function that is the probability that anything in the batch is the optimum.
 
 ## My contribution
 
-<!-- TODO --> (no content here yet)
+Very limited advising of the project in late stages, particularly a comparison to Thompson sampling.
 
 ## Thoughts
 
-<!-- TODO --> (no content here yet)
+(as of 2027-01-01)
+
+My biggest question with this method was always the comparison to Thompson sampling.
+The two algorithms are very similar, and by trying to pick the argmax batch rather than sampling proportional to the probability of a batch being the argmax qPO might underexplore.
+Nonetheless I still think this was a useful contribution to the field of BO!

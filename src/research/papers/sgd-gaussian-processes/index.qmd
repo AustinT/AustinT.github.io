@@ -12,12 +12,15 @@ categories: [paper]
 
 ## Summary
 
-<!-- TODO --> (no content here yet)
+A follow up to the first SGD-GP paper from the same authors.
 
 ## My contribution
 
-<!-- TODO --> (no content here yet)
+Just helped with the experiment on molecules.
 
 ## Thoughts
 
-<!-- TODO --> (no content here yet)
+(as of 2027-01-01)
+
+It's a cool method!
+No significant thoughts.

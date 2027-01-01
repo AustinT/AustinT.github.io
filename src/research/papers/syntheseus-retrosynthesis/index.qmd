@@ -12,12 +12,15 @@ categories: [preprint]
 
 ## Summary
 
-<!-- TODO --> (no content here yet)
+Introduces the `syntheseus` python package for retrosynthesis + does some benchmarking.
 
 ## My contribution
 
-<!-- TODO --> (no content here yet)
+Wrote much of the code for syntheseus (but not the paper).
 
 ## Thoughts
 
-<!-- TODO --> (no content here yet)
+(as of 2027-01-01)
+
+The library was solid and is still getting used.
+I'm glad I worked on this!

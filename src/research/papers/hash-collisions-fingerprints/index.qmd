@@ -12,12 +12,15 @@ categories: [preprint]
 
 ## Summary
 
-<!-- TODO --> (no content here yet)
+Using unfolded fingerprints slightly improves GP regression.
 
 ## My contribution
 
-<!-- TODO --> (no content here yet)
+Advising: I had the project idea but Walter did the execution.
 
 ## Thoughts
 
-<!-- TODO --> (no content here yet)
+(as of 2027-01-01)
+
+Overall this seems to hold up, and I recently expanded upon it a bit with `fpsketch`.
+Tanimoto GPs are becoming less relevant as a method though.

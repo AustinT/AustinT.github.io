@@ -12,12 +12,12 @@ categories: [preprint]
 
 ## Summary
 
-<!-- TODO --> (no content here yet)
+Expected hypervolume improvement (EHVI) works decently well for BO.
 
 ## My contribution
 
-<!-- TODO --> (no content here yet)
+Advising this project (it was part of Anabel's MPhil thesis).
 
 ## Thoughts
 
-<!-- TODO --> (no content here yet)
+I think the basic conclusion is correct, although this was just a limited study.

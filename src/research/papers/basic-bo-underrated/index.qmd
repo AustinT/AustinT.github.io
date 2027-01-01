@@ -12,12 +12,16 @@ categories: [workshop]
 
 ## Summary
 
-<!-- TODO --> (no content here yet)
+Standard BO is often hindered by poor hyperparameter settings.
+Fixing this vastly improved performance on a molecular optimization task.
 
 ## My contribution
 
-<!-- TODO --> (no content here yet)
+I did everything; just some minimal feedback from my supervisor.
 
 ## Thoughts
 
-<!-- TODO --> (no content here yet)
+(as of 2027-01-01)
+
+I think this paper has generally held up, and my views have since evolved towards custom models being more important for BO.
+In parallel, other people have found that "basic" BO setups work well for high-dimensional optimization.

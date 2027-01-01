@@ -12,12 +12,15 @@ categories: [preprint]
 
 ## Summary
 
-<!-- TODO --> (no content here yet)
+Introduces `mol_ga` and shows it does well on the PMO benchmark.
 
 ## My contribution
 
-<!-- TODO --> (no content here yet)
+Basically everything: had the idea, wrote the package, did the experiments.
 
 ## Thoughts
 
-<!-- TODO --> (no content here yet)
+(as of 2027-01-01)
+
+`mol_ga` has gotten some traction (limited but not zero).
+I think the basic conclusion of the paper is still true- genetic algorithms are indeed strong baselines.
